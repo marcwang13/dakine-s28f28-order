@@ -145,6 +145,19 @@ def saveCat(i):
         THUMB[h] = 'data:image/jpeg;base64,' + base64.b64encode(bb.getvalue()).decode()
     return h
 
+XANCHOR = set(json.load(open(R + 'tools/match/excel_anchor_ids.json'))) if os.path.exists(R + 'tools/match/excel_anchor_ids.json') else set()
+# ---------- 訂單本內嵌小圖（Excel xl/media，100x100，原生尺寸；最低優先：dakine.com 與型錄都沒圖才用；excel_map.json 只收逐張目視確認顏色相符的款色） ----------
+XMAP = json.load(open(R + 'tools/match/excel_map.json')) if os.path.exists(R + 'tools/match/excel_map.json') else {}
+def saveXl(i):
+    f = R + 'tools/match/' + XMAP[i]['file']
+    im = Image.open(f).convert('RGB')
+    h = hashlib.md5(open(f, 'rb').read()).hexdigest()[:12]
+    if h not in THUMB:
+        im.save(R + f'big/{h}.jpg', quality=92, optimize=True)
+        t = im.copy(); t.thumbnail((360, 360), Image.LANCZOS); bb = io.BytesIO(); t.save(bb, 'JPEG', quality=88)
+        THUMB[h] = 'data:image/jpeg;base64,' + base64.b64encode(bb.getvalue()).decode()
+    return h
+
 SEASON = {'SP28': 'S28 春夏', 'FA28': 'F28 秋冬'}
 st = collections.Counter(); miss = []
 for it in D:
@@ -158,6 +171,8 @@ for it in D:
         if h: it['doll'] = h; it['imgSrc'] = 'dakine.com/products/' + w['handle']
     if not it['doll'] and it['id'] in CMAP:
         it['doll'] = saveCat(it['id']); it['imgSrc'] = '型錄第 %d 頁（PDF 裁圖，色名 %s）' % (CMAP[it['id']]['page'], CMAP[it['id']]['catcolor']); kind = 'catalog'
+    if not it['doll'] and it['id'] in XMAP:
+        it['doll'] = saveXl(it['id']); it['imgSrc'] = '訂單本內嵌小圖（Excel，100px，原生尺寸）'; kind = 'excel'
     st[kind or 'none'] += 1
     if mats: it['fab'] = '材質：' + '；'.join(mats)
     if dm:
@@ -170,6 +185,8 @@ for it in D:
     it['style'] = it['style'] or ''
     if not it['doll']:
         why = {'model': '官網有同款但沒有這個新配色', None: '官網查無此款（新款或改版）'}.get(kind, '官網圖不夠清楚')
+        if it['id'] in XANCHOR:
+            why += '；訂單本有內嵌小圖，但小圖裡的顏色與這個配色不符（多為同款其他顏色共用的圖），未採用'
         miss.append((it['id'], it['sheet'], it['zh'], it['en'], it['color'], why))
 # 常青款旗標：base.json 的 mon 原本是 常青款／季節款
 for it, b in zip(D, json.load(open(R + 'tools/match/base.json'))):
