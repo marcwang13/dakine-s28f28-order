@@ -112,7 +112,7 @@ s = s[:i] + r'''function dataNotes(web){
   const L=[nNoP?`台灣建議售價依 Dakine 台灣訂單本；${nNoP}／${ITEMS.length} 款色原表尚未定價，標「定價待定」，定價後另行更新`:'台灣建議售價依 Dakine 台灣訂單本',
     '最終可下單款式、台灣主打款，待確認',
     `到貨月份（ETA）待原廠提供；目前只分季別：S28 春夏、F28 秋冬${nUnk?`（${nUnk} 款色季別待確認）`:''}`,
-    `商品圖：${nImg}／${ITEMS.length} 款色已放款式圖（dakine.com 高清圖、型錄裁圖，或部分訂單本內嵌小圖，同款同色才放），其餘為 S28/F28 新配色或新款，原廠高清圖待補`,
+    `商品圖：${nImg}／${ITEMS.length} 款色已放款式圖（dakine.com 高清圖、型錄裁圖、訂單本內嵌小圖；內嵌小圖若是同款其他顏色共用的，也先放上，色別以實品為準），其餘為 S28/F28 新配色或新款，原廠高清圖待補`,
     '中文品名、商品說明、材質由艾盟仕依原廠型錄與官網英文資料整理；款號、色碼、尺寸、MOQ 依訂單本'];
   return L;
 }
@@ -193,6 +193,17 @@ rep("'主題':16,'Drop':9,", "'系列':16,'季別':9,", 1)
 rep("'款式圖':14,", "'商品圖':14,", 1)
 rep("const SKIP=/MSRP|", "const SKIP=/MSRP|NT\\$|季別|", 1)
 left = [w for w in ['DESCENTE', '₩', '韓幣', '27Q3Q4', 'DSTC_', 'DST_STORY'] if w in s]
+# Excel 訂單本加 MOQ 欄（Marc 2026-12-08「要把moq加上去訂單本」）：品類分頁與分店配貨都放在建議售價右邊；匯入時 MOQ 不當尺寸
+rep("'材質與科技','備註','建議售價(NT$)'];", "'材質與科技','備註','建議售價(NT$)','MOQ'];", 1)
+rep("'ETA':10,'建議售價(NT$)':10};", "'ETA':10,'建議售價(NT$)':10,'MOQ':7};", 1)
+rep("it.rpNote?'【實體圖】'+it.rpNote:''].filter(Boolean).join('\\n'),it.price||null];",
+    "it.rpNote?'【實體圖】'+it.rpNote:''].filter(Boolean).join('\\n'),it.price||null,it.moq||null];", 1)
+rep("'合計','建議售價(NT$)','零售金額(NT$)'];", "'合計','建議售價(NT$)','MOQ','零售金額(NT$)'];", 1)
+rep("const c0=9, c1=8+B.length, cT=c1+1, cP=cT+1, cA=cP+1;", "const c0=9, c1=8+B.length, cT=c1+1, cP=cT+1, cM=cP+1, cA=cM+1;   // cM＝MOQ 欄", 1)
+rep("ws.getColumn(cT).width=8; ws.getColumn(cP).width=11; ws.getColumn(cA).width=13;", "ws.getColumn(cT).width=8; ws.getColumn(cP).width=11; ws.getColumn(cM).width=7; ws.getColumn(cA).width=13;", 1)
+rep("      const pc=row.getCell(cP); pc.value=it.price||null; pc.numFmt='#,##0'; pc.font=F; pc.border=border;\n",
+    "      const pc=row.getCell(cP); pc.value=it.price||null; pc.numFmt='#,##0'; pc.font=F; pc.border=border;\n      const mc=row.getCell(cM); mc.value=it.moq||null; mc.font=F; mc.border=border; mc.alignment={horizontal:'center'};\n", 1)
+rep("const SKIP=/MSRP|NT\\$|季別|", "const SKIP=/MSRP|NT\\$|MOQ|季別|", 1)
 open(R + 'index.html', 'w').write(s)
 print('FAIL', len(FAIL)); [print(' ', f) for f in FAIL]
 print('left', {w: s.count(w) for w in left})

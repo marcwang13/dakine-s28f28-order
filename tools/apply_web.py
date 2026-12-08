@@ -158,6 +158,18 @@ def saveXl(i):
         THUMB[h] = 'data:image/jpeg;base64,' + base64.b64encode(bb.getvalue()).decode()
     return h
 
+# ---------- 訂單本內嵌小圖「共用」（Marc 同意：先放共用的小圖，有圖就好）；最低優先，在 Excel 同色之後 ----------
+XSHARED = json.load(open(R + 'tools/match/excel_shared_map.json')) if os.path.exists(R + 'tools/match/excel_shared_map.json') else {}
+def saveShared(i):
+    f = R + 'tools/match/' + XSHARED[i]['file']
+    im = Image.open(f).convert('RGB')
+    h = hashlib.md5(open(f, 'rb').read()).hexdigest()[:12]
+    if h not in THUMB:
+        im.save(R + f'big/{h}.jpg', quality=92, optimize=True)
+        t = im.copy(); t.thumbnail((360, 360), Image.LANCZOS); bb = io.BytesIO(); t.save(bb, 'JPEG', quality=88)
+        THUMB[h] = 'data:image/jpeg;base64,' + base64.b64encode(bb.getvalue()).decode()
+    return h
+
 SEASON = {'SP28': 'S28 春夏', 'FA28': 'F28 秋冬'}
 st = collections.Counter(); miss = []
 for it in D:
@@ -173,6 +185,8 @@ for it in D:
         it['doll'] = saveCat(it['id']); it['imgSrc'] = '型錄第 %d 頁（PDF 裁圖，色名 %s）' % (CMAP[it['id']]['page'], CMAP[it['id']]['catcolor']); kind = 'catalog'
     if not it['doll'] and it['id'] in XMAP:
         it['doll'] = saveXl(it['id']); it['imgSrc'] = '訂單本內嵌小圖（Excel，100px，原生尺寸）'; kind = 'excel'
+    if not it['doll'] and it['id'] in XSHARED:
+        it['doll'] = saveShared(it['id']); it['imgSrc'] = '訂單本內嵌小圖（Excel 共用小圖，可能是同款其他顏色，色別以實品為準；100px，原生尺寸）'; kind = 'excel_shared'
     st[kind or 'none'] += 1
     if mats: it['fab'] = '材質：' + '；'.join(mats)
     if dm:
