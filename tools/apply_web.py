@@ -133,6 +133,18 @@ def saveImg(u):
     THUMB[h] = 'data:image/jpeg;base64,' + base64.b64encode(bb.getvalue()).decode()
     return h
 
+# ---------- 型錄裁圖（PDF 目錄原生解析度裁下，不放大；只在型錄色名＝訂單本色名時採用，見 catalog_map.json） ----------
+CMAP = json.load(open(R + 'tools/match/catalog_map.json')) if os.path.exists(R + 'tools/match/catalog_map.json') else {}
+def saveCat(i):
+    f = R + 'tools/match/' + CMAP[i]['file']
+    im = Image.open(f).convert('RGB')
+    h = hashlib.md5(open(f, 'rb').read()).hexdigest()[:12]
+    if h not in THUMB:
+        im.save(R + f'big/{h}.jpg', quality=92, optimize=True)
+        t = im.copy(); t.thumbnail((360, 360), Image.LANCZOS); bb = io.BytesIO(); t.save(bb, 'JPEG', quality=85)
+        THUMB[h] = 'data:image/jpeg;base64,' + base64.b64encode(bb.getvalue()).decode()
+    return h
+
 SEASON = {'SP28': 'S28 春夏', 'FA28': 'F28 秋冬'}
 st = collections.Counter(); miss = []
 for it in D:
@@ -144,6 +156,8 @@ for it in D:
     if kind in ('exact', 'main'):
         h = saveImg(w['img'])
         if h: it['doll'] = h; it['imgSrc'] = 'dakine.com/products/' + w['handle']
+    if not it['doll'] and it['id'] in CMAP:
+        it['doll'] = saveCat(it['id']); it['imgSrc'] = '型錄第 %d 頁（PDF 裁圖，色名 %s）' % (CMAP[it['id']]['page'], CMAP[it['id']]['catcolor']); kind = 'catalog'
     st[kind or 'none'] += 1
     if mats: it['fab'] = '材質：' + '；'.join(mats)
     if dm:
