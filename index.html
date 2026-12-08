@@ -211,6 +211,9 @@ main{padding-block:12px}
 .pic:hover{border-color:var(--acc);box-shadow:0 0 0 3px var(--acc-soft)}
 .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:4px;cursor:zoom-in}
 .pic .none{color:#9a9aa2;font-size:12px}
+.pic .refb{position:absolute;left:4px;top:4px;z-index:2;background:#fff3c4;color:#7a5a00;border:1px solid #e0b93a;font-size:11px;font-weight:700;line-height:1;padding:3px 5px;border-radius:4px;pointer-events:none}
+.zm-img .refb{position:absolute;left:8px;top:8px;z-index:2;background:#fff3c4;color:#7a5a00;border:1px solid #e0b93a;font-size:12px;font-weight:700;padding:3px 7px;border-radius:4px}
+.zm-note.ref{background:#fff8dc;color:#7a5a00}
 .pic .sw{position:absolute;left:4px;bottom:4px;display:flex;gap:2px}
 .pic .sw{left:4px;right:4px;bottom:4px;gap:3px}
 .pic .sw button{flex:1;border:1.5px solid #1d1d1b;font-size:11px;padding:2px 4px;border-radius:4px;background:#fff;color:#1d1d1b;font-weight:600;cursor:zoom-in}
@@ -628,7 +631,7 @@ tfoot td{font-weight:700;background:var(--sunk)}
 
 <div id="overlay"></div>
 
-<script src="config.js?v=20261208d"></script>
+<script src="config.js?v=20261208e"></script>
 <script>
 /* GitHub Pages 版：以本機模擬原本 Claude 頁面的能力；送單改送到 Google Apps Script */
 (function(){
@@ -693,11 +696,11 @@ tfoot td{font-weight:700;background:var(--sunk)}
   window.claude={ use:async n=> n==='downloads'?downloads : n==='user'?user : n==='db'?(URL_?db:null) : null };
 })();
 </script>
-<script src="data.js?v=20261208d"></script>
-<script src="imgs.js?v=20261208d"></script>
-<script src="pc.js?v=20261208d"></script>
-<script src="rp.js?v=20261208d"></script>
-<script src="story.js?v=20261208d"></script>
+<script src="data.js?v=20261208e"></script>
+<script src="imgs.js?v=20261208e"></script>
+<script src="pc.js?v=20261208e"></script>
+<script src="rp.js?v=20261208e"></script>
+<script src="story.js?v=20261208e"></script>
 <script>
 (function(){
 const ITEMS = window.SDR_ITEMS || [];
@@ -724,11 +727,11 @@ const grpPrices=it=>[...new Set(ITEMS.filter(x=>x.grp===it.grp).map(x=>x.price||
 const priceTxt=it=>{ const ps=grpPrices(it).filter(Boolean); if(!ps.length) return '定價待定'; return '建議售價 NT$ '+fmt(ps[0])+(ps.length>1?'～'+fmt(ps[ps.length-1]):'')+(grpPrices(it).includes(0)?'（部分色定價待定）':''); };
 // 資料待更新說明：網頁頂端與 Excel 訂單本「總表」共用同一份清單（數字依目前資料即時計算）
 function dataNotes(web){
-  const nNoP=ITEMS.filter(i=>!i.price).length, nImg=ITEMS.filter(i=>i.doll).length, nUnk=ITEMS.filter(i=>i.drop==='季別待確認').length;
+  const nNoP=ITEMS.filter(i=>!i.price).length, nImg=ITEMS.filter(i=>i.doll).length, nRef=ITEMS.filter(i=>i.ref).length, nUnk=ITEMS.filter(i=>i.drop==='季別待確認').length;
   const L=[nNoP?`台灣建議售價依 Dakine 台灣訂單本；${nNoP}／${ITEMS.length} 款色原表尚未定價，標「定價待定」，定價後另行更新`:'台灣建議售價依 Dakine 台灣訂單本',
     '最終可下單款式、台灣主打款，待確認',
     `到貨月份（ETA）待原廠提供；目前只分季別：S28 春夏、F28 秋冬${nUnk?`（${nUnk} 款色季別待確認）`:''}`,
-    `商品圖：${nImg}／${ITEMS.length} 款色已放款式圖（dakine.com 高清圖、型錄裁圖、訂單本內嵌小圖；內嵌小圖若是同款其他顏色共用的，也先放上，色別以實品為準），其餘為 S28/F28 新配色或新款，原廠高清圖待補`,
+    `商品圖：${nImg}／${ITEMS.length} 款色已放款式圖（dakine.com 高清圖、型錄裁圖、訂單本內嵌小圖；內嵌小圖若是同款其他顏色共用的，也先放上，色別以實品為準），其餘為 S28/F28 新配色或新款，原廠高清圖待補${nRef?`；其中 ${nRef} 款色為「示意圖」（舊款、同款他色或近似款的官網圖，圖上有標示，不是 S28/F28 實品，色別與細節以實品為準）`:''}`,
     '中文品名、商品說明、材質由艾盟仕依原廠型錄與官網英文資料整理；款號、色碼、尺寸、MOQ 依訂單本'];
   return L;
 }
@@ -820,7 +823,8 @@ function picHTML(it){
   if(!h&&!src) return `<span class="none">圖片待補</span>`;
   const pc=(PC[it.id]&&h&&h===it.doll)?` data-pc="${esc(it.id)}"`:'';
   const fb=src?` onerror="this.onerror=null;this.src='${src}'"`:'';
-  return `<img src="${h?big(h):src}" alt="${esc(it.en+' '+it.color)}" data-zoom loading="lazy" decoding="async"${fb}${pc}>${sw}`;
+  const rb=(it.ref&&h===it.doll)?`<span class="refb" title="${esc(it.ref)}">示意圖</span>`:'';
+  return `<img src="${h?big(h):src}" alt="${esc(it.en+' '+it.color)}" data-zoom loading="lazy" decoding="async"${fb}${pc}>${rb}${sw}`;
 }
 let LB=null;
 function openLB(id,kind,ev){ const it=BY[id]; const ph=it.photos||[]; if(kind==='photo'&&!ph.length) kind='doll'; if(kind==='doll'&&!it.doll) kind='photo'; LB={id,kind,i:0,ox:ev?ev.clientX:null,oy:ev?ev.clientY:null}; renderLB(true); }
@@ -840,7 +844,8 @@ window.addEventListener('resize',()=>fitPhoto());
 function renderLB(anim){
   const it=BY[LB.id]; const ph=it.photos||[]; const isP=LB.kind==='photo';
   const h=isP?ph[LB.i]:it.doll;
-  const img=h?`<img src="${big(h)}" alt="${esc(it.en+' '+it.color)}"${(!isP&&PC[it.id])?` data-pc="${esc(it.id)}"`:''}${IMG[h]?` onerror="this.onerror=null;this.src='${IMG[h]}'"`:''}>`:'<span class="none">尚無圖片</span>';
+  const rbz=(!isP&&it.ref)?`<span class="refb">示意圖</span>`:'';
+  const img=h?rbz+`<img src="${big(h)}" alt="${esc(it.en+' '+it.color)}"${(!isP&&PC[it.id])?` data-pc="${esc(it.id)}"`:''}${IMG[h]?` onerror="this.onerror=null;this.src='${IMG[h]}'"`:''}>`:'<span class="none">尚無圖片</span>';
   const cap=(isP&&it.phcap&&it.phcap[LB.i])?`<span class="zm-cap">${esc(it.phcap[LB.i])}</span>`:'';
 
   const arrows=(isP&&ph.length>1)?`<button class="zm-arrow l" data-lb="-1" aria-label="上一張">‹</button><button class="zm-arrow r" data-lb="1" aria-label="下一張">›</button>`:'';
@@ -849,7 +854,7 @@ function renderLB(anim){
   const style=(anim&&LB.ox!=null)?` style="transform-origin:${LB.ox}px ${LB.oy}px"`:'';
   const existing=document.querySelector('#overlay .zm');
   if(existing && !anim){ existing.className='zm '+(isP?'photo':'doll'); const zi=existing.querySelector('.zm-img'); zi.innerHTML=img; existing.querySelector('.zm-nav').innerHTML=arrows; existing.querySelector('.zm-bar').innerHTML=`<span class="nm">${esc(it.zh||it.en)} ・ ${esc(it.color)}</span>${cap}${cnt}${tabs}`; fitPhoto(); return; }
-  $('#overlay').innerHTML=`<div class="zm-scrim" data-close><div class="zm ${isP?'photo':'doll'}" role="dialog" aria-label="商品圖片"${style}><button class="zm-x" data-close aria-label="關閉">×</button><div class="zm-img">${img}</div><div class="zm-nav">${arrows}</div>${(it.rpBorrow||it.rpNote)?`<div class="zm-note">${esc(it.rpBorrow||it.rpNote)}</div>`:''}<div class="zm-bar"><span class="nm">${esc(it.zh||it.en)} ・ ${esc(it.color)}</span>${cap}${cnt}${tabs}</div></div></div>`;
+  $('#overlay').innerHTML=`<div class="zm-scrim" data-close><div class="zm ${isP?'photo':'doll'}" role="dialog" aria-label="商品圖片"${style}><button class="zm-x" data-close aria-label="關閉">×</button><div class="zm-img">${img}</div><div class="zm-nav">${arrows}</div>${(it.rpBorrow||it.rpNote)?`<div class="zm-note">${esc(it.rpBorrow||it.rpNote)}</div>`:((!isP&&it.ref)?`<div class="zm-note ref">${esc(it.ref)}</div>`:'')}<div class="zm-bar"><span class="nm">${esc(it.zh||it.en)} ・ ${esc(it.color)}</span>${cap}${cnt}${tabs}</div></div></div>`;
   fitPhoto();
   if(anim&&LB.ox!=null){ const z=$('#overlay .zm'); const r=z.getBoundingClientRect(); z.style.transformOrigin=`${LB.ox-r.left}px ${LB.oy-r.top}px`; }
 }
@@ -969,7 +974,7 @@ const SHEET_INTRO={
 const THEME_KEY={};
 const SERIES_HERO={};
 const SERIES_IMG={"單車|BIKE BACKPACKS": [57], "單車|BIKE BACKPACKS WOMENS & YOUTH": [59], "單車|BIKE GLOVES": [55], "單車|BIKE GOGGLES": [52], "單車|BIKE HELMETS": [53], "單車|BIKE HIP PACKS": [58], "單車|BIKE PROTECTION": [54], "單車|BIKE TRAVEL": [60], "單車|BUILDER PACKS & ACCESSORIES": [61], "單車|WOMENS & YOUTH GLOVES": [56], "帽款|HIGH CROWN": [25], "帽款|LOW CROWN": [25], "帽款|MID CROWN": [26], "旅行箱袋|EQ DUFFLE": [17, 23], "旅行箱袋|NEO COATED TRAVEL": [18], "旅行箱袋|SPLIT FRANCHISE": [20, 21], "旅行箱袋|TRAVEL KITS": [24], "生活系列|365": [13], "生活系列|EDUCATED": [11], "生活系列|GROM | MISSION": [14], "生活系列|HELI DAYPACK LT": [3], "生活系列|HIP PACKS": [15], "生活系列|J-CONNECTION 2.0": [4, 5], "生活系列|METHOD": [10], "生活系列|RENOVATION 2.0": [6], "生活系列|SMALL ACCESSORIES": [16], "生活系列|TOTES": [7], "生活系列|VALUE CHANNEL": [28, 29], "衝浪|BIG WAVE LEASHES": [40], "衝浪|BODYBOARD": [42], "衝浪|LONGBOARD / SUP / FOIL / RIVER": [41], "衝浪|MAYHEM X DAKINE": [31, 32], "衝浪|SURF BAGS": [43], "衝浪|SURF LEASHES": [37, 38, 39], "衝浪|SURF TRACTION": [35, 36], "衝浪|SURF TRACTION SIGNATURE": [33, 34], "衝浪|SURFBOARD BAGS - DAY USE": [47], "衝浪|SURFBOARD BAGS - TRAVEL": [46], "衝浪|SURFBOARD SOCKS": [48], "衝浪|衝浪車架配件": [49], "雪地|BUILDER PACKS & ACCESSORIES": [61]};
-const SXV='20261208d';
+const SXV='20261208e';
 const sxName=n=>'series/'+n+'.jpg?v='+SXV;
 function seriesIntro(){
   if(S.only) return '';
