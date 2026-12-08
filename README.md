@@ -14,8 +14,10 @@
 - 材質中文：797 款色（dakine.com 材質翻譯，`fab`）；尺寸／重量併在 `dt`。
 
 ## 圖片
-- 只用高解析圖（dakine.com 原圖 ≥1000px，存 `big/<hash>.jpg` 長邊 1400、縮圖在 `imgs.js`）。配色要名稱完全對上才用，寧缺勿錯：211 款色有圖。
-- 訂單本內嵌圖（100px）和型錄裁圖解析度不夠，不用。沒圖的 972 款色列在 `tools/match/款式圖待補清單.tsv`，要原廠給高解析單色圖。
+- 297 款色有圖，886 款色待補（`tools/match/款式圖待補清單.tsv`）。配色要名稱完全對上才用，寧缺勿錯。
+  - 211 款色：dakine.com 原圖 ≥1000px，存 `big/<hash>.jpg` 長邊 1400、縮圖在 `imgs.js`。
+  - 86 款色：型錄 PDF 原生解析度裁圖（約 100～330px，不放大；只在型錄色名＝訂單本色名時採用），裁圖放 `tools/match/catalog_crops/`，對照表 `tools/match/catalog_map.json`，`apply_web.py` 讀入。解析度比官網圖低，有高清圖時以官網圖取代（把 id 從 `catalog_map.json` 拿掉）。Daylight LT 衝浪板袋型錄只有兩個袋型（上＝Thruster／Hybrid、下＝Noserider）共用一個 SILVER／BLACK 色，各尺寸共用同一張。
+  - 雪地 551 款色型錄沒有收，474 款色仍缺圖；其餘缺圖多是訂單本配色名與型錄／官網色名不同。
 - `series/sNN.jpg`：型錄系列頁（48 張，已遮掉日期、價格），系列介紹用。
 
 ## 重建
