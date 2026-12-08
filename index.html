@@ -728,7 +728,7 @@ function dataNotes(web){
   const L=[nNoP?`台灣建議售價依 Dakine 台灣訂單本；${nNoP}／${ITEMS.length} 款色原表尚未定價，標「定價待定」，定價後另行更新`:'台灣建議售價依 Dakine 台灣訂單本',
     '最終可下單款式、台灣主打款，待確認',
     `到貨月份（ETA）待原廠提供；目前只分季別：S28 春夏、F28 秋冬${nUnk?`（${nUnk} 款色季別待確認）`:''}`,
-    `商品圖：${nImg}／${ITEMS.length} 款色已放款式圖（dakine.com 高清圖、型錄裁圖，或部分訂單本內嵌小圖，同款同色才放），其餘為 S28/F28 新配色或新款，原廠高清圖待補`,
+    `商品圖：${nImg}／${ITEMS.length} 款色已放款式圖（dakine.com 高清圖、型錄裁圖、訂單本內嵌小圖；內嵌小圖若是同款其他顏色共用的，也先放上，色別以實品為準），其餘為 S28/F28 新配色或新款，原廠高清圖待補`,
     '中文品名、商品說明、材質由艾盟仕依原廠型錄與官網英文資料整理；款號、色碼、尺寸、MOQ 依訂單本'];
   return L;
 }
@@ -1580,7 +1580,7 @@ async function prefetchXlImgs(its,onProg){ const jobs=[]; for(const it of its) f
 const xlProg=p=>document.querySelectorAll('#x-export:disabled,#b-xls:disabled,#b-submit:disabled').forEach(b=>{ b.textContent='產生中… '+p+'%'; });
 const imgDims=src=>new Promise(r=>{ const im=new Image(); im.onload=()=>r([im.naturalWidth,im.naturalHeight]); im.onerror=()=>r([1,1]); im.src=src; });
 const colL=n=>{ let s=''; while(n>0){ const m=(n-1)%26; s=String.fromCharCode(65+m)+s; n=Math.floor((n-1)/26); } return s; };
-const FIXED=['KEY','No.','商品圖','實體圖','系列','季別','品類','性別','款號','中文品名','英文品名','顏色','色號','色碼 SKU','Icon','布料','系列／尺寸','商品概述','商品細節','材質與科技','備註','建議售價(NT$)'];
+const FIXED=['KEY','No.','商品圖','實體圖','系列','季別','品類','性別','款號','中文品名','英文品名','顏色','色號','色碼 SKU','Icon','布料','系列／尺寸','商品概述','商品細節','材質與科技','備註','建議售價(NT$)','MOQ'];
 async function buildBook(qty, meta){
   const EJ=await loadExcelJS();
   const wb=new EJ.Workbook(); wb.creator='DAKINE S28/F28'; wb.created=new Date();
@@ -1602,7 +1602,7 @@ async function buildBook(qty, meta){
     ws.getCell('B1').value=`DAKINE S28/F28 訂單本｜${sh}`; ws.getCell('B1').font={name:'Arial',size:16,bold:true,color:{argb:'FF1D1D1B'}};
     ws.getCell('B2').value='黃色格填訂購數量，灰色為無此尺寸。請勿更動欄位順序與隱藏的 A 欄（KEY），以便重新匯入下單頁。｜定價待定、到貨月份等「資料待更新說明」見「總表」G 欄。'; ws.getCell('B2').font={...F,color:{argb:'FF6B6B70'}};
     const hr=ws.getRow(4); head.forEach((h,k)=>{ const c=hr.getCell(k+1); c.value=h; c.font={name:'Arial',size:10,bold:true,color:{argb:'FFFFFFFF'}}; c.fill=fill('FF1D1D1B'); c.alignment={horizontal:'center',vertical:'middle',wrapText:true}; c.border=border; }); hr.height=30;
-    const widths={'KEY':10,'No.':5,'商品圖':14,'實體圖':14,'月份':7,'系列':16,'季別':9,'品類':11,'性別':6,'款號':12,'中文品名':22,'英文品名':24,'顏色':16,'色號':7,'色碼 SKU':10,'Icon':12,'布料':22,'系列／尺寸':22,'商品概述':34,'商品細節':40,'材質與科技':26,'備註':18,'ETA':10,'建議售價(NT$)':10};
+    const widths={'KEY':10,'No.':5,'商品圖':14,'實體圖':14,'月份':7,'系列':16,'季別':9,'品類':11,'性別':6,'款號':12,'中文品名':22,'英文品名':24,'顏色':16,'色號':7,'色碼 SKU':10,'Icon':12,'布料':22,'系列／尺寸':22,'商品概述':34,'商品細節':40,'材質與科技':26,'備註':18,'ETA':10,'建議售價(NT$)':10,'MOQ':7};
     head.forEach((h,k)=>{ ws.getColumn(k+1).width = widths[h] || (k+1===cTot?9:k+1===cAmt?13:6.5); });
     ws.getColumn(1).hidden=true; ws.getColumn(cGrp).hidden=true; ws.getColumn(cSer).hidden=true; ws.getColumn(cSzN).hidden=true;
     const hGrp=hr.getCell(cGrp), hSer=hr.getCell(cSer), hSz=hr.getCell(cSzN);
@@ -1612,7 +1612,7 @@ async function buildBook(qty, meta){
     for(const it of its){
       const row=ws.getRow(r); const q=qty[it.id]||{};
       pos[it.id]={sh,row:r,cols:Object.fromEntries(sizes.map((z,j)=>[z,colL(cS0+j)]).filter(([z])=>it.sizes.includes(z)))};
-      const vals=[it.id,it.no||'',null,null,it.theme||'',it.drop||'',it.cat||'',it.gen||'',it.style||'',it.zh||'',it.en,it.color,it.cc||'',it.sku||'',it.icon||'',it.fab||'',it.series||'',it.ov||'',it.dt||'',it.tech||'',[it.note,it.rpBorrow?'【同款實體圖】'+it.rpBorrow:'',it.rpNote?'【實體圖】'+it.rpNote:''].filter(Boolean).join('\n'),it.price||null];
+      const vals=[it.id,it.no||'',null,null,it.theme||'',it.drop||'',it.cat||'',it.gen||'',it.style||'',it.zh||'',it.en,it.color,it.cc||'',it.sku||'',it.icon||'',it.fab||'',it.series||'',it.ov||'',it.dt||'',it.tech||'',[it.note,it.rpBorrow?'【同款實體圖】'+it.rpBorrow:'',it.rpNote?'【實體圖】'+it.rpNote:''].filter(Boolean).join('\n'),it.price||null,it.moq||null];
       vals.forEach((v,k)=>{ const c=row.getCell(k+1); c.value=v; c.font=F; c.border=border; c.alignment={vertical:k>=15&&k<=20?'top':'middle',wrapText:k>=4}; });
       row.getCell(cPrice).numFmt='#,##0';
       sizes.forEach((z,j)=>{ const c=row.getCell(cS0+j); c.border=border; c.alignment={horizontal:'center',vertical:'middle'}; c.font={...F,bold:true};
@@ -1639,18 +1639,19 @@ async function buildBook(qty, meta){
   let brInfo=null, brSheets=[];
   if(meta._mode==='chain'&&meta.branches&&meta.branches.length){
     const B=meta.branches; const ws=wb.addWorksheet('分店配貨',{views:[{state:'frozen',xSplit:8,ySplit:4,showGridLines:false}]});
-    const head=['KEY','分頁','款號','色碼 SKU','英文品名','中文品名','顏色','尺寸',...B.map(b=>b.name),'合計','建議售價(NT$)','零售金額(NT$)'];
-    const c0=9, c1=8+B.length, cT=c1+1, cP=cT+1, cA=cP+1;
+    const head=['KEY','分頁','款號','色碼 SKU','英文品名','中文品名','顏色','尺寸',...B.map(b=>b.name),'合計','建議售價(NT$)','MOQ','零售金額(NT$)'];
+    const c0=9, c1=8+B.length, cT=c1+1, cP=cT+1, cM=cP+1, cA=cM+1;   // cM＝MOQ 欄
     ws.getCell('B1').value='DAKINE S28/F28 分店配貨'; ws.getCell('B1').font={name:'Arial',size:16,bold:true,color:{argb:'FF1D1D1B'}};
     ws.getCell('B2').value='每列一個款色尺寸，各分店一欄。請勿更動隱藏的 A 欄（KEY）與欄位順序，以便重新匯入。｜尺寸待原廠更新，目前參考之前的尺寸。'; ws.getCell('B2').font={...F,color:{argb:'FF6B6B70'}};
     const hr=ws.getRow(4); head.forEach((h,k)=>{ const c=hr.getCell(k+1); c.value=h; c.font={name:'Arial',size:10,bold:true,color:{argb:'FFFFFFFF'}}; c.fill=fill('FF1D1D1B'); c.alignment={horizontal:'center',vertical:'middle',wrapText:true}; c.border=border; }); hr.height=30;
-    [10,9,12,10,26,24,16,8].forEach((w,k)=>ws.getColumn(k+1).width=w); for(let c=c0;c<=c1;c++) ws.getColumn(c).width=11; ws.getColumn(cT).width=8; ws.getColumn(cP).width=11; ws.getColumn(cA).width=13; ws.getColumn(1).hidden=true;
+    [10,9,12,10,26,24,16,8].forEach((w,k)=>ws.getColumn(k+1).width=w); for(let c=c0;c<=c1;c++) ws.getColumn(c).width=11; ws.getColumn(cT).width=8; ws.getColumn(cP).width=11; ws.getColumn(cM).width=7; ws.getColumn(cA).width=13; ws.getColumn(1).hidden=true;
     let r=5;
     for(const it of ITEMS){ for(const z of it.sizes){ const vals=B.map(b=>(b.qty[it.id]||{})[z]||0); if(!vals.some(v=>v>0)) continue;
       const row=ws.getRow(r); [it.id,it.sheet,it.style||'',it.sku||'',it.en,it.zh||'',it.color,z].forEach((v,k)=>{ const c=row.getCell(k+1); c.value=v; c.font=F; c.border=border; });
       vals.forEach((v,k)=>{ const c=row.getCell(c0+k); c.value=v||null; c.font={...F,bold:true}; c.fill=fill('FFFFF2CC'); c.border=border; c.alignment={horizontal:'center'}; });
       const t=row.getCell(cT); t.value={formula:`SUM(${colL(c0)}${r}:${colL(c1)}${r})`}; t.font={...F,bold:true}; t.border=border; t.alignment={horizontal:'center'};
       const pc=row.getCell(cP); pc.value=it.price||null; pc.numFmt='#,##0'; pc.font=F; pc.border=border;
+      const mc=row.getCell(cM); mc.value=it.moq||null; mc.font=F; mc.border=border; mc.alignment={horizontal:'center'};
       const a=row.getCell(cA); a.value={formula:`IF(${colL(cP)}${r}="","",${colL(cP)}${r}*${colL(cT)}${r})`}; a.numFmt='#,##0'; a.font=F; a.border=border; r++; } }
     const tr=ws.getRow(r); tr.getCell(5).value='合計'; for(let c=c0;c<=cT;c++){ tr.getCell(c).value={formula:`SUM(${colL(c)}5:${colL(c)}${r-1})`}; } tr.getCell(cA).value={formula:`SUM(${colL(cA)}5:${colL(cA)}${r-1})`}; tr.getCell(cA).numFmt='#,##0';
     for(let c=2;c<=cA;c++){ const cell=tr.getCell(c); cell.font={...F,bold:true}; cell.fill=fill('FFEBEBE8'); cell.border=border; }
@@ -2156,7 +2157,7 @@ async function importBook(file){
     rowsOf('總表').forEach(row=>{ (row||[]).forEach((v,col)=>{ const k=txt(v); if(L[k]){ for(let j=col+1;j<=col+4;j++){ const x=row[j]; if(x!=null&&String(x).trim()){ dealer[L[k]]=String(x).trim(); break; } } } }); }); }
   const byEnColor={}, bySku={};
   ITEMS.forEach(i=>{ byEnColor[norm(i.en)+'|'+norm(i.color)]=i; if(i.sku&&!/待確認/.test(i.sku)) bySku[i.sku.toUpperCase()]=i; });
-  const SKIP=/MSRP|NT\$|季別|韓幣|₩|價|訂購|零售|下單|售價|金額|合計|品名|顏色|款號|色碼|色號|月份|主題|Drop|品類|大類|性別|Icon|布料|尺寸|系列|商品|材質|備註|上市|ETA|圖|No\.|PAR|KEY/i;
+  const SKIP=/MSRP|NT\$|MOQ|季別|韓幣|₩|價|訂購|零售|下單|售價|金額|合計|品名|顏色|款號|色碼|色號|月份|主題|Drop|品類|大類|性別|Icon|布料|尺寸|系列|商品|材質|備註|上市|ETA|圖|No\.|PAR|KEY/i;
   let branches=null;
   if(wb.Sheets['分店配貨']){ const rows=rowsOf('分店配貨'); let h=-1,hdr=[]; for(let r=0;r<Math.min(rows.length,12);r++){ const t=(rows[r]||[]).map(txt); if(t.includes('KEY')&&t.includes('尺寸')){ h=r; hdr=t; break; } }
     if(h>=0){ const iK=hdr.indexOf('KEY'), iZ=hdr.indexOf('尺寸'), iT=hdr.indexOf('合計'), iE=hdr.indexOf('英文品名'), iC=hdr.indexOf('顏色'); const names=hdr.slice(iZ+1,iT>iZ?iT:undefined).filter(Boolean);
