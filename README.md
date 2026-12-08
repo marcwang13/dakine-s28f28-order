@@ -14,10 +14,11 @@
 - 材質中文：797 款色（dakine.com 材質翻譯，`fab`）；尺寸／重量併在 `dt`。
 
 ## 圖片
-- 297 款色有圖，886 款色待補（`tools/match/款式圖待補清單.tsv`）。配色要名稱完全對上才用，寧缺勿錯。
+- 354 款色有圖，829 款色待補（`tools/match/款式圖待補清單.tsv`）。配色要名稱完全對上才用，寧缺勿錯。
   - 211 款色：dakine.com 原圖 ≥1000px，存 `big/<hash>.jpg` 長邊 1400、縮圖在 `imgs.js`。
   - 86 款色：型錄 PDF 原生解析度裁圖（約 100～330px，不放大；只在型錄色名＝訂單本色名時採用），裁圖放 `tools/match/catalog_crops/`，對照表 `tools/match/catalog_map.json`，`apply_web.py` 讀入。解析度比官網圖低，有高清圖時以官網圖取代（把 id 從 `catalog_map.json` 拿掉）。Daylight LT 衝浪板袋型錄只有兩個袋型（上＝Thruster／Hybrid、下＝Noserider）共用一個 SILVER／BLACK 色，各尺寸共用同一張。
-  - 雪地 551 款色型錄沒有收，474 款色仍缺圖；其餘缺圖多是訂單本配色名與型錄／官網色名不同。
+  - 57 款色：訂單本 xlsx 內嵌小圖（`xl/media`，100×100px，原生尺寸不放大、不銳化），對照表 `tools/match/excel_map.json`，圖檔 `tools/match/excel_imgs/`。優先順序最低：dakine.com 與型錄都沒圖才用，之後有高清圖會自動蓋過。只採用逐張目視確認「圖中顏色＝該款色顏色」的；訂單本常把同一張小圖貼在同款多個顏色的列上（例：365 Backpack 21L 的 NEON GREEN／GERANIUM／WILDWOOD 那幾列貼的是黑色背包圖），這種不採用。產生對照表的腳本：`/workspace/dakine-order/xlsx_img/build_excel.py`（不在 repo）。
+  - 雪地 551 款色型錄沒有收，雪地仍缺圖 474 款色；其餘缺圖多是訂單本配色名與型錄／官網色名不同。
 - `series/sNN.jpg`：型錄系列頁（48 張，已遮掉日期、價格），系列介紹用。
 
 ## 重建

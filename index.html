@@ -728,7 +728,7 @@ function dataNotes(web){
   const L=[nNoP?`台灣建議售價依 Dakine 台灣訂單本；${nNoP}／${ITEMS.length} 款色原表尚未定價，標「定價待定」，定價後另行更新`:'台灣建議售價依 Dakine 台灣訂單本',
     '最終可下單款式、台灣主打款，待確認',
     `到貨月份（ETA）待原廠提供；目前只分季別：S28 春夏、F28 秋冬${nUnk?`（${nUnk} 款色季別待確認）`:''}`,
-    `商品圖：${nImg}／${ITEMS.length} 款色已放原廠官網高清商品圖（同款同色才放），其餘為 S28/F28 新配色或新款，原廠高清圖待補`,
+    `商品圖：${nImg}／${ITEMS.length} 款色已放款式圖（dakine.com 高清圖、型錄裁圖，或部分訂單本內嵌小圖，同款同色才放），其餘為 S28/F28 新配色或新款，原廠高清圖待補`,
     '中文品名、商品說明、材質由艾盟仕依原廠型錄與官網英文資料整理；款號、色碼、尺寸、MOQ 依訂單本'];
   return L;
 }
@@ -2232,7 +2232,7 @@ async function downloadImgs(items,root,zipName,btn){ const msg=$('#i-msg'), lab=
   }catch(e){ msg.textContent=e.message||'下載未完成'; }
   finally{ document.querySelectorAll('#i-series,#i-all').forEach(b=>b.disabled=false); btn.textContent=lab; } }
 $('#i-series').addEventListener('click',e=>{ const sh=S.sheet; const its=ITEMS.filter(i=>i.sheet===sh); if(!its.length) return; downloadImgs(its,'',`DAKINE S28F28 ${fsName(sh)} 商品圖.zip`,e.currentTarget); });
-$('#i-all').addEventListener('click',e=>{ const n=ITEMS.length; if(!confirm(`全部 ${n} 款色的商品圖約 38MB，下載要幾分鐘，建議用電腦。要開始嗎？`)) return; downloadImgs(ITEMS,IMG_ROOT,IMG_ROOT+'.zip',e.currentTarget); });
+$('#i-all').addEventListener('click',e=>{ const n=ITEMS.length; if(!confirm(`全部 ${n} 款色的商品圖約 39MB，下載要幾分鐘，建議用電腦。要開始嗎？`)) return; downloadImgs(ITEMS,IMG_ROOT,IMG_ROOT+'.zip',e.currentTarget); });
 $('#x-file').addEventListener('change',async e=>{ const f=e.target.files[0]; e.target.value=''; if(!f) return; $('#x-msg').textContent='讀取中…';
   try{ const res=await importBook(f); $('#x-msg').textContent='';
     const n=Object.keys(res.qty).length; let q=0; for(const id in res.qty) for(const z in res.qty[id]) q+=res.qty[id][z];
