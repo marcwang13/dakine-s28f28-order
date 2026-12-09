@@ -204,6 +204,9 @@ rep("ws.getColumn(cT).width=8; ws.getColumn(cP).width=11; ws.getColumn(cA).width
 rep("      const pc=row.getCell(cP); pc.value=it.price||null; pc.numFmt='#,##0'; pc.font=F; pc.border=border;\n",
     "      const pc=row.getCell(cP); pc.value=it.price||null; pc.numFmt='#,##0'; pc.font=F; pc.border=border;\n      const mc=row.getCell(cM); mc.value=it.moq||null; mc.font=F; mc.border=border; mc.alignment={horizontal:'center'};\n", 1)
 rep("const SKIP=/MSRP|NT\\$|季別|", "const SKIP=/MSRP|NT\\$|MOQ|季別|", 1)
+# 系列樹狀圖入口（Marc 2026-12-09：訂單系統要同步放系列樹狀圖，放在季節商品資訊旁邊）；樹狀圖本體在 tree/，由 tools/tree/ 產生
+rep('      <button id="v-story" type="button">季節商品資訊</button>\n', '      <button id="v-story" type="button">季節商品資訊</button>\n      <button id="v-tree" type="button">系列樹狀圖</button>\n', 1)
+rep("$('#v-story').addEventListener('click',openStory);", "$('#v-story').addEventListener('click',openStory);\n$('#v-tree').addEventListener('click',()=>window.open('tree/?v=20261209','_blank'));", 1)
 open(R + 'index.html', 'w').write(s)
 print('FAIL', len(FAIL)); [print(' ', f) for f in FAIL]
 print('left', {w: s.count(w) for w in left})

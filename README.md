@@ -27,6 +27,11 @@
 - 下載的 Excel 訂單本在「建議售價(NT$)」右邊加一欄 `MOQ`（原表 MOQ，`data.js` 的 `moq`）：各品類分頁（總數版）與連鎖版的「分店配貨」分頁都有。
 - 匯入對照：`importBook` 的 `SKIP` 加上 `MOQ`，MOQ 欄不會被當成尺寸。網頁卡片版面不變。
 
+## 系列樹狀圖（tree/）
+- 頁首「季節商品資訊」右邊的「系列樹狀圖」按鈕，開新分頁到 `tree/`（網頁版，可篩包袋、點系列展開；右上角可下載 PDF）。
+- 資料直接從 `data.js` 統計：分頁 → 產品線 → 系列（訂單本才有的款依品名併進系列，雪地分 7 組）、款數、款色數、台灣建議售價區間（≤90 佔位價算「部分待定」）。角色標籤與定位圖是艾盟仕內部判斷。
+- 重產：`cd tools/tree && python3 build.py && python3 pdf.py`，再把 `dakine_tree.html`→`tree/index.html`、`img/`→`tree/img/`、PDF→`tree/`。系列對照在 `assign.py`，角色／定位／介紹在 `pos.py`。
+
 ## 重建
 ```
 python3 tools/build_data.py      # 訂單本 → tools/match/base.json（需要 sources/ 原檔）
