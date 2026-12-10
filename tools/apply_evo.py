@@ -46,8 +46,17 @@ grp = collections.defaultdict(list)
 for i in D: grp[i['grp']].append(i)
 prim = lambda i: W([x for x in i['color'].split('・')[0].split('/') if x.strip()][0])
 st = collections.Counter(); MAP = {}
+# 人工確認的配對（2026-12-10 地毯式檢查：款名寫法不同，例：訂單本 Replacement Lens Mirrored／官網 Replacement Lens；Renovation 2.0 的 Coated Combo 色名）
+MAN = json.load(open(R + 'tools/match/evo/manual_map.json')) if os.path.exists(R + 'tools/match/evo/manual_map.json') else {}
 for i in D:
-    if str(i.get('imgSrc', '')).startswith('dakine.com/products/') or i['id'] in OV: continue
+    m = MAN.get(i['id'])
+    if not m or str(i.get('imgSrc', '')).startswith('dakine.com/products/'): continue
+    i['evoOrig'] = [i['doll'], i.pop('ref', ''), i.get('imgSrc', '')]
+    i['doll'] = save(m['img'])
+    i['imgSrc'] = ('dakine.com/products/' + m['url'].split('/products/')[1]) if m['src'] == '官網' else ('evo.com：' + m['url'].split('/products/')[1] + '（' + m['col'] + '）')
+    st['人工確認'] += 1
+for i in D:
+    if str(i.get('imgSrc', '')).startswith('dakine.com/products/') or i['id'] in OV or i['id'] in MAN: continue
     c = byM.get(mt(i['en']), [])
     if not c: continue
     full, p = W(i['color'].split('・')[0]), prim(i)
