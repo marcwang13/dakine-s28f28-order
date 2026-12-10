@@ -2,7 +2,7 @@
 
 全新版本（2026-12-08，Grok Bot），取代舊的 `dk-s28f28-order`。照 DESCENTE 27FW 正式訂貨（DSTC，`dst-27fw-main-order`）架構複製，用 PXG FW27 的 `tools/adapt_from_dstc.py` 改寫：一張卡片＝一款（同款多色列在一起），性別／大類／分頁篩選，尺寸格填數量，下單總覽、下單分析，Excel 訂單本（含款式圖）匯出／匯入。交接規則看 DSTC repo 的 `ORDER_SYSTEMS_HANDOFF.md`（唯一正本）。
 
-**傳單模式**：`config.js` 的 `SUBMIT_URL` 是空的，沒有收單 Apps Script／後台試算表，也沒有登入或管理入口。經銷商挑款填量後下載 Excel 訂單本傳給業務。
+**正式收單（2026-12-10 開通）**：Apps Script `apps-script/Code.gs`（照 DSTC），綁在系統帳號底下的試算表「DAKINE S28F28 線上訂單」，專案名「DAKINE S28F28 收單」；網頁應用程式網址在 `config.js`。Email 驗證碼登入、送單、通知信、我的訂單、管理頁都開了。
 
 ## 資料
 - 來源：Dakine 台灣訂單本（`DAKINE ORDER` 工作表，2,088 列）→ 1,183 款色／488 款。原檔放 `sources/`，**不進 repo**。
