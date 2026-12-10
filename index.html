@@ -805,8 +805,8 @@ tfoot td{font-weight:700;background:var(--sunk)}
   window.claude={ use:async n=> n==='downloads'?downloads : n==='user'?user : n==='db'?(URL_?db:null) : null };
 })();
 </script>
-<script src="data.js?v=20261210e"></script>
-<script src="imgs.js?v=20261210e"></script>
+<script src="data.js?v=20261210g"></script>
+<script src="imgs.js?v=20261210g"></script>
 <script src="pc.js?v=20261208e"></script>
 <script src="rp.js?v=20261208e"></script>
 <script src="story.js?v=20261208e"></script>
@@ -826,10 +826,12 @@ ITEMS.forEach(i=>{ const b=RPB[i.id], r=b&&RPI[b[0]]; if(!r||i.hasRP) return; co
 ITEMS.forEach(i=>{ if(i.hasRP&&RPN[i.id]) i.rpNote=RPN[i.id]; const s=RPS[i.style]; if(!s||i.hasRP) return; const note=s.n.replace('{色}',`${i.color}(${i.cc})`);
   if(s.pri||!i.rpBorrow){ const old=i.ph0||[]; i.photos=[...old,...s.p.map(x=>x[0])]; i.phcap=[...old.map(()=>'原廠配色照'),...s.p.map(x=>x[1])]; i.rpBorrow=note; i.rpBorrowOnly=!old.length; }
   else { i.photos=[...i.photos,...s.p.map(x=>x[0])]; i.phcap=[...i.phcap,...s.p.map(x=>x[1])]; i.rpBorrow+='\n另附同款樣品照：'+note; } });
-const hasImg = h=>!!(h&&(IMG[h]||RP[h]));
+const GALSET=new Set(ITEMS.flatMap(i=>i.gal||[]));   // 細節圖沒有縮圖，Excel 直接抓 big/
+const hasImg = h=>!!(h&&(IMG[h]||RP[h]||GALSET.has(h)));
 const BY = Object.fromEntries(ITEMS.map(i=>[i.id,i]));
 // 顏色示意（2026-12-10）：沒有實體圖的款色，放官網其他商品的同色圖，只看顏色
-ITEMS.forEach(i=>{ if(i.crf&&!(i.photos||[]).length){ i.photos=[i.crf]; i.phcap=[i.crfCap]; i.crfOnly=true; } });
+// 細節圖（2026-12-10）：官網／evo 商品頁的多角度、細節、規格圖，一個款色多張；顏色示意接在最後
+ITEMS.forEach(i=>{ if((i.photos||[]).length) return; const g=i.gal||[], n=g.length; if(n){ i.photos=[...g]; i.phcap=g.map((_,k)=>`${i.galCap}｜${k+1}/${n}`); i.galOnly=true; i.galN=n; } if(i.crf){ i.photos=[...(i.photos||[]),i.crf]; i.phcap=[...(i.phcap||[]),i.crfCap]; if(!n) i.crfOnly=true; } });
 // 單色款式圖：有裁切框的款色，款式圖（卡片、放大、Excel）只顯示該色。it.photos 只放實體圖（配色照），沒有就顯示「實體圖待更新」
 const PC = window.DK_PC || {};
 const big = h=>`big/${h}.jpg`;
@@ -930,7 +932,7 @@ function picHTML(it){
   const ph=it.photos||[];
   const h = it.doll||ph[0];
   const src = h && IMG[h];
-  const sw = `<div class="sw">${it.doll?'<button data-pic="doll">商品圖</button>':''}<button data-pic="photo"${ph.length?'':' disabled title="實體圖待更新"'}${(it.rpBorrow||it.rpNote||it.crfCap)?` title="${esc(it.rpBorrow||it.rpNote||it.crfCap)}"`:''}>${it.crfOnly?'顏色示意':(it.rpBorrowOnly?'同款實體圖':'實體圖')}${ph.length>1?' '+ph.length:''}</button></div>`;
+  const sw = `<div class="sw">${it.doll?'<button data-pic="doll">商品圖</button>':''}<button data-pic="photo"${ph.length?'':' disabled title="實體圖待更新"'}${(it.rpBorrow||it.rpNote||it.crfCap)?` title="${esc(it.rpBorrow||it.rpNote||it.crfCap)}"`:''}>${it.galOnly?'細節圖 '+it.galN+(it.crf?'＋色':''):(it.crfOnly?'顏色示意':(it.rpBorrowOnly?'同款實體圖':'實體圖'))}${(!it.galOnly&&ph.length>1)?' '+ph.length:''}</button></div>`;
   if(!h&&!src) return `<span class="none">圖片待補</span>`;
   const pc=(PC[it.id]&&h&&h===it.doll)?` data-pc="${esc(it.id)}"`:'';
   const fb=src?` onerror="this.onerror=null;this.src='${src}'"`:'';
@@ -979,7 +981,7 @@ function renderLB(anim){
   const cap=(isP&&it.phcap&&it.phcap[LB.i])?`<span class="zm-cap">${esc(it.phcap[LB.i])}</span>`:'';
 
   const arrows=(isP&&ph.length>1)?`<button class="zm-arrow l" data-lb="-1" aria-label="上一張">‹</button><button class="zm-arrow r" data-lb="1" aria-label="下一張">›</button>`:'';
-  const tabs=(it.doll&&ph.length)?`<div class="zm-tabs"><button data-lbk="doll" aria-pressed="${!isP}">款式圖</button><button data-lbk="photo" aria-pressed="${isP}">${it.crfOnly?'顏色示意':'實體圖'}</button></div>`:'';
+  const tabs=(it.doll&&ph.length)?`<div class="zm-tabs"><button data-lbk="doll" aria-pressed="${!isP}">款式圖</button><button data-lbk="photo" aria-pressed="${isP}">${it.galOnly?'細節圖':(it.crfOnly?'顏色示意':'實體圖')}</button></div>`:'';
   const cnt=(isP&&ph.length>1)?`<span class="zm-count">${LB.i+1}/${ph.length}</span>`:'';
   const style=(anim&&LB.ox!=null)?` style="transform-origin:${LB.ox}px ${LB.oy}px"`:'';
   const existing=document.querySelector('#overlay .zm');
@@ -1471,7 +1473,7 @@ VIEWS.forEach(v=>$('#v-'+v).addEventListener('click',()=>setView(v)));
 // 季節商品資訊圖文：sx＝系列圖（series/），pick＝'分頁|系列' 自動抓該系列有圖的商品（同款只取一張，每系列最多 2 款）
 function storyPicks(key){
   const [sh,th]=key.split('|'); const seen=new Set(), out=[];
-  for(const it of ITEMS){ if(it.sheet!==sh||(th&&it.theme!==th&&it.cat!==th)||seen.has(it.grp)) continue; const h=(it.photos&&!it.crfOnly&&it.photos[0])||it.doll; if(!h||!hasImg(h)) continue; seen.add(it.grp); out.push({h,cap:th||it.cat,nm:it.zh,id:it.id}); if(out.length>=(th?2:3)) break; }
+  for(const it of ITEMS){ if(it.sheet!==sh||(th&&it.theme!==th&&it.cat!==th)||seen.has(it.grp)) continue; const h=it.doll||(it.photos&&!it.crfOnly&&it.photos[0]); if(!h||!hasImg(h)) continue; seen.add(it.grp); out.push({h,cap:th||it.cat,nm:it.zh,id:it.id}); if(out.length>=(th?2:3)) break; }
   return out;
 }
 function storyGal(c){
