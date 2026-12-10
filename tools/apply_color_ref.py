@@ -49,7 +49,13 @@ def save(u):
     th = im.copy(); th.thumbnail((200, 200), Image.LANCZOS); bb = io.BytesIO(); th.save(bb, 'JPEG', quality=72)
     THUMB[h] = 'data:image/jpeg;base64,' + base64.b64encode(bb.getvalue()).decode()
     return h
-SRC_RANK = lambda x: (0 if re.match(r'BLACK(?! COATED)', x['color']) else 1, 0 if str(x.get('imgSrc', '')).startswith('dakine.com') else 1 if str(x.get('imgSrc', '')).startswith('型錄') else 2)
+SRC_RANK = lambda x, me=None: ((('COATED' in x['color']) != ('COATED' in (me or {}).get('color', ''))), 0 if re.match(r'BLACK(?! COATED)', x['color']) else 1, 0 if str(x.get('imgSrc', '')).startswith('dakine.com') else 1 if str(x.get('imgSrc', '')).startswith('型錄') else 2)
+_src = open(R + 'tools/apply_web.py').read(); _ns = {'__file__': R + 'tools/apply_web.py'}; exec(_src[:_src.index("CN = lambda")], _ns); _tok = _ns['tok']
+_F = {'BACKPACK','BAG','PACK','MENS','UNISEX','HAT','SET','OF','2'}
+_mt = lambda x: frozenset(w for w in _tok(x.replace("Women's", 'Womens')) if w not in _F)
+def diffmodel(i):   # 示意圖寫的款名（「…」）和本款不同，例：Boot Backpack 50L 借到 Boot BackPack DLX 75L
+    m = re.search(r'「([^」]+)」', i.get('ref') or '')
+    return bool(m) and _mt(m.group(1)) != _mt(i['en'])
 real = lambda x: x.get('doll') and not x.get('ref') and not x.get('refTag') and '共用' not in str(x.get('imgSrc', ''))
 grp = collections.defaultdict(list)
 for i in D: grp[i['grp']].append(i)
@@ -63,11 +69,11 @@ for i in D:
     col = i['color'].split('・')[0]; seg = col.split('/')[0].strip()
     c = [] if seg in ('ASSORTED', '') else (web.get(CN(col)) or web.get(CN(seg)) or by_prefix(seg))   # ASSORTED 不是顏色
     w = sorted(c, key=RANK)[0] if c else None
-    sib0 = sorted([x for x in grp[i['grp']] if real(x)], key=SRC_RANK)
+    sib0 = sorted([x for x in grp[i['grp']] if real(x)], key=lambda x: SRC_RANK(x, i))
     if w and seg.startswith('BLACK') and ('同色系' in i['ref'] or (sib0 and sib0[0]['color'].startswith('BLACK') and ('近似款' in i['ref'] or '色別非本色' in i['ref'] or '本款其他顏色' in i['ref']))):
         w = None   # 黑色款：主圖本來就是黑的，不用再放黑色示意
-    sib = sorted([x for x in grp[i['grp']] if real(x)], key=SRC_RANK)
-    near = '近似款' in i['ref'] or '色別非本色' in i['ref'] or '本款其他顏色' in i['ref']   # 原示意圖不是本款、或是本款但顏色不對
+    sib = sorted([x for x in grp[i['grp']] if real(x)], key=lambda x: SRC_RANK(x, i))
+    near = diffmodel(i) or '近似款' in i['ref'] or '色別非本色' in i['ref'] or '本款其他顏色' in i['ref']   # 原示意圖不是本款、或是本款但顏色不對
     if w:
         i['crf'] = save(w['img'])
         i['crfCap'] = f"顏色示意：{w['src']}「{w['mdl']}」{w['col']} 色（不是本款，只看顏色）"
