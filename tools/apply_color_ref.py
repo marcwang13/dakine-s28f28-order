@@ -1,6 +1,6 @@
 # DAKINE：示意圖款色改成「本款他色款式圖＋官網同色示意」（Marc 2026-12-10 規則：
 #   同一款只要有一個顏色有真圖，其他顏色的主圖用那張看款式；顏色另外抓官網任何商品的同色圖，只看顏色，不用同款）。
-# - crf／crfCap：顏色示意圖（官網任一商品，色名＝訂單本全名，或＝主色那一段），前台放在「顏色示意」按鈕（原實體圖位置），Excel 放實體圖欄＋備註註明。
+# - crf／crfCap：顏色示意圖（Dakine 官網＋evo.com 任一商品，色名＝訂單本全名，或＝主色那一段），前台放在「顏色示意」按鈕（原實體圖位置），Excel 放實體圖欄＋備註註明。
 # - 同款有真圖（dakine.com／型錄／訂單本同色圖，不含共用小圖），且原本示意圖是近似款或色別不對 → 主圖換成本款他色真圖（黑色款優先），黃標「本款他色」。
 #   原本示意圖已是官網同款同色系舊季圖的，主圖保留，只加顏色示意。
 # - 同款沒有真圖：主圖維持原本示意圖，有同色就加顏色示意。
@@ -18,7 +18,21 @@ web = collections.defaultdict(list)
 for p in P:
     m = re.match(r'^(.*?)\s+-\s+([^-]+)$', p['title'])
     if m and p['images']:
-        web[CN(m.group(2))].append(dict(mdl=m.group(1).strip(), col=m.group(2).strip(), handle=p['handle'], img=p['images'][0]['src'].split('?')[0], pt=p.get('product_type', '')))
+        web[CN(m.group(2))].append(dict(mdl=m.group(1).strip(), col=m.group(2).strip(), handle=p['handle'], img=p['images'][0]['src'].split('?')[0], pt=p.get('product_type', ''), src='Dakine 官網', url='https://www.dakine.com/products/' + p['handle']))
+# 2026-12-10 加入 evo.com 的 Dakine 款色（色名比官網多很多，含 S28／F28 新色）
+EVO = json.load(open(R + 'tools/match/evo/evo_colors.json'))
+for e in EVO:
+    if e['col'] in ('Default Title', ''): continue
+    web[CN(e['col'])].append(dict(mdl=e['mdl'], col=e['col'], handle='', img=e['img'], pt=e.get('pt', ''), src='evo.com', url=e['url']))
+WORDS = lambda c: [w for w in re.split(r'[^A-Z0-9]+', c.upper()) if w and w != 'COMBO']
+starts = collections.defaultdict(list)   # 主色開頭（evo 常寫 Dark Blue Navy Combo、Neon Coral Pear Coated）
+for k, v in list(web.items()):
+    for w in v: starts[' '.join(WORDS(w['col'])[:3])].append(w)
+def by_prefix(seg):
+    p = WORDS(seg); out = []
+    for k, v in starts.items():
+        if k.split()[:len(p)] == p: out += v
+    return out
 # 同色候選排序：包袋優先（色塊大、看得清楚），其次手套／帽，最後小配件
 RANK = lambda w: (0 if re.search(r'Backpack|Duffle|Tote|Hip Pack|Bag', w['mdl']) else 1 if re.search(r'Glove|Mitt|Hat|Trucker|Beanie|Cap', w['mdl']) else 2, w['mdl'])
 def save(u):
@@ -47,7 +61,7 @@ MAP = {}; st = collections.Counter()
 for i in D:
     if not i.get('ref'): continue
     col = i['color'].split('・')[0]; seg = col.split('/')[0].strip()
-    c = web.get(CN(col)) or web.get(CN(seg)) or []
+    c = [] if seg in ('ASSORTED', '') else (web.get(CN(col)) or web.get(CN(seg)) or by_prefix(seg))   # ASSORTED 不是顏色
     w = sorted(c, key=RANK)[0] if c else None
     sib0 = sorted([x for x in grp[i['grp']] if real(x)], key=SRC_RANK)
     if w and seg.startswith('BLACK') and ('同色系' in i['ref'] or (sib0 and sib0[0]['color'].startswith('BLACK') and ('近似款' in i['ref'] or '色別非本色' in i['ref'] or '本款其他顏色' in i['ref']))):
@@ -56,14 +70,14 @@ for i in D:
     near = '近似款' in i['ref'] or '色別非本色' in i['ref'] or '本款其他顏色' in i['ref']   # 原示意圖不是本款、或是本款但顏色不對
     if w:
         i['crf'] = save(w['img'])
-        i['crfCap'] = f"顏色示意：官網「{w['mdl']}」{w['col']} 色（不是本款，只看顏色）"
+        i['crfCap'] = f"顏色示意：{w['src']}「{w['mdl']}」{w['col']} 色（不是本款，只看顏色）"
     if sib and near:
         x = sib[0]; i['refOrig'] = [i['doll'], i['ref'], i.get('imgSrc', '')]
         i['doll'] = x['doll']; i['refTag'] = '本款他色'
         i['ref'] = f"款式圖是本款「{x['color']}」色，看款式用；" + ('顏色請看「顏色示意」' if w else '這個顏色官網還沒有圖，色別以實品為準')
         i['imgSrc'] = '本款他色（' + str(x.get('imgSrc', '')) + '）'
     st[('本款他色' if i.get('refTag') else '原示意圖') + ('＋顏色示意' if w else '')] += 1
-    MAP[i['id']] = dict(color=i['color'], crf=w and dict(mdl=w['mdl'], col=w['col'], url='https://www.dakine.com/products/' + w['handle']), sib=sib[0]['id'] if (sib and i.get('refTag')) else '')
+    MAP[i['id']] = dict(color=i['color'], crf=w and dict(mdl=w['mdl'], col=w['col'], src=w['src'], url=w['url']), sib=sib[0]['id'] if (sib and i.get('refTag')) else '')
 json.dump(MAP, open(R + 'tools/match/color_ref_map.json', 'w'), ensure_ascii=False, indent=1)
 open(R + 'data.js', 'w').write(head + '\nwindow.SDR_ITEMS=' + json.dumps(D, ensure_ascii=False) + tail)
 used = {i['doll'] for i in D if i.get('doll')} | {i['crf'] for i in D if i.get('crf')}

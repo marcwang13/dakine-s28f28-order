@@ -1,487 +1,533 @@
 {
  "D.101.6864.411": {
   "color": "DARK BLUE/GLACIER GRAY",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Dark Blue",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.2772.631": {
   "color": "GERANIUM/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Geranium",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.2772.912": {
   "color": "MUSHROOM HAZE/SNOWY PEAKS",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Mushroom Haze",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.2773.321": {
   "color": "NEON GREEN/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Neon Green",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.2773.760": {
   "color": "DIJON/BEACH BALL/BLACK/ZINFANDEL/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Heli Daypack LT 18L Backpack",
+   "col": "Dijon Yellow Combo",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289395-dakine-heli-daypack-lt-18l-backpack"
+  },
   "sib": ""
  },
  "D.101.2773.924": {
   "color": "WILDWOOD/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Wildwood",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.6860.907": {
   "color": "WHITE BLACK GRID/PUREED PUMPKIN/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "White Black Grid Combo",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.6861.911": {
   "color": "DENIM/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Denim",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.6862.907": {
   "color": "WHITE BLACK GRID/PUREED PUMPKIN/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "White Black Grid Combo",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.2775.331": {
   "color": "FROSTY SPRUCE/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Frosty Spruce Waxed",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.2775.631": {
   "color": "GERANIUM/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Geranium",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.2751.321": {
   "color": "NEON GREEN/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Neon Green",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.6863.911": {
   "color": "DENIM/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Denim",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.2782.321": {
   "color": "NEON GREEN/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Neon Green",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.2782.331": {
   "color": "FROSTY SPRUCE/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Frosty Spruce Waxed",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.2782.431": {
   "color": "DARK BLUE/NEON GREEN/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Dark Blue",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.2782.907": {
   "color": "WHITE BLACK GRID/PUREED PUMPKIN/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "White Black Grid Combo",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.2782.924": {
   "color": "WILDWOOD/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Wildwood",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.2782.951": {
   "color": "LANI CORAL/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Lani Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.2783.463": {
   "color": "DARK BLUE/BLACK/POST IT GREEN/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Dark Blue",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.2783.631": {
   "color": "GERANIUM/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Geranium",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.2783.907": {
   "color": "WHITE BLACK GRID/PUREED PUMPKIN/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "White Black Grid Combo",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.2785.321": {
   "color": "NEON GREEN/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Neon Green",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.2785.924": {
   "color": "WILDWOOD/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Wildwood",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.6865.911": {
   "color": "DENIM/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Denim",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.2717.321": {
   "color": "NEON GREEN/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Neon Green",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.2717.924": {
   "color": "WILDWOOD/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Wildwood",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.6787.041": {
   "color": "CARBON HEATHER/WHITE",
   "crf": {
-   "mdl": "365 Carry On Roller Bag LT 40L",
-   "col": "Carbon Heather",
-   "url": "https://www.dakine.com/products/365-carry-on-roller-bag-lt-40l-carbon-heather"
+   "mdl": "365 Carry On LT 40L Roller Bag",
+   "col": "CARBON HEATHER/WHITE",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/274770-dakine-365-carry-on-lt-40l-roller-bag"
   },
   "sib": ""
  },
  "D.101.2718.321": {
   "color": "NEON GREEN/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Neon Green",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.6788.041": {
   "color": "CARBON HEATHER/WHITE",
   "crf": {
-   "mdl": "365 Carry On Roller Bag LT 40L",
-   "col": "Carbon Heather",
-   "url": "https://www.dakine.com/products/365-carry-on-roller-bag-lt-40l-carbon-heather"
+   "mdl": "365 Carry On LT 40L Roller Bag",
+   "col": "CARBON HEATHER/WHITE",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/274770-dakine-365-carry-on-lt-40l-roller-bag"
   },
   "sib": ""
  },
  "D.101.6844.910": {
   "color": "DENIM/NIGHT SKY",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Denim",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": "D.101.6786.041"
- },
- "D.101.2721.270": {
-  "color": "STONE/WHITE",
-  "crf": {
-   "mdl": "Trekker Buttondown Button Down Shirt",
-   "col": "Stone",
-   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
-  },
-  "sib": ""
- },
- "D.101.2721.321": {
-  "color": "NEON GREEN/WHITE",
-  "crf": null,
-  "sib": ""
- },
- "D.101.2721.331": {
-  "color": "FROSTY SPRUCE/WHITE",
-  "crf": null,
-  "sib": ""
- },
- "D.101.2721.631": {
-  "color": "GERANIUM/WHITE",
-  "crf": null,
-  "sib": ""
- },
- "D.101.2721.907": {
-  "color": "WHITE BLACK GRID/PUREED PUMPKIN/WHITE",
-  "crf": null,
-  "sib": ""
- },
- "D.101.2721.912": {
-  "color": "MUSHROOM HAZE/SNOWY PEAKS",
-  "crf": null,
-  "sib": ""
- },
- "D.101.2721.937": {
-  "color": "WILDWOOD/SNOWY PEAKS",
-  "crf": null,
-  "sib": ""
- },
- "D.101.2721.951": {
-  "color": "LANI CORAL/WHITE",
-  "crf": null,
-  "sib": ""
- },
- "D.101.6848.411": {
-  "color": "DARK BLUE/WHITE",
-  "crf": null,
-  "sib": ""
- },
- "D.101.6849.911": {
-  "color": "DENIM/WHITE",
-  "crf": null,
-  "sib": ""
- },
- "D.101.2719.270": {
-  "color": "STONE/WHITE",
-  "crf": {
-   "mdl": "Trekker Buttondown Button Down Shirt",
-   "col": "Stone",
-   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
-  },
-  "sib": ""
- },
- "D.101.2719.321": {
-  "color": "NEON GREEN/WHITE",
-  "crf": null,
-  "sib": ""
- },
- "D.101.2719.331": {
-  "color": "FROSTY SPRUCE/WHITE",
-  "crf": null,
-  "sib": ""
- },
- "D.101.2719.631": {
-  "color": "GERANIUM/WHITE",
-  "crf": null,
-  "sib": ""
- },
- "D.101.2719.907": {
-  "color": "WHITE BLACK GRID/PUREED PUMPKIN/WHITE",
-  "crf": null,
-  "sib": ""
- },
- "D.101.2719.912": {
-  "color": "MUSHROOM HAZE/SNOWY PEAKS",
-  "crf": null,
-  "sib": ""
- },
- "D.101.2719.924": {
-  "color": "WILDWOOD/WHITE",
-  "crf": null,
-  "sib": ""
- },
- "D.101.2719.951": {
-  "color": "LANI CORAL/WHITE",
-  "crf": null,
-  "sib": ""
- },
- "D.101.6846.411": {
-  "color": "DARK BLUE/WHITE",
-  "crf": null,
-  "sib": ""
- },
- "D.101.6847.911": {
-  "color": "DENIM/WHITE",
-  "crf": null,
-  "sib": ""
  },
  "D.101.6295.038": {
   "color": "BLACK/CASTLEROCK",
   "crf": {
-   "mdl": "365 Backpack 21L",
-   "col": "Black",
-   "url": "https://www.dakine.com/products/365-pack-21l-black"
+   "mdl": "EQ 2.0 35L Duffle Bag",
+   "col": "Black/Castlerock",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289024-dakine-eq-2-0-35l-duffle-bag"
   },
   "sib": ""
  },
  "D.101.6295.336": {
   "color": "NEON GREEN/BLACK",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Neon Green",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.6295.620": {
   "color": "GERANIUM/BLACK",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Geranium",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.6295.910": {
   "color": "DENIM/NIGHT SKY",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Denim",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.2723.089": {
   "color": "BLACK RIPSTOP/WHITE",
   "crf": {
-   "mdl": "Method Backpack DLX 28L",
+   "mdl": "Jo Jo Crossbody Bag",
    "col": "Black Ripstop",
-   "url": "https://www.dakine.com/products/method-backpack-dlx-28l-black-ripstop"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/231594-dakine-jo-jo-crossbody-bag"
   },
   "sib": ""
  },
  "D.101.2723.270": {
   "color": "STONE/WHITE",
   "crf": {
-   "mdl": "Trekker Buttondown Button Down Shirt",
+   "mdl": "Heli 12L Backpack - Women's",
    "col": "Stone",
-   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/176308-dakine-heli-12l-backpack-women-s"
   },
   "sib": ""
  },
  "D.101.6855.911": {
   "color": "DENIM/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Denim",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.2742.631": {
   "color": "GERANIUM/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Geranium",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.2742.951": {
   "color": "LANI CORAL/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Lani Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.3978.810": {
   "color": "NEON CORAL/SNOW PEAR",
-  "crf": null,
+  "crf": {
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
+  },
   "sib": ""
  },
  "D.101.3978.951": {
   "color": "LANI CORAL/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Lani Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.3978.979": {
   "color": "WHITE BLACK GRID/PUREED PUMPKIN/BLACK",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "White Black Grid Combo",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.3517.810": {
   "color": "NEON CORAL/SNOW PEAR",
-  "crf": null,
-  "sib": ""
- },
- "D.101.3517.951": {
-  "color": "LANI CORAL/WHITE",
-  "crf": null,
-  "sib": ""
- },
- "D.101.3517.979": {
-  "color": "WHITE BLACK GRID/PUREED PUMPKIN/BLACK",
-  "crf": null,
+  "crf": {
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
+  },
   "sib": ""
  },
  "D.101.5941.016": {
   "color": "BLACK/GLACIER GRAY",
   "crf": {
-   "mdl": "Toddler Brat Mitts",
+   "mdl": "Brat Mittens - Toddlers'",
    "col": "Black/Glacier Gray",
-   "url": "https://www.dakine.com/products/toddler-brat-mitts-black-glacier-gray"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/252003-dakine-brat-mittens-toddlers"
   },
   "sib": ""
  },
  "D.101.5941.168": {
   "color": "WHITE/BLACK/PUREED PUMPKIN/GLACIER GRAY/BLACK",
   "crf": {
-   "mdl": "Womens Camaro Short Mitts",
+   "mdl": "Daylight Hybrid Surfboard Bag",
    "col": "White",
-   "url": "https://www.dakine.com/products/womens-camaro-short-mitts-white"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/176625-dakine-daylight-hybrid-surfboard-bag"
   },
   "sib": ""
  },
  "D.101.5941.220": {
   "color": "STONE/BLACK/SNOW PEAR/BLACK",
   "crf": {
-   "mdl": "Trekker Buttondown Button Down Shirt",
+   "mdl": "Heli 12L Backpack - Women's",
    "col": "Stone",
-   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/176308-dakine-heli-12l-backpack-women-s"
   },
   "sib": ""
  },
  "D.101.5941.460": {
   "color": "DARK BLUE/NAVY/POST IT GREEN/BLACK/GLACIER GRAY",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Dark Blue",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.5941.706": {
   "color": "DIJON/BEACH BALL/BLACK/ZINFANDEL/PUREED PUMPKIN",
-  "crf": null,
+  "crf": {
+   "mdl": "Heli Daypack LT 18L Backpack",
+   "col": "Dijon Yellow Combo",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289395-dakine-heli-daypack-lt-18l-backpack"
+  },
   "sib": ""
  },
  "D.101.5941.868": {
   "color": "NEON CORAL/GERANIUM/PLACID BLUE/SNOW PEAR",
-  "crf": null,
-  "sib": ""
- },
- "D.101.5942.016": {
-  "color": "BLACK/GLACIER GRAY",
   "crf": {
-   "mdl": "Toddler Brat Mitts",
-   "col": "Black/Glacier Gray",
-   "url": "https://www.dakine.com/products/toddler-brat-mitts-black-glacier-gray"
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
   },
-  "sib": ""
- },
- "D.101.5942.168": {
-  "color": "WHITE/BLACK/PUREED PUMPKIN/GLACIER GRAY/BLACK",
-  "crf": {
-   "mdl": "Womens Camaro Short Mitts",
-   "col": "White",
-   "url": "https://www.dakine.com/products/womens-camaro-short-mitts-white"
-  },
-  "sib": ""
- },
- "D.101.5942.220": {
-  "color": "STONE/BLACK/SNOW PEAR/BLACK",
-  "crf": {
-   "mdl": "Trekker Buttondown Button Down Shirt",
-   "col": "Stone",
-   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
-  },
-  "sib": ""
- },
- "D.101.5942.436": {
-  "color": "DARK BLUE/NAVY/BLACK/POST IT GREEN/GLACIER GRAY",
-  "crf": null,
-  "sib": ""
- },
- "D.101.5942.706": {
-  "color": "DIJON/BEACH BALL/BLACK/ZINFANDEL/PUREED PUMPKIN",
-  "crf": null,
   "sib": ""
  },
  "D.101.5942.864": {
   "color": "NEON CORAL/BLACK/GERANIUM/PLACID BLUE/SNOW PEAR",
-  "crf": null,
-  "sib": ""
+  "crf": {
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
+  },
+  "sib": "D.101.5942.016"
  },
  "D.101.5946.023": {
   "color": "BLACK/GLACIER GRAY",
   "crf": {
-   "mdl": "Toddler Brat Mitts",
+   "mdl": "Brat Mittens - Toddlers'",
    "col": "Black/Glacier Gray",
-   "url": "https://www.dakine.com/products/toddler-brat-mitts-black-glacier-gray"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/252003-dakine-brat-mittens-toddlers"
   },
-  "sib": ""
- },
- "D.101.5946.148": {
-  "color": "WHITE/BLACK/PUREED PUMPKIN/BLACK",
-  "crf": {
-   "mdl": "Womens Camaro Short Mitts",
-   "col": "White",
-   "url": "https://www.dakine.com/products/womens-camaro-short-mitts-white"
-  },
-  "sib": ""
- },
- "D.101.5946.220": {
-  "color": "STONE/BLACK/SNOW PEAR/BLACK",
-  "crf": {
-   "mdl": "Trekker Buttondown Button Down Shirt",
-   "col": "Stone",
-   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
-  },
-  "sib": ""
- },
- "D.101.5946.460": {
-  "color": "DARK BLUE/NAVY/POST IT GREEN/BLACK/GLACIER GRAY",
-  "crf": null,
-  "sib": ""
- },
- "D.101.5946.706": {
-  "color": "DIJON/BEACH BALL/BLACK/ZINFANDEL/PUREED PUMPKIN",
-  "crf": null,
-  "sib": ""
+  "sib": "D.101.5946.148"
  },
  "D.101.5946.863": {
   "color": "NEON CORAL/BLACK/PLACID BLUE/SNOW PEAR",
-  "crf": null,
-  "sib": ""
+  "crf": {
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
+  },
+  "sib": "D.101.5946.148"
  },
  "D.101.6857.010": {
   "color": "BLACK/WHITE",
@@ -490,27 +536,52 @@
  },
  "D.101.6858.907": {
   "color": "WHITE BLACK GRID/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "White Black Grid Combo",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.6859.911": {
   "color": "DENIM/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Denim",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.3176.631": {
   "color": "GERANIUM/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Geranium",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.3176.912": {
   "color": "MUSHROOM HAZE/SNOWY PEAKS",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Mushroom Haze",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.3176.951": {
   "color": "LANI CORAL/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Lani Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.6856.010": {
@@ -520,41 +591,72 @@
  },
  "D.101.2329.951": {
   "color": "LANI CORAL/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Lani Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.5193.041": {
   "color": "CARBON HEATHER/WHITE",
   "crf": {
-   "mdl": "365 Carry On Roller Bag LT 40L",
-   "col": "Carbon Heather",
-   "url": "https://www.dakine.com/products/365-carry-on-roller-bag-lt-40l-carbon-heather"
+   "mdl": "365 Carry On LT 40L Roller Bag",
+   "col": "CARBON HEATHER/WHITE",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/274770-dakine-365-carry-on-lt-40l-roller-bag"
   },
   "sib": ""
  },
  "D.101.6851.911": {
   "color": "DENIM/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Denim",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.2752.631": {
   "color": "GERANIUM/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Geranium",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.2752.912": {
   "color": "MUSHROOM HAZE/SNOWY PEAKS",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Mushroom Haze",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.6850.911": {
   "color": "DENIM/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Denim",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.2753.912": {
   "color": "MUSHROOM HAZE/SNOWY PEAKS",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Mushroom Haze",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.2756.308": {
@@ -564,12 +666,22 @@
  },
  "D.101.2756.981": {
   "color": "WHITE BLACK GRID/PUREED PUMPKIN/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "White Black Grid Combo",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.8472.860": {
   "color": "NEON CORAL/ZINFANDEL/BLACK/PLACID BLUE/SNOW PEAR",
-  "crf": null,
+  "crf": {
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
+  },
   "sib": ""
  },
  "D.101.6404.040": {
@@ -579,104 +691,152 @@
  },
  "D.101.6404.860": {
   "color": "NEON CORAL/ZINFANDEL/BLACK/PLACID BLUE/SNOW PEAR",
-  "crf": null,
+  "crf": {
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
+  },
   "sib": ""
  },
  "D.101.5045.335": {
   "color": "ROSIN/WHITE",
   "crf": {
-   "mdl": "365 Backpack 21L",
-   "col": "Rosin",
-   "url": "https://www.dakine.com/products/365-backpack-21l-rosin"
+   "mdl": "365 21L Backpack",
+   "col": "ROSIN/WHITE",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/269149-dakine-365-21l-backpack"
   },
   "sib": ""
  },
  "D.101.5045.907": {
   "color": "WHITE BLACK GRID/PUREED PUMPKIN/WHITE",
-  "crf": null,
-  "sib": ""
- },
- "D.101.5046.335": {
-  "color": "ROSIN/WHITE",
   "crf": {
-   "mdl": "365 Backpack 21L",
-   "col": "Rosin",
-   "url": "https://www.dakine.com/products/365-backpack-21l-rosin"
+   "mdl": "Campus 25L Backpack",
+   "col": "White Black Grid Combo",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
   },
-  "sib": ""
- },
- "D.101.5046.907": {
-  "color": "WHITE BLACK GRID/PUREED PUMPKIN/WHITE",
-  "crf": null,
-  "sib": ""
- },
- "D.101.6842.866": {
-  "color": "NEON CORAL/BLACK/ZINFANDEL/SNOW PEAR",
-  "crf": null,
   "sib": ""
  },
  "D.101.5936.979": {
   "color": "WHITE BLACK GRID/PUREED PUMPKIN/BLACK",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "White Black Grid Combo",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.6840.866": {
   "color": "NEON CORAL/BLACK/ZINFANDEL/SNOW PEAR",
-  "crf": null,
+  "crf": {
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
+  },
   "sib": ""
  },
  "D.101.5939.979": {
   "color": "WHITE BLACK GRID/PUREED PUMPKIN/BLACK",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "White Black Grid Combo",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.8135.860": {
   "color": "NEON CORAL/ZINFANDEL/BLACK/PLACID BLUE/SNOW PEAR",
-  "crf": null,
+  "crf": {
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
+  },
   "sib": ""
  },
  "D.101.3516.047": {
   "color": "CASTLEROCK/BLACK",
   "crf": {
-   "mdl": "Atlas Backpack 2.0 28L",
-   "col": "Castlerock",
-   "url": "https://www.dakine.com/products/atlas-backpack-2-0-28l-castlerock"
+   "mdl": "Atlas 2.0 28L Backpack",
+   "col": "Castlerock/Black",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/288952-dakine-atlas-2-0-28l-backpack"
   },
   "sib": ""
  },
  "D.101.3516.329": {
   "color": "FROSTY SPRUCE/BLACK",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Frosty Spruce Waxed",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.3516.433": {
   "color": "DARK BLUE/NAVY/POST IT GREEN/GLACIER GRAY",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Dark Blue",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": "D.101.3516.016"
  },
  "D.101.3516.918": {
   "color": "WHITE BLACK GRID/PUREED PUMPKIN",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "White Black Grid Combo",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.3515.329": {
   "color": "FROSTY SPRUCE/BLACK",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Frosty Spruce Waxed",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.3515.433": {
   "color": "DARK BLUE/NAVY/POST IT GREEN/GLACIER GRAY",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Dark Blue",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": "D.101.3515.016"
  },
  "D.101.3515.918": {
   "color": "WHITE BLACK GRID/PUREED PUMPKIN",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "White Black Grid Combo",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.6825.210": {
   "color": "CHICORY COFFEE/BLACK",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "CHICORY COFFEE/WHITE",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.7837.027": {
@@ -686,17 +846,32 @@
  },
  "D.101.7837.810": {
   "color": "NEON CORAL/SNOW PEAR",
-  "crf": null,
+  "crf": {
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
+  },
   "sib": ""
  },
  "D.101.6839.866": {
   "color": "NEON CORAL/BLACK/ZINFANDEL/SNOW PEAR",
-  "crf": null,
+  "crf": {
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
+  },
   "sib": ""
  },
  "D.101.5938.979": {
   "color": "WHITE BLACK GRID/PUREED PUMPKIN/BLACK",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "White Black Grid Combo",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.8137.304": {
@@ -711,174 +886,62 @@
  },
  "D.101.8068.863": {
   "color": "NEON CORAL/BLACK/ZINFANDEL/PLACID BLUE/SNOW PEAR",
-  "crf": null,
+  "crf": {
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
+  },
   "sib": ""
  },
  "D.101.1966.010": {
   "color": "BLACK/WHITE",
   "crf": {
-   "mdl": "Tour Unstructured Ballcap",
+   "mdl": "365 28L Backpack",
    "col": "Black/White",
-   "url": "https://www.dakine.com/products/tour-unstructured-ballcap-black-white"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/278106-dakine-365-28l-backpack"
   },
-  "sib": ""
- },
- "D.101.0885.002": {
-  "color": "BLACK/BLACK",
-  "crf": null,
-  "sib": ""
- },
- "D.101.6793.041": {
-  "color": "CARBON HEATHER/WHITE",
-  "crf": {
-   "mdl": "365 Carry On Roller Bag LT 40L",
-   "col": "Carbon Heather",
-   "url": "https://www.dakine.com/products/365-carry-on-roller-bag-lt-40l-carbon-heather"
-  },
-  "sib": ""
- },
- "D.101.3989.220": {
-  "color": "STONE/BLACK/SNOW PEAR/BLACK",
-  "crf": {
-   "mdl": "Trekker Buttondown Button Down Shirt",
-   "col": "Stone",
-   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
-  },
-  "sib": ""
- },
- "D.101.3989.979": {
-  "color": "WHITE BLACK GRID/PUREED PUMPKIN/BLACK",
-  "crf": null,
-  "sib": ""
- },
- "D.101.3990.220": {
-  "color": "STONE/BLACK/SNOW PEAR/BLACK",
-  "crf": {
-   "mdl": "Trekker Buttondown Button Down Shirt",
-   "col": "Stone",
-   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
-  },
-  "sib": ""
- },
- "D.101.3990.979": {
-  "color": "WHITE BLACK GRID/PUREED PUMPKIN/BLACK",
-  "crf": null,
   "sib": ""
  },
  "D.101.6817.810": {
   "color": "NEON CORAL/SNOW PEAR",
-  "crf": null,
-  "sib": ""
- },
- "D.101.3191.002": {
-  "color": "BLACK/BLACK",
   "crf": {
-   "mdl": "Detention Mini Backpack 8L",
-   "col": "Black/Black",
-   "url": "https://www.dakine.com/products/detention-mini-backpack-8l-black-black"
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
   },
   "sib": ""
- },
- "D.101.3191.205": {
-  "color": "STONE/BLACK/SNOW PEAR/BLACK",
-  "crf": {
-   "mdl": "Trekker Buttondown Button Down Shirt",
-   "col": "Stone",
-   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
-  },
-  "sib": ""
- },
- "D.101.2917.002": {
-  "color": "BLACK/BLACK",
-  "crf": {
-   "mdl": "Detention Mini Backpack 8L",
-   "col": "Black/Black",
-   "url": "https://www.dakine.com/products/detention-mini-backpack-8l-black-black"
-  },
-  "sib": "D.101.6805.009"
- },
- "D.101.2917.220": {
-  "color": "STONE/BLACK/SNOW PEAR/BLACK",
-  "crf": {
-   "mdl": "Trekker Buttondown Button Down Shirt",
-   "col": "Stone",
-   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
-  },
-  "sib": "D.101.6805.009"
  },
  "D.101.7835.810": {
   "color": "NEON CORAL/SNOW PEAR",
-  "crf": null,
+  "crf": {
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
+  },
   "sib": "D.101.7835.027"
- },
- "D.101.2923.907": {
-  "color": "WHITE BLACK GRID/PUREED PUMPKIN/WHITE",
-  "crf": null,
-  "sib": ""
- },
- "D.101.3993.979": {
-  "color": "WHITE BLACK GRID/PUREED PUMPKIN/BLACK",
-  "crf": null,
-  "sib": ""
  },
  "D.101.0887.220": {
   "color": "STONE/BLACK/SNOW PEAR/BLACK",
   "crf": {
-   "mdl": "Trekker Buttondown Button Down Shirt",
+   "mdl": "Heli 12L Backpack - Women's",
    "col": "Stone",
-   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
-  },
-  "sib": ""
- },
- "D.101.3994.220": {
-  "color": "STONE/BLACK/SNOW PEAR/BLACK",
-  "crf": {
-   "mdl": "Trekker Buttondown Button Down Shirt",
-   "col": "Stone",
-   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
-  },
-  "sib": ""
- },
- "D.101.3994.979": {
-  "color": "WHITE BLACK GRID/PUREED PUMPKIN/BLACK",
-  "crf": null,
-  "sib": ""
- },
- "D.101.3996.220": {
-  "color": "STONE/BLACK/SNOW PEAR/BLACK",
-  "crf": {
-   "mdl": "Trekker Buttondown Button Down Shirt",
-   "col": "Stone",
-   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
-  },
-  "sib": ""
- },
- "D.101.3996.334": {
-  "color": "ROSIN/BLACK",
-  "crf": {
-   "mdl": "365 Backpack 21L",
-   "col": "Rosin",
-   "url": "https://www.dakine.com/products/365-backpack-21l-rosin"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/176308-dakine-heli-12l-backpack-women-s"
   },
   "sib": ""
  },
  "D.101.3996.979": {
   "color": "WHITE BLACK GRID/PUREED PUMPKIN/BLACK",
-  "crf": null,
-  "sib": ""
- },
- "D.101.3995.220": {
-  "color": "STONE/BLACK/SNOW PEAR/BLACK",
   "crf": {
-   "mdl": "Trekker Buttondown Button Down Shirt",
-   "col": "Stone",
-   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
+   "mdl": "Campus 25L Backpack",
+   "col": "White Black Grid Combo",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
   },
-  "sib": ""
- },
- "D.101.3995.979": {
-  "color": "WHITE BLACK GRID/PUREED PUMPKIN/BLACK",
-  "crf": null,
   "sib": ""
  },
  "D.101.6820.027": {
@@ -888,21 +951,32 @@
  },
  "D.101.6820.810": {
   "color": "NEON CORAL/SNOW PEAR",
-  "crf": null,
+  "crf": {
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
+  },
   "sib": ""
  },
  "D.101.1671.101": {
   "color": "WHITE/BLACK",
   "crf": {
-   "mdl": "Impreza Gore-Tex Short Gloves",
+   "mdl": "Impreza GORE-TEX Short Gloves",
    "col": "White/Black",
-   "url": "https://www.dakine.com/products/impreza-gore-tex-short-gloves-white-black"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289005-dakine-impreza-gore-tex-short-gloves"
   },
   "sib": ""
  },
  "D.100.5157.928": {
   "color": "WILDWOOD/BLACK",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Wildwood",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.100.9989.020": {
@@ -915,137 +989,163 @@
   "crf": null,
   "sib": ""
  },
- "D.100.9982.054": {
-  "color": "BLACK/TURTLEDOVE",
-  "crf": null,
-  "sib": ""
- },
  "D.101.6808.059": {
   "color": "BLACK/DARK OLIVE/TOMATO",
   "crf": {
-   "mdl": "365 Backpack 21L",
+   "mdl": "101 Backpack",
    "col": "Black",
-   "url": "https://www.dakine.com/products/365-pack-21l-black"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/44872-dakine-101-backpack"
   },
   "sib": ""
  },
  "D.101.6808.741": {
   "color": "DIJON/BEACH BALL/BLACK/TOMATO",
-  "crf": null,
-  "sib": ""
- },
- "D.100.8393.046": {
-  "color": "BLACK/GREY",
-  "crf": null,
+  "crf": {
+   "mdl": "Heli Daypack LT 18L Backpack",
+   "col": "Dijon Yellow Combo",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289395-dakine-heli-daypack-lt-18l-backpack"
+  },
   "sib": ""
  },
  "D.100.8393.115": {
   "color": "TURTLEDOVE/TURTLEDOVE",
   "crf": {
-   "mdl": "Andy Merino Beanie",
-   "col": "Turtledove",
-   "url": "https://www.dakine.com/products/andy-merino-beanie-turtledove"
+   "mdl": "Jameson Mountain Beanie",
+   "col": "Turtledove/Turtledove",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/297881-dakine-jameson-mountain-beanie"
   },
-  "sib": ""
+  "sib": "D.100.8393.046"
  },
  "D.100.8393.411": {
   "color": "DARK BLUE/GLACIER GRAY",
-  "crf": null,
-  "sib": ""
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Dark Blue",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
+  "sib": "D.100.8393.046"
  },
  "D.100.8393.951": {
   "color": "LANI CORAL/WHITE",
-  "crf": null,
-  "sib": ""
- },
- "D.100.8394.046": {
-  "color": "BLACK/GREY",
-  "crf": null,
-  "sib": ""
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Lani Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
+  "sib": "D.100.8393.046"
  },
  "D.100.8394.115": {
   "color": "TURTLEDOVE/TURTLEDOVE",
   "crf": {
-   "mdl": "Andy Merino Beanie",
-   "col": "Turtledove",
-   "url": "https://www.dakine.com/products/andy-merino-beanie-turtledove"
+   "mdl": "Jameson Mountain Beanie",
+   "col": "Turtledove/Turtledove",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/297881-dakine-jameson-mountain-beanie"
   },
-  "sib": ""
+  "sib": "D.100.8394.046"
  },
  "D.100.8394.411": {
   "color": "DARK BLUE/GLACIER GRAY",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Dark Blue",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.100.8394.951": {
   "color": "LANI CORAL/WHITE",
-  "crf": null,
-  "sib": ""
- },
- "D.100.8339.046": {
-  "color": "BLACK/GREY",
-  "crf": null,
-  "sib": ""
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Lani Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
+  "sib": "D.100.8394.046"
  },
  "D.100.8339.115": {
   "color": "TURTLEDOVE/TURTLEDOVE",
   "crf": {
-   "mdl": "Andy Merino Beanie",
-   "col": "Turtledove",
-   "url": "https://www.dakine.com/products/andy-merino-beanie-turtledove"
+   "mdl": "Jameson Mountain Beanie",
+   "col": "Turtledove/Turtledove",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/297881-dakine-jameson-mountain-beanie"
   },
-  "sib": ""
+  "sib": "D.100.8339.046"
  },
  "D.100.8339.411": {
   "color": "DARK BLUE/GLACIER GRAY",
-  "crf": null,
-  "sib": ""
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Dark Blue",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
+  "sib": "D.100.8339.046"
  },
  "D.101.2192.115": {
   "color": "TURTLEDOVE/TURTLEDOVE",
   "crf": {
-   "mdl": "Andy Merino Beanie",
-   "col": "Turtledove",
-   "url": "https://www.dakine.com/products/andy-merino-beanie-turtledove"
+   "mdl": "Jameson Mountain Beanie",
+   "col": "Turtledove/Turtledove",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/297881-dakine-jameson-mountain-beanie"
   },
   "sib": ""
  },
  "D.101.2192.411": {
   "color": "DARK BLUE/GLACIER GRAY",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Dark Blue",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": "D.101.2192.001"
  },
  "D.101.6829.210": {
   "color": "CHICORY COFFEE/BLACK",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "CHICORY COFFEE/WHITE",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.4301.951": {
   "color": "LANI CORAL/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Lani Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.4302.951": {
   "color": "LANI CORAL/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Lani Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.4303.951": {
   "color": "LANI CORAL/WHITE",
-  "crf": null,
-  "sib": ""
- },
- "D.100.5419.001": {
-  "color": "BLACK/WHITE",
-  "crf": null,
-  "sib": ""
- },
- "D.101.3504.043": {
-  "color": "CASTLEROCK/STONE",
   "crf": {
-   "mdl": "Daylight DLX Surfboard Bag Hybrid",
-   "col": "Castlerock/Stone",
-   "url": "https://www.dakine.com/products/daylight-dlx-surfboard-bag-hybrid-castlerock-stone"
+   "mdl": "Campus 25L Backpack",
+   "col": "Lani Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
   },
   "sib": ""
  },
@@ -1054,6 +1154,7 @@
   "crf": {
    "mdl": "Jackson Dorian Pro Surf Traction Pad",
    "col": "Odyssey Grey",
+   "src": "Dakine 官網",
    "url": "https://www.dakine.com/products/jackson-dorian-pro-surf-traction-pad-odyssey-grey"
   },
   "sib": ""
@@ -1070,17 +1171,22 @@
  },
  "D.101.1687.061": {
   "color": "MOONLESS NIGHT/SALSA/WHITE",
-  "crf": null,
-  "sib": ""
- },
- "D.101.1687.640": {
-  "color": "GERANIUM/MOONLESS NIGHT/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Vacation Trucker Hat",
+   "col": "Moonless Night",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/246487-dakine-vacation-trucker-hat"
+  },
   "sib": ""
  },
  "D.100.6860.430": {
   "color": "DARK BLUE/POST IT GREEN",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Dark Blue",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.2165.038": {
@@ -1090,15 +1196,11 @@
  },
  "D.101.2165.215": {
   "color": "CHICORY COFFEE/SILVER LINING",
-  "crf": null,
-  "sib": ""
- },
- "D.101.1696.106": {
-  "color": "WHITE/BLACK/WHITE",
   "crf": {
-   "mdl": "Womens Camaro Short Mitts",
-   "col": "White",
-   "url": "https://www.dakine.com/products/womens-camaro-short-mitts-white"
+   "mdl": "Campus 25L Backpack",
+   "col": "CHICORY COFFEE/WHITE",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
   },
   "sib": ""
  },
@@ -1109,12 +1211,22 @@
  },
  "D.101.1688.050": {
   "color": "NIGHT SKY/DEEP LAVENDER",
-  "crf": null,
+  "crf": {
+   "mdl": "Concourse 30L Backpack",
+   "col": "Night Sky",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/134362-dakine-concourse-30l-backpack"
+  },
   "sib": ""
  },
  "D.101.1688.336": {
   "color": "NEON GREEN/BLACK",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Neon Green",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.1688.606": {
@@ -1122,54 +1234,94 @@
   "crf": null,
   "sib": ""
  },
- "D.100.6859.430": {
-  "color": "DARK BLUE/POST IT GREEN",
-  "crf": null,
-  "sib": ""
- },
  "D.101.2154.215": {
   "color": "CHICORY COFFEE/SILVER LINING",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "CHICORY COFFEE/WHITE",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.100.8315.430": {
   "color": "DARK BLUE/POST IT GREEN",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Dark Blue",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.100.8316.430": {
   "color": "DARK BLUE/POST IT GREEN",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Dark Blue",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.100.5029.441": {
   "color": "DARK BLUE/NAVY PEONY/POST IT GREEN/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Dark Blue",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.100.5029.770": {
   "color": "DIJON/BEACH BALL/BLACK",
-  "crf": null,
+  "crf": {
+   "mdl": "Heli Daypack LT 18L Backpack",
+   "col": "Dijon Yellow Combo",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289395-dakine-heli-daypack-lt-18l-backpack"
+  },
   "sib": ""
  },
  "D.100.5583.451": {
   "color": "DARK BLUE/NAVY PEONY/POST IT GREEN/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Dark Blue",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.100.5583.770": {
   "color": "DIJON/BEACH BALL/BLACK",
-  "crf": null,
+  "crf": {
+   "mdl": "Heli Daypack LT 18L Backpack",
+   "col": "Dijon Yellow Combo",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289395-dakine-heli-daypack-lt-18l-backpack"
+  },
   "sib": ""
  },
  "D.100.5584.451": {
   "color": "DARK BLUE/NAVY PEONY/POST IT GREEN/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Dark Blue",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.100.5584.770": {
   "color": "DIJON/BEACH BALL/BLACK",
-  "crf": null,
+  "crf": {
+   "mdl": "Heli Daypack LT 18L Backpack",
+   "col": "Dijon Yellow Combo",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289395-dakine-heli-daypack-lt-18l-backpack"
+  },
   "sib": ""
  },
  "D.101.1698.432": {
@@ -1177,39 +1329,64 @@
   "crf": null,
   "sib": "D.101.1698.038"
  },
- "D.101.1698.865": {
-  "color": "NEON CORAL/DEEP LAVENDER/BLACK/WHITE",
-  "crf": null,
-  "sib": ""
- },
  "D.100.6803.451": {
   "color": "DARK BLUE/NAVY PEONY/POST IT GREEN/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Dark Blue",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.100.6804.451": {
   "color": "DARK BLUE/NAVY PEONY/POST IT GREEN/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Dark Blue",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.100.6805.451": {
   "color": "DARK BLUE/NAVY PEONY/POST IT GREEN/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Dark Blue",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.100.6806.451": {
   "color": "DARK BLUE/NAVY PEONY/POST IT GREEN/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Dark Blue",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.100.8426.441": {
   "color": "DARK BLUE/NAVY PEONY/POST IT GREEN/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Dark Blue",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.100.5192.451": {
   "color": "DARK BLUE/NAVY PEONY/POST IT GREEN/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Dark Blue",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.1689.471": {
@@ -1217,251 +1394,213 @@
   "crf": null,
   "sib": ""
  },
- "D.101.1693.443": {
-  "color": "DARK BLUE/NAVY PEONY/NEON GREEN/WHITE",
-  "crf": null,
-  "sib": ""
- },
- "D.101.1693.772": {
-  "color": "DIJON/BEACH BALL/BLACK/PUREED PUMPKIN/WHITE",
-  "crf": null,
-  "sib": ""
- },
- "D.101.0593.778": {
-  "color": "DIJON/BEACH BALL/PUREED PUMPKIN/BLACK",
-  "crf": null,
-  "sib": ""
- },
- "D.101.0593.865": {
-  "color": "NEON CORAL/DEEP LAVENDER/BLACK/WHITE",
-  "crf": null,
-  "sib": ""
- },
  "D.101.6835.033": {
   "color": "SILVER LINING/MULLED BASIL/MULLED BASIL",
   "crf": {
-   "mdl": "365 Backpack 21L",
+   "mdl": "365 21L Backpack",
    "col": "Silver Lining",
-   "url": "https://www.dakine.com/products/365-backpack-21l-silver-lining"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/269149-dakine-365-21l-backpack"
   },
-  "sib": ""
- },
- "D.101.1697.110": {
-  "color": "WHITE/BLACK/BLACK",
-  "crf": {
-   "mdl": "Womens Camaro Short Mitts",
-   "col": "White",
-   "url": "https://www.dakine.com/products/womens-camaro-short-mitts-white"
-  },
-  "sib": ""
- },
- "D.101.1697.820": {
-  "color": "NEON CORAL/BLACK/WHITE",
-  "crf": null,
   "sib": ""
  },
  "D.101.6836.230": {
   "color": "CHICORY COFFEE/MULLED BASIL/BLACK",
-  "crf": null,
-  "sib": ""
- },
- "D.100.4754.001": {
-  "color": "BLACK/YELLOW",
   "crf": {
-   "mdl": "365 Backpack 21L",
-   "col": "Black",
-   "url": "https://www.dakine.com/products/365-pack-21l-black"
+   "mdl": "Campus 25L Backpack",
+   "col": "CHICORY COFFEE/WHITE",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
   },
   "sib": ""
  },
  "D.101.2696.333": {
   "color": "FROSTY SPRUCE/PASTEL GREEN",
-  "crf": null,
+  "crf": {
+   "mdl": "Syncline Gel Bike Gloves",
+   "col": "Frosty Spruce Pastel Green",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/198245-dakine-syncline-gel-bike-gloves"
+  },
   "sib": ""
  },
  "D.101.2696.473": {
   "color": "DARK BLUE/BLACK/POST IT GREEN/GLACIER GRAY",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Dark Blue",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.2696.866": {
   "color": "NEON CORAL/BLACK/ZINFANDEL/SNOW PEAR",
-  "crf": null,
+  "crf": {
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
+  },
   "sib": ""
  },
  "D.101.2696.918": {
   "color": "WHITE BLACK GRID/PUREED PUMPKIN",
-  "crf": null,
-  "sib": ""
- },
- "D.101.2697.001": {
-  "color": "BLACK/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "White Black Grid Combo",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.2697.331": {
   "color": "FROSTY SPRUCE/WHITE",
-  "crf": null,
-  "sib": ""
- },
- "D.101.2697.473": {
-  "color": "DARK BLUE/BLACK/POST IT GREEN/GLACIER GRAY",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Frosty Spruce Waxed",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.2697.981": {
   "color": "WHITE BLACK GRID/PUREED PUMPKIN/WHITE",
-  "crf": null,
-  "sib": ""
- },
- "D.101.2698.473": {
-  "color": "DARK BLUE/BLACK/POST IT GREEN/GLACIER GRAY",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "White Black Grid Combo",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.2698.861": {
   "color": "NEON CORAL/BLACK/SNOW PEAR/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
+  },
   "sib": ""
- },
- "D.101.2698.951": {
-  "color": "LANI CORAL/WHITE",
-  "crf": null,
-  "sib": "D.101.2698.001"
  },
  "D.101.2699.331": {
   "color": "FROSTY SPRUCE/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Frosty Spruce Waxed",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
- },
- "D.101.2699.473": {
-  "color": "DARK BLUE/BLACK/POST IT GREEN/GLACIER GRAY",
-  "crf": null,
-  "sib": ""
- },
- "D.101.2699.951": {
-  "color": "LANI CORAL/WHITE",
-  "crf": null,
-  "sib": "D.101.2699.001"
  },
  "D.101.2699.981": {
   "color": "WHITE BLACK GRID/PUREED PUMPKIN/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "White Black Grid Combo",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.2708.331": {
   "color": "FROSTY SPRUCE/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Frosty Spruce Waxed",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.2709.981": {
   "color": "WHITE BLACK GRID/PUREED PUMPKIN/WHITE",
-  "crf": null,
-  "sib": ""
- },
- "D.101.6824.904": {
-  "color": "AGGY BLACK NOISE/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "White Black Grid Combo",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.100.4777.430": {
   "color": "DARK BLUE/BLACK/POST IT GREEN",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Dark Blue",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.100.4777.918": {
   "color": "WHITE BLACK GRID/PUREED PUMPKIN",
-  "crf": null,
-  "sib": ""
- },
- "D.100.4777.001": {
-  "color": "BLACK/GREY",
   "crf": {
-   "mdl": "Crossfire Short Gloves",
-   "col": "Black/Grey",
-   "url": "https://www.dakine.com/products/crossfire-short-gloves-black-grey"
+   "mdl": "Campus 25L Backpack",
+   "col": "White Black Grid Combo",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
   },
-  "sib": ""
+  "sib": "D.100.4777.001"
  },
  "D.100.9846.333": {
   "color": "FROSTY SPRUCE/PASTEL GREEN",
-  "crf": null,
+  "crf": {
+   "mdl": "Syncline Gel Bike Gloves",
+   "col": "Frosty Spruce Pastel Green",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/198245-dakine-syncline-gel-bike-gloves"
+  },
   "sib": ""
  },
  "D.100.9846.453": {
   "color": "DARK BLUE/NAVY PEONY/POST IT GREEN",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Dark Blue",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.100.6802.333": {
   "color": "FROSTY SPRUCE/PASTEL GREEN",
-  "crf": null,
+  "crf": {
+   "mdl": "Syncline Gel Bike Gloves",
+   "col": "Frosty Spruce Pastel Green",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/198245-dakine-syncline-gel-bike-gloves"
+  },
   "sib": ""
  },
  "D.100.6802.918": {
   "color": "WHITE BLACK GRID/PUREED PUMPKIN",
-  "crf": null,
-  "sib": ""
- },
- "D.100.9845.004": {
-  "color": "BLACK/BLACK/GRIFFIN",
   "crf": {
-   "mdl": "365 Backpack 21L",
-   "col": "Black",
-   "url": "https://www.dakine.com/products/365-pack-21l-black"
+   "mdl": "Campus 25L Backpack",
+   "col": "White Black Grid Combo",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
   },
-  "sib": ""
- },
- "D.100.9845.333": {
-  "color": "FROSTY SPRUCE/PASTEL GREEN",
-  "crf": null,
   "sib": ""
  },
  "D.100.9845.430": {
   "color": "DARK BLUE/BLACK/POST IT GREEN",
-  "crf": null,
-  "sib": ""
- },
- "D.100.5469.001": {
-  "color": "BLACK/GREY",
-  "crf": null,
-  "sib": ""
- },
- "D.100.5469.951": {
-  "color": "LANI CORAL/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Dark Blue",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.100.6817.918": {
   "color": "WHITE BLACK GRID/PUREED PUMPKIN",
-  "crf": null,
-  "sib": ""
- },
- "D.101.0007.810": {
-  "color": "NEON CORAL/SNOW PEAR",
-  "crf": null,
-  "sib": ""
- },
- "D.101.0007.906": {
-  "color": "BLACK/BLACK/GRIFFIN",
   "crf": {
-   "mdl": "365 Backpack 21L",
-   "col": "Black",
-   "url": "https://www.dakine.com/products/365-pack-21l-black"
-  },
-  "sib": ""
- },
- "D.101.0007.918": {
-  "color": "WHITE BLACK GRID/PUREED PUMPKIN",
-  "crf": null,
-  "sib": ""
- },
- "D.101.2693.001": {
-  "color": "BLACK/GREY",
-  "crf": {
-   "mdl": "Crossfire Short Gloves",
-   "col": "Black/Grey",
-   "url": "https://www.dakine.com/products/crossfire-short-gloves-black-grey"
+   "mdl": "Campus 25L Backpack",
+   "col": "White Black Grid Combo",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
   },
   "sib": ""
  },
@@ -1494,8 +1633,9 @@
   "color": "TURTLEDOVE/WHITE",
   "crf": {
    "mdl": "Andy Merino Beanie",
-   "col": "Turtledove",
-   "url": "https://www.dakine.com/products/andy-merino-beanie-turtledove"
+   "col": "Turtledove/White",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/133022-dakine-andy-merino-beanie"
   },
   "sib": ""
  },
@@ -1507,9 +1647,10 @@
  "D.101.6620.010": {
   "color": "BLACK/WHITE",
   "crf": {
-   "mdl": "Tour Unstructured Ballcap",
+   "mdl": "365 28L Backpack",
    "col": "Black/White",
-   "url": "https://www.dakine.com/products/tour-unstructured-ballcap-black-white"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/278106-dakine-365-28l-backpack"
   },
   "sib": ""
  },
@@ -1518,21 +1659,28 @@
   "crf": {
    "mdl": "Andy Merino Beanie",
    "col": "Turtledove",
+   "src": "Dakine 官網",
    "url": "https://www.dakine.com/products/andy-merino-beanie-turtledove"
   },
   "sib": ""
  },
  "D.101.6620.810": {
   "color": "NEON CORAL/SNOW PEAR",
-  "crf": null,
+  "crf": {
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
+  },
   "sib": ""
  },
  "D.101.6619.010": {
   "color": "BLACK/WHITE",
   "crf": {
-   "mdl": "Tour Unstructured Ballcap",
+   "mdl": "365 28L Backpack",
    "col": "Black/White",
-   "url": "https://www.dakine.com/products/tour-unstructured-ballcap-black-white"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/278106-dakine-365-28l-backpack"
   },
   "sib": ""
  },
@@ -1541,21 +1689,28 @@
   "crf": {
    "mdl": "Andy Merino Beanie",
    "col": "Turtledove",
+   "src": "Dakine 官網",
    "url": "https://www.dakine.com/products/andy-merino-beanie-turtledove"
   },
   "sib": ""
  },
  "D.101.6619.810": {
   "color": "NEON CORAL/SNOW PEAR",
-  "crf": null,
+  "crf": {
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
+  },
   "sib": ""
  },
  "D.101.6602.010": {
   "color": "BLACK/WHITE",
   "crf": {
-   "mdl": "Tour Unstructured Ballcap",
+   "mdl": "365 28L Backpack",
    "col": "Black/White",
-   "url": "https://www.dakine.com/products/tour-unstructured-ballcap-black-white"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/278106-dakine-365-28l-backpack"
   },
   "sib": ""
  },
@@ -1583,8 +1738,9 @@
   "color": "TURTLEDOVE/WHITE",
   "crf": {
    "mdl": "Andy Merino Beanie",
-   "col": "Turtledove",
-   "url": "https://www.dakine.com/products/andy-merino-beanie-turtledove"
+   "col": "Turtledove/White",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/133022-dakine-andy-merino-beanie"
   },
   "sib": ""
  },
@@ -1597,8 +1753,9 @@
   "color": "CASTLEROCK HEATHER/WHITE",
   "crf": {
    "mdl": "Tall Boy Beanie",
-   "col": "Castlerock Heather",
-   "url": "https://www.dakine.com/products/tall-boy-beanie-castlerock-heather"
+   "col": "Castlerock Heather/White",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/297875-dakine-tall-boy-beanie"
   },
   "sib": ""
  },
@@ -1614,24 +1771,31 @@
  },
  "D.101.6599.811": {
   "color": "NEON CORAL/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
+  },
   "sib": ""
  },
  "D.101.6600.002": {
   "color": "BLACK/BLACK",
   "crf": {
-   "mdl": "Detention Mini Backpack 8L",
+   "mdl": "Detention Mini 8L Backpack",
    "col": "Black/Black",
-   "url": "https://www.dakine.com/products/detention-mini-backpack-8l-black-black"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/288974-dakine-detention-mini-8l-backpack"
   },
   "sib": ""
  },
  "D.101.6600.115": {
   "color": "TURTLEDOVE/TURTLEDOVE",
   "crf": {
-   "mdl": "Andy Merino Beanie",
-   "col": "Turtledove",
-   "url": "https://www.dakine.com/products/andy-merino-beanie-turtledove"
+   "mdl": "Jameson Mountain Beanie",
+   "col": "Turtledove/Turtledove",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/297881-dakine-jameson-mountain-beanie"
   },
   "sib": ""
  },
@@ -1643,9 +1807,10 @@
  "D.101.8802.042": {
   "color": "BLACK/ACID YELLOW/WHITE",
   "crf": {
-   "mdl": "365 Backpack 21L",
+   "mdl": "101 Backpack",
    "col": "Black",
-   "url": "https://www.dakine.com/products/365-pack-21l-black"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/44872-dakine-101-backpack"
   },
   "sib": ""
  },
@@ -1657,9 +1822,10 @@
  "D.101.8803.052": {
   "color": "BLACK/LUMINOUS BLUE/WHITE",
   "crf": {
-   "mdl": "365 Backpack 21L",
+   "mdl": "101 Backpack",
    "col": "Black",
-   "url": "https://www.dakine.com/products/365-pack-21l-black"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/44872-dakine-101-backpack"
   },
   "sib": ""
  },
@@ -1673,17 +1839,13 @@
   "crf": {
    "mdl": "Andy Merino Beanie",
    "col": "Turtledove",
+   "src": "Dakine 官網",
    "url": "https://www.dakine.com/products/andy-merino-beanie-turtledove"
   },
   "sib": ""
  },
  "D.101.0989.229": {
   "color": "COFFEE/CASTLEROCK",
-  "crf": null,
-  "sib": ""
- },
- "D.100.7422.001": {
-  "color": "BLACK/",
   "crf": null,
   "sib": ""
  },
@@ -1695,9 +1857,10 @@
  "D.101.8796.065": {
   "color": "BLACK/TOMATO/TURTLEDOVE/WHITE",
   "crf": {
-   "mdl": "365 Backpack 21L",
+   "mdl": "101 Backpack",
    "col": "Black",
-   "url": "https://www.dakine.com/products/365-pack-21l-black"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/44872-dakine-101-backpack"
   },
   "sib": ""
  },
@@ -1714,9 +1877,10 @@
  "D.101.6622.044": {
   "color": "CASTLEROCK/WHITE",
   "crf": {
-   "mdl": "Atlas Backpack 2.0 28L",
-   "col": "Castlerock",
-   "url": "https://www.dakine.com/products/atlas-backpack-2-0-28l-castlerock"
+   "mdl": "Front Foot 2.0 Traction Pad",
+   "col": "Castlerock/White",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/278213-dakine-front-foot-2-0-traction-pad"
   },
   "sib": ""
  },
@@ -1738,9 +1902,10 @@
  "D.100.5403.001": {
   "color": "BLACK/",
   "crf": {
-   "mdl": "365 Backpack 21L",
+   "mdl": "101 Backpack",
    "col": "Black",
-   "url": "https://www.dakine.com/products/365-pack-21l-black"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/44872-dakine-101-backpack"
   },
   "sib": ""
  },
@@ -1748,8 +1913,9 @@
   "color": "TURTLEDOVE/WHITE",
   "crf": {
    "mdl": "Andy Merino Beanie",
-   "col": "Turtledove",
-   "url": "https://www.dakine.com/products/andy-merino-beanie-turtledove"
+   "col": "Turtledove/White",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/133022-dakine-andy-merino-beanie"
   },
   "sib": ""
  },
@@ -1765,24 +1931,31 @@
  },
  "D.100.5403.824": {
   "color": "NEON CORAL/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
+  },
   "sib": ""
  },
  "D.100.7407.239": {
   "color": "CASTLEROCK HEATHER/WHITE",
   "crf": {
    "mdl": "Tall Boy Beanie",
-   "col": "Castlerock Heather",
-   "url": "https://www.dakine.com/products/tall-boy-beanie-castlerock-heather"
+   "col": "Castlerock Heather/White",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/297875-dakine-tall-boy-beanie"
   },
   "sib": ""
  },
  "D.101.6601.010": {
   "color": "BLACK/WHITE",
   "crf": {
-   "mdl": "Tour Unstructured Ballcap",
+   "mdl": "365 28L Backpack",
    "col": "Black/White",
-   "url": "https://www.dakine.com/products/tour-unstructured-ballcap-black-white"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/278106-dakine-365-28l-backpack"
   },
   "sib": ""
  },
@@ -1801,49 +1974,23 @@
   "crf": null,
   "sib": ""
  },
- "D.100.5428.001": {
-  "color": "BLACK/",
-  "crf": null,
-  "sib": ""
- },
  "D.100.5501.001": {
   "color": "BLACK/",
   "crf": {
-   "mdl": "365 Backpack 21L",
+   "mdl": "101 Backpack",
    "col": "Black",
-   "url": "https://www.dakine.com/products/365-pack-21l-black"
-  },
-  "sib": ""
- },
- "D.100.4778.001": {
-  "color": "BLACK/",
-  "crf": {
-   "mdl": "365 Backpack 21L",
-   "col": "Black",
-   "url": "https://www.dakine.com/products/365-pack-21l-black"
-  },
-  "sib": ""
- },
- "D.100.5346.001": {
-  "color": "BLACK/",
-  "crf": null,
-  "sib": ""
- },
- "D.100.5367.001": {
-  "color": "BLACK/",
-  "crf": {
-   "mdl": "365 Backpack 21L",
-   "col": "Black",
-   "url": "https://www.dakine.com/products/365-pack-21l-black"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/44872-dakine-101-backpack"
   },
   "sib": ""
  },
  "D.101.7648.010": {
   "color": "BLACK/WHITE",
   "crf": {
-   "mdl": "Tour Unstructured Ballcap",
+   "mdl": "365 28L Backpack",
    "col": "Black/White",
-   "url": "https://www.dakine.com/products/tour-unstructured-ballcap-black-white"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/278106-dakine-365-28l-backpack"
   },
   "sib": ""
  },
@@ -1860,9 +2007,10 @@
  "D.101.7649.010": {
   "color": "BLACK/WHITE",
   "crf": {
-   "mdl": "Tour Unstructured Ballcap",
+   "mdl": "365 28L Backpack",
    "col": "Black/White",
-   "url": "https://www.dakine.com/products/tour-unstructured-ballcap-black-white"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/278106-dakine-365-28l-backpack"
   },
   "sib": ""
  },
@@ -1879,9 +2027,10 @@
  "D.101.4210.101": {
   "color": "WHITE/BLACK",
   "crf": {
-   "mdl": "Impreza Gore-Tex Short Gloves",
+   "mdl": "Impreza GORE-TEX Short Gloves",
    "col": "White/Black",
-   "url": "https://www.dakine.com/products/impreza-gore-tex-short-gloves-white-black"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289005-dakine-impreza-gore-tex-short-gloves"
   },
   "sib": ""
  },
@@ -1898,9 +2047,10 @@
  "D.101.4211.101": {
   "color": "WHITE/BLACK",
   "crf": {
-   "mdl": "Impreza Gore-Tex Short Gloves",
+   "mdl": "Impreza GORE-TEX Short Gloves",
    "col": "White/Black",
-   "url": "https://www.dakine.com/products/impreza-gore-tex-short-gloves-white-black"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289005-dakine-impreza-gore-tex-short-gloves"
   },
   "sib": ""
  },
@@ -1927,9 +2077,10 @@
  "D.101.7650.010": {
   "color": "BLACK/WHITE",
   "crf": {
-   "mdl": "Tour Unstructured Ballcap",
+   "mdl": "365 28L Backpack",
    "col": "Black/White",
-   "url": "https://www.dakine.com/products/tour-unstructured-ballcap-black-white"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/278106-dakine-365-28l-backpack"
   },
   "sib": ""
  },
@@ -1940,15 +2091,21 @@
  },
  "D.101.7650.811": {
   "color": "NEON CORAL/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
+  },
   "sib": ""
  },
  "D.101.7651.010": {
   "color": "BLACK/WHITE",
   "crf": {
-   "mdl": "Tour Unstructured Ballcap",
+   "mdl": "365 28L Backpack",
    "col": "Black/White",
-   "url": "https://www.dakine.com/products/tour-unstructured-ballcap-black-white"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/278106-dakine-365-28l-backpack"
   },
   "sib": ""
  },
@@ -1959,15 +2116,21 @@
  },
  "D.101.7651.811": {
   "color": "NEON CORAL/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
+  },
   "sib": ""
  },
  "D.101.4206.101": {
   "color": "WHITE/BLACK",
   "crf": {
-   "mdl": "Impreza Gore-Tex Short Gloves",
+   "mdl": "Impreza GORE-TEX Short Gloves",
    "col": "White/Black",
-   "url": "https://www.dakine.com/products/impreza-gore-tex-short-gloves-white-black"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289005-dakine-impreza-gore-tex-short-gloves"
   },
   "sib": ""
  },
@@ -1984,9 +2147,10 @@
  "D.101.4207.101": {
   "color": "WHITE/BLACK",
   "crf": {
-   "mdl": "Impreza Gore-Tex Short Gloves",
+   "mdl": "Impreza GORE-TEX Short Gloves",
    "col": "White/Black",
-   "url": "https://www.dakine.com/products/impreza-gore-tex-short-gloves-white-black"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289005-dakine-impreza-gore-tex-short-gloves"
   },
   "sib": ""
  },
@@ -2048,9 +2212,10 @@
  "D.101.2801.213": {
   "color": "STONE/TURTLEDOVE",
   "crf": {
-   "mdl": "Trekker Buttondown Button Down Shirt",
-   "col": "Stone",
-   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
+   "mdl": "Fleetwood Trigger Mittens - Women's",
+   "col": "Stone/Turtledove",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/178586-dakine-fleetwood-trigger-mittens-women-s"
   },
   "sib": ""
  },
@@ -2076,7 +2241,12 @@
  },
  "D.101.5986.810": {
   "color": "NEON CORAL/SNOW PEAR",
-  "crf": null,
+  "crf": {
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
+  },
   "sib": ""
  },
  "D.101.5986.963": {
@@ -2131,7 +2301,12 @@
  },
  "D.101.5991.810": {
   "color": "NEON CORAL/SNOW PEAR",
-  "crf": null,
+  "crf": {
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
+  },
   "sib": ""
  },
  "D.101.5991.963": {
@@ -2187,18 +2362,20 @@
  "D.101.6624.036": {
   "color": "BLACK/SILVER REFLECTIVE",
   "crf": {
-   "mdl": "365 Backpack 21L",
+   "mdl": "101 Backpack",
    "col": "Black",
-   "url": "https://www.dakine.com/products/365-pack-21l-black"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/44872-dakine-101-backpack"
   },
   "sib": ""
  },
  "D.101.8708.036": {
   "color": "BLACK/SILVER REFLECTIVE",
   "crf": {
-   "mdl": "365 Backpack 21L",
+   "mdl": "101 Backpack",
    "col": "Black",
-   "url": "https://www.dakine.com/products/365-pack-21l-black"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/44872-dakine-101-backpack"
   },
   "sib": ""
  },
@@ -2225,9 +2402,10 @@
  "D.101.4187.009": {
   "color": "CARBON HEATHER/BLACK",
   "crf": {
-   "mdl": "365 Carry On Roller Bag LT 40L",
-   "col": "Carbon Heather",
-   "url": "https://www.dakine.com/products/365-carry-on-roller-bag-lt-40l-carbon-heather"
+   "mdl": "EQ 2.0 35L Duffle Bag",
+   "col": "Carbon Heather/Black",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289024-dakine-eq-2-0-35l-duffle-bag"
   },
   "sib": ""
  },
@@ -2274,35 +2452,32 @@
  "D.101.6627.036": {
   "color": "BLACK/SILVER REFLECTIVE",
   "crf": {
-   "mdl": "365 Backpack 21L",
+   "mdl": "101 Backpack",
    "col": "Black",
-   "url": "https://www.dakine.com/products/365-pack-21l-black"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/44872-dakine-101-backpack"
   },
   "sib": ""
  },
  "D.101.8707.036": {
   "color": "BLACK/SILVER REFLECTIVE",
   "crf": {
-   "mdl": "365 Backpack 21L",
+   "mdl": "101 Backpack",
    "col": "Black",
-   "url": "https://www.dakine.com/products/365-pack-21l-black"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/44872-dakine-101-backpack"
   },
-  "sib": ""
- },
- "D.101.4185.016": {
-  "color": "BLACK/GRIFFIN",
-  "crf": null,
   "sib": ""
  },
  "D.101.4185.233": {
   "color": "COFFEE/TURTLEDOVE",
   "crf": null,
-  "sib": "D.101.4185.003"
+  "sib": "D.101.4185.016"
  },
  "D.101.4185.415": {
   "color": "LUMINOUS BLUE/BRIGHT WHITE",
   "crf": null,
-  "sib": "D.101.4185.003"
+  "sib": "D.101.4185.016"
  },
  "D.101.4185.709": {
   "color": "ACID YELLOW/BLACK",
@@ -2317,9 +2492,10 @@
  "D.101.8652.083": {
   "color": "BLACK/ACID YELLOW/BRIGHT WHITE",
   "crf": {
-   "mdl": "365 Backpack 21L",
+   "mdl": "101 Backpack",
    "col": "Black",
-   "url": "https://www.dakine.com/products/365-pack-21l-black"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/44872-dakine-101-backpack"
   },
   "sib": ""
  },
@@ -2371,9 +2547,10 @@
  "D.101.1010.102": {
   "color": "WHITE/WHITE",
   "crf": {
-   "mdl": "Womens Camaro Short Mitts",
+   "mdl": "Daylight Hybrid Surfboard Bag",
    "col": "White",
-   "url": "https://www.dakine.com/products/womens-camaro-short-mitts-white"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/176625-dakine-daylight-hybrid-surfboard-bag"
   },
   "sib": ""
  },
@@ -2385,9 +2562,10 @@
  "D.101.1019.102": {
   "color": "WHITE/WHITE",
   "crf": {
-   "mdl": "Womens Camaro Short Mitts",
+   "mdl": "Daylight Hybrid Surfboard Bag",
    "col": "White",
-   "url": "https://www.dakine.com/products/womens-camaro-short-mitts-white"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/176625-dakine-daylight-hybrid-surfboard-bag"
   },
   "sib": ""
  },
@@ -2396,6 +2574,7 @@
   "crf": {
    "mdl": "Peak To Peak Stomp",
    "col": "Clear White",
+   "src": "Dakine 官網",
    "url": "https://www.dakine.com/products/peak-to-peak-stomp-clear-white"
   },
   "sib": ""
@@ -2407,20 +2586,31 @@
  },
  "D.101.3090.955": {
   "color": "WHITE BLACK GRID/SILVER MIRROR/PLUS STORM YELLOW/BLACK",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "White Black Grid Combo",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.3090.960": {
   "color": "NEON CORAL/ROSE MIRROR/PLUS STORM ROSE/SNOW PEAR",
-  "crf": null,
+  "crf": {
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
+  },
   "sib": ""
  },
  "D.101.4967.050": {
   "color": "BLACK/RED MIRROR PHOTOCHROMIC/PLUS STORM YELLOW/BLACK",
   "crf": {
-   "mdl": "365 Backpack 21L",
+   "mdl": "101 Backpack",
    "col": "Black",
-   "url": "https://www.dakine.com/products/365-pack-21l-black"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/44872-dakine-101-backpack"
   },
   "sib": ""
  },
@@ -2434,6 +2624,7 @@
   "crf": {
    "mdl": "Domain Snow Goggle Replacement Lens",
    "col": "Silver Mirror",
+   "src": "Dakine 官網",
    "url": "https://www.dakine.com/products/domain-snow-goggle-replacement-lens-silver-mirror"
   },
   "sib": ""
@@ -2443,6 +2634,7 @@
   "crf": {
    "mdl": "Domain Snow Goggle Replacement Lens",
    "col": "Green Mirror",
+   "src": "Dakine 官網",
    "url": "https://www.dakine.com/products/domain-snow-goggle-replacement-lens-green-mirror"
   },
   "sib": ""
@@ -2452,6 +2644,7 @@
   "crf": {
    "mdl": "Domain Snow Goggle Replacement Lens",
    "col": "Blue Mirror",
+   "src": "Dakine 官網",
    "url": "https://www.dakine.com/products/domain-snow-goggle-replacement-lens-blue-mirror"
   },
   "sib": ""
@@ -2461,6 +2654,7 @@
   "crf": {
    "mdl": "Domain Snow Goggle Replacement Lens",
    "col": "Rose Mirror",
+   "src": "Dakine 官網",
    "url": "https://www.dakine.com/products/domain-snow-goggle-replacement-lens-rose-mirror"
   },
   "sib": ""
@@ -2468,27 +2662,30 @@
  "D.101.4099.684": {
   "color": "STORM ROSE/",
   "crf": {
-   "mdl": "Domain Snow Goggle Replacement Lens",
+   "mdl": "Domain Goggle Lens",
    "col": "Storm Rose",
-   "url": "https://www.dakine.com/products/domain-snow-goggle-replacement-lens-storm-rose"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/280613-dakine-domain-goggle-lens"
   },
   "sib": ""
  },
  "D.101.4099.762": {
   "color": "STORM YELLOW/",
   "crf": {
-   "mdl": "Domain Snow Goggle Replacement Lens",
+   "mdl": "Domain Goggle Lens",
    "col": "Storm Yellow",
-   "url": "https://www.dakine.com/products/domain-snow-goggle-replacement-lens-storm-yellow"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/280613-dakine-domain-goggle-lens"
   },
   "sib": ""
  },
  "D.101.4970.685": {
   "color": "RED MIRROR PHOTOCHROMIC/",
   "crf": {
-   "mdl": "Domain Snow Goggle Replacement Lens",
+   "mdl": "Domain Goggle Lens",
    "col": "Red Mirror Photochromic",
-   "url": "https://www.dakine.com/products/domain-snow-goggle-replacement-lens-red-mirror-photochromic"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/280613-dakine-domain-goggle-lens"
   },
   "sib": ""
  },
@@ -2497,6 +2694,7 @@
   "crf": {
    "mdl": "Circle Spike Mat",
    "col": "Clear",
+   "src": "Dakine 官網",
    "url": "https://www.dakine.com/products/circle-spike-mat-clear"
   },
   "sib": ""
@@ -2526,14 +2724,10 @@
   "crf": {
    "mdl": "Domain Snow Goggle Replacement Lens",
    "col": "Blue Mirror",
+   "src": "Dakine 官網",
    "url": "https://www.dakine.com/products/domain-snow-goggle-replacement-lens-blue-mirror"
   },
   "sib": "D.101.5997.853"
- },
- "D.101.3088.060": {
-  "color": "BLACK/BLACK/BLACK/NIGHT SKY",
-  "crf": null,
-  "sib": ""
  },
  "D.101.3088.284": {
   "color": "COFFEE/BLACK/TURTLEDOVE",
@@ -2542,7 +2736,12 @@
  },
  "D.101.3088.947": {
   "color": "WHITE BLACK GRID/SILVER MIRROR/BLACK",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "White Black Grid Combo",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.4968.717": {
@@ -2558,9 +2757,10 @@
  "D.101.4969.051": {
   "color": "BLACK/RED MIRROR PHOTOCHROMIC/PLUS STORM YELLOW/NIGHT SKY",
   "crf": {
-   "mdl": "365 Backpack 21L",
+   "mdl": "101 Backpack",
    "col": "Black",
-   "url": "https://www.dakine.com/products/365-pack-21l-black"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/44872-dakine-101-backpack"
   },
   "sib": ""
  },
@@ -2584,6 +2784,7 @@
   "crf": {
    "mdl": "Domain Snow Goggle Replacement Lens",
    "col": "Silver Mirror",
+   "src": "Dakine 官網",
    "url": "https://www.dakine.com/products/domain-snow-goggle-replacement-lens-silver-mirror"
   },
   "sib": ""
@@ -2593,6 +2794,7 @@
   "crf": {
    "mdl": "Domain Snow Goggle Replacement Lens",
    "col": "Green Mirror",
+   "src": "Dakine 官網",
    "url": "https://www.dakine.com/products/domain-snow-goggle-replacement-lens-green-mirror"
   },
   "sib": ""
@@ -2602,6 +2804,7 @@
   "crf": {
    "mdl": "Domain Snow Goggle Replacement Lens",
    "col": "Blue Mirror",
+   "src": "Dakine 官網",
    "url": "https://www.dakine.com/products/domain-snow-goggle-replacement-lens-blue-mirror"
   },
   "sib": ""
@@ -2611,6 +2814,7 @@
   "crf": {
    "mdl": "Domain Snow Goggle Replacement Lens",
    "col": "Rose Mirror",
+   "src": "Dakine 官網",
    "url": "https://www.dakine.com/products/domain-snow-goggle-replacement-lens-rose-mirror"
   },
   "sib": ""
@@ -2618,27 +2822,30 @@
  "D.101.3632.684": {
   "color": "STORM ROSE/",
   "crf": {
-   "mdl": "Domain Snow Goggle Replacement Lens",
+   "mdl": "Domain Goggle Lens",
    "col": "Storm Rose",
-   "url": "https://www.dakine.com/products/domain-snow-goggle-replacement-lens-storm-rose"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/280613-dakine-domain-goggle-lens"
   },
   "sib": ""
  },
  "D.101.3632.762": {
   "color": "STORM YELLOW/",
   "crf": {
-   "mdl": "Domain Snow Goggle Replacement Lens",
+   "mdl": "Domain Goggle Lens",
    "col": "Storm Yellow",
-   "url": "https://www.dakine.com/products/domain-snow-goggle-replacement-lens-storm-yellow"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/280613-dakine-domain-goggle-lens"
   },
   "sib": ""
  },
  "D.101.4978.685": {
   "color": "RED MIRROR PHOTOCHROMIC/",
   "crf": {
-   "mdl": "Domain Snow Goggle Replacement Lens",
+   "mdl": "Domain Goggle Lens",
    "col": "Red Mirror Photochromic",
-   "url": "https://www.dakine.com/products/domain-snow-goggle-replacement-lens-red-mirror-photochromic"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/280613-dakine-domain-goggle-lens"
   },
   "sib": ""
  },
@@ -2647,25 +2854,8 @@
   "crf": {
    "mdl": "Circle Spike Mat",
    "col": "Clear",
+   "src": "Dakine 官網",
    "url": "https://www.dakine.com/products/circle-spike-mat-clear"
-  },
-  "sib": ""
- },
- "D.101.3089.086": {
-  "color": "CASTLEROCK/AMBER/BLACK",
-  "crf": {
-   "mdl": "Atlas Backpack 2.0 28L",
-   "col": "Castlerock",
-   "url": "https://www.dakine.com/products/atlas-backpack-2-0-28l-castlerock"
-  },
-  "sib": ""
- },
- "D.101.3089.156": {
-  "color": "WHITE/AMBER/CASTLEROCK",
-  "crf": {
-   "mdl": "Womens Camaro Short Mitts",
-   "col": "White",
-   "url": "https://www.dakine.com/products/womens-camaro-short-mitts-white"
   },
   "sib": ""
  },
@@ -2679,13 +2869,19 @@
   "crf": {
    "mdl": "Atlas Backpack 2.0 28L",
    "col": "Castlerock",
+   "src": "Dakine 官網",
    "url": "https://www.dakine.com/products/atlas-backpack-2-0-28l-castlerock"
   },
   "sib": "D.101.4980.048"
  },
  "D.101.4980.936": {
   "color": "LANI CORAL/BLACK/PLUS STORM ROSE/BRIGHT WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "Lani Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.4980.987": {
@@ -2695,15 +2891,21 @@
  },
  "D.101.3713.701": {
   "color": "YELLOW/",
-  "crf": null,
+  "crf": {
+   "mdl": "Baja 12' Tie Down Straps - Set of 2",
+   "col": "Yellow",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/87526-dakine-baja-12-tie-down-straps-set-of-2"
+  },
   "sib": ""
  },
  "D.101.2789.213": {
   "color": "STONE/TURTLEDOVE",
   "crf": {
-   "mdl": "Trekker Buttondown Button Down Shirt",
-   "col": "Stone",
-   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
+   "mdl": "Fleetwood Trigger Mittens - Women's",
+   "col": "Stone/Turtledove",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/178586-dakine-fleetwood-trigger-mittens-women-s"
   },
   "sib": "D.101.2789.001"
  },
@@ -2724,7 +2926,12 @@
  },
  "D.101.2790.810": {
   "color": "NEON CORAL/SNOW PEAR",
-  "crf": null,
+  "crf": {
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
+  },
   "sib": "D.101.2789.001"
  },
  "D.101.2790.963": {
@@ -2737,20 +2944,10 @@
   "crf": null,
   "sib": ""
  },
- "D.101.2791.001": {
-  "color": "BLACK/",
-  "crf": null,
-  "sib": ""
- },
  "D.101.2791.233": {
   "color": "COFFEE/TURTLEDOVE",
   "crf": null,
-  "sib": ""
- },
- "D.101.2792.092": {
-  "color": "BLACK COATED/",
-  "crf": null,
-  "sib": ""
+  "sib": "D.101.2791.001"
  },
  "D.101.2786.233": {
   "color": "COFFEE/TURTLEDOVE",
@@ -2797,60 +2994,48 @@
   "crf": null,
   "sib": ""
  },
- "D.101.2788.001": {
-  "color": "BLACK/",
-  "crf": null,
-  "sib": ""
- },
  "D.101.2788.233": {
   "color": "COFFEE/TURTLEDOVE",
   "crf": null,
-  "sib": ""
+  "sib": "D.101.2788.001"
  },
  "D.101.8649.963": {
   "color": "WHITE X GRID/BLACK",
   "crf": null,
   "sib": ""
  },
- "D.101.2453.071": {
-  "color": "BLACK/BRIGHT WHITE",
-  "crf": null,
-  "sib": ""
- },
  "D.101.2453.233": {
   "color": "COFFEE/TURTLEDOVE",
   "crf": null,
-  "sib": ""
- },
- "D.101.3476.064": {
-  "color": "BLACK COATED/BRIGHT WHITE",
-  "crf": null,
-  "sib": ""
+  "sib": "D.101.2453.071"
  },
  "D.101.2454.009": {
   "color": "CARBON HEATHER/BLACK",
   "crf": {
-   "mdl": "365 Carry On Roller Bag LT 40L",
-   "col": "Carbon Heather",
-   "url": "https://www.dakine.com/products/365-carry-on-roller-bag-lt-40l-carbon-heather"
+   "mdl": "EQ 2.0 35L Duffle Bag",
+   "col": "Carbon Heather/Black",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289024-dakine-eq-2-0-35l-duffle-bag"
   },
   "sib": ""
  },
  "D.101.2454.213": {
   "color": "STONE/TURTLEDOVE・175CM",
   "crf": {
-   "mdl": "Trekker Buttondown Button Down Shirt",
-   "col": "Stone",
-   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
+   "mdl": "Fleetwood Trigger Mittens - Women's",
+   "col": "Stone/Turtledove",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/178586-dakine-fleetwood-trigger-mittens-women-s"
   },
   "sib": "D.101.2454.071"
  },
  "D.101.2454.213~1": {
   "color": "STONE/TURTLEDOVE・190CM",
   "crf": {
-   "mdl": "Trekker Buttondown Button Down Shirt",
-   "col": "Stone",
-   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
+   "mdl": "Fleetwood Trigger Mittens - Women's",
+   "col": "Stone/Turtledove",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/178586-dakine-fleetwood-trigger-mittens-women-s"
   },
   "sib": "D.101.2454.071"
  },
@@ -2871,12 +3056,22 @@
  },
  "D.101.3477.810": {
   "color": "NEON CORAL/SNOW PEAR・175CM",
-  "crf": null,
+  "crf": {
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
+  },
   "sib": "D.101.2454.071"
  },
  "D.101.3477.810~1": {
   "color": "NEON CORAL/SNOW PEAR・190CM",
-  "crf": null,
+  "crf": {
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
+  },
   "sib": "D.101.2454.071"
  },
  "D.101.3477.963": {
@@ -2899,11 +3094,6 @@
   "crf": null,
   "sib": "D.101.2455.071"
  },
- "D.101.8645.064": {
-  "color": "BLACK COATED/BRIGHT WHITE",
-  "crf": null,
-  "sib": ""
- },
  "D.101.8646.066": {
   "color": "BLACK/ADRENALINE RUSH/BLACK",
   "crf": null,
@@ -2912,9 +3102,10 @@
  "D.101.2456.213": {
   "color": "STONE/TURTLEDOVE",
   "crf": {
-   "mdl": "Trekker Buttondown Button Down Shirt",
-   "col": "Stone",
-   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
+   "mdl": "Fleetwood Trigger Mittens - Women's",
+   "col": "Stone/Turtledove",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/178586-dakine-fleetwood-trigger-mittens-women-s"
   },
   "sib": "D.101.2456.071"
  },
@@ -2933,29 +3124,44 @@
   "crf": null,
   "sib": ""
  },
- "D.101.3478.064": {
-  "color": "BLACK COATED/BRIGHT WHITE",
-  "crf": null,
-  "sib": ""
- },
  "D.101.3478.810": {
   "color": "NEON CORAL/SNOW PEAR・157CM～165CM",
-  "crf": null,
+  "crf": {
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
+  },
   "sib": "D.101.2456.071"
  },
  "D.101.3478.810~1": {
   "color": "NEON CORAL/SNOW PEAR・175CM",
-  "crf": null,
+  "crf": {
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
+  },
   "sib": "D.101.2456.071"
  },
  "D.101.3478.921": {
   "color": "WHITE BLACK GRID/BLACK・157CM～165CM",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "White Black Grid Combo",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.3478.921~1": {
   "color": "WHITE BLACK GRID/BLACK・175CM",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "White Black Grid Combo",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.3478.965": {
@@ -2983,31 +3189,13 @@
   "crf": null,
   "sib": ""
  },
- "D.100.4673.059": {
-  "color": "STEEL/",
-  "crf": null,
-  "sib": ""
- },
- "D.100.5197.001": {
-  "color": "BLACK/",
-  "crf": {
-   "mdl": "365 Backpack 21L",
-   "col": "Black",
-   "url": "https://www.dakine.com/products/365-pack-21l-black"
-  },
-  "sib": ""
- },
- "D.100.5197.063": {
-  "color": "CHROME/",
-  "crf": null,
-  "sib": ""
- },
  "D.101.6618.002": {
   "color": "BLACK/BLACK",
   "crf": {
-   "mdl": "Detention Mini Backpack 8L",
+   "mdl": "Detention Mini 8L Backpack",
    "col": "Black/Black",
-   "url": "https://www.dakine.com/products/detention-mini-backpack-8l-black-black"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/288974-dakine-detention-mini-8l-backpack"
   },
   "sib": ""
  },
@@ -3024,9 +3212,10 @@
  "D.101.6617.002": {
   "color": "BLACK/BLACK",
   "crf": {
-   "mdl": "Detention Mini Backpack 8L",
+   "mdl": "Detention Mini 8L Backpack",
    "col": "Black/Black",
-   "url": "https://www.dakine.com/products/detention-mini-backpack-8l-black-black"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/288974-dakine-detention-mini-8l-backpack"
   },
   "sib": ""
  },
@@ -3050,6 +3239,7 @@
   "crf": {
    "mdl": "Andy Merino Beanie",
    "col": "Turtledove",
+   "src": "Dakine 官網",
    "url": "https://www.dakine.com/products/andy-merino-beanie-turtledove"
   },
   "sib": ""
@@ -3057,9 +3247,10 @@
  "D.101.7535.038": {
   "color": "BLACK/CASTLEROCK",
   "crf": {
-   "mdl": "365 Backpack 21L",
-   "col": "Black",
-   "url": "https://www.dakine.com/products/365-pack-21l-black"
+   "mdl": "EQ 2.0 35L Duffle Bag",
+   "col": "Black/Castlerock",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289024-dakine-eq-2-0-35l-duffle-bag"
   },
   "sib": ""
  },
@@ -3068,6 +3259,7 @@
   "crf": {
    "mdl": "Andy Merino Beanie",
    "col": "Turtledove",
+   "src": "Dakine 官網",
    "url": "https://www.dakine.com/products/andy-merino-beanie-turtledove"
   },
   "sib": ""
@@ -3080,9 +3272,10 @@
  "D.101.6621.044": {
   "color": "CASTLEROCK/WHITE",
   "crf": {
-   "mdl": "Atlas Backpack 2.0 28L",
-   "col": "Castlerock",
-   "url": "https://www.dakine.com/products/atlas-backpack-2-0-28l-castlerock"
+   "mdl": "Front Foot 2.0 Traction Pad",
+   "col": "Castlerock/White",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/278213-dakine-front-foot-2-0-traction-pad"
   },
   "sib": ""
  },
@@ -3098,7 +3291,12 @@
  },
  "D.101.6621.811": {
   "color": "NEON CORAL/WHITE",
-  "crf": null,
+  "crf": {
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
+  },
   "sib": ""
  },
  "D.101.6621.969": {
@@ -3131,6 +3329,7 @@
   "crf": {
    "mdl": "365 Carry On Roller Bag LT 40L",
    "col": "Carbon Heather",
+   "src": "Dakine 官網",
    "url": "https://www.dakine.com/products/365-carry-on-roller-bag-lt-40l-carbon-heather"
   },
   "sib": ""
@@ -3145,6 +3344,7 @@
   "crf": {
    "mdl": "365 Carry On Roller Bag LT 40L",
    "col": "Carbon Heather",
+   "src": "Dakine 官網",
    "url": "https://www.dakine.com/products/365-carry-on-roller-bag-lt-40l-carbon-heather"
   },
   "sib": ""
@@ -3176,20 +3376,31 @@
  },
  "D.101.2842.810": {
   "color": "NEON CORAL/SNOW PEAR",
-  "crf": null,
+  "crf": {
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
+  },
   "sib": ""
  },
  "D.101.2842.913": {
   "color": "WHITE BLACK GRID/TOMATO",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "White Black Grid Combo",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.1647.001": {
   "color": "BLACK/GREY",
   "crf": {
-   "mdl": "Crossfire Short Gloves",
+   "mdl": "Bike Roller Bag",
    "col": "Black/Grey",
-   "url": "https://www.dakine.com/products/crossfire-short-gloves-black-grey"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/180550-dakine-bike-roller-bag"
   },
   "sib": ""
  },
@@ -3200,12 +3411,22 @@
  },
  "D.101.1647.810": {
   "color": "NEON CORAL/SNOW PEAR",
-  "crf": null,
+  "crf": {
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
+  },
   "sib": ""
  },
  "D.101.1647.913": {
   "color": "WHITE BLACK GRID/TOMATO",
-  "crf": null,
+  "crf": {
+   "mdl": "Campus 25L Backpack",
+   "col": "White Black Grid Combo",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/258417-dakine-campus-25l-backpack"
+  },
   "sib": ""
  },
  "D.101.8881.963": {
@@ -3223,15 +3444,10 @@
   "crf": null,
   "sib": ""
  },
- "D.101.2666.001": {
-  "color": "BLACK/",
-  "crf": null,
-  "sib": ""
- },
  "D.101.2666.713": {
   "color": "ACID YELLOW/BRIGHT WHITE",
   "crf": null,
-  "sib": ""
+  "sib": "D.101.2666.001"
  },
  "D.101.6591.002": {
   "color": "BLACK/BLACK",
@@ -3246,9 +3462,10 @@
  "D.101.8660.082": {
   "color": "BLACK/ACID YELLOW/BLACK",
   "crf": {
-   "mdl": "365 Backpack 21L",
+   "mdl": "101 Backpack",
    "col": "Black",
-   "url": "https://www.dakine.com/products/365-pack-21l-black"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/44872-dakine-101-backpack"
   },
   "sib": ""
  },
@@ -3265,9 +3482,10 @@
  "D.101.7644.002": {
   "color": "BLACK/BLACK",
   "crf": {
-   "mdl": "Detention Mini Backpack 8L",
+   "mdl": "Detention Mini 8L Backpack",
    "col": "Black/Black",
-   "url": "https://www.dakine.com/products/detention-mini-backpack-8l-black-black"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/288974-dakine-detention-mini-8l-backpack"
   },
   "sib": ""
  },
@@ -3284,9 +3502,10 @@
  "D.101.7645.002": {
   "color": "BLACK/BLACK",
   "crf": {
-   "mdl": "Detention Mini Backpack 8L",
+   "mdl": "Detention Mini 8L Backpack",
    "col": "Black/Black",
-   "url": "https://www.dakine.com/products/detention-mini-backpack-8l-black-black"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/288974-dakine-detention-mini-8l-backpack"
   },
   "sib": ""
  },
@@ -3307,11 +3526,6 @@
  },
  "D.101.2668.413": {
   "color": "LUMINOUS BLUE/BLACK",
-  "crf": null,
-  "sib": ""
- },
- "D.101.7663.002": {
-  "color": "BLACK/BLACK",
   "crf": null,
   "sib": ""
  },
@@ -3338,9 +3552,10 @@
  "D.101.4201.101": {
   "color": "WHITE/BLACK",
   "crf": {
-   "mdl": "Impreza Gore-Tex Short Gloves",
+   "mdl": "Impreza GORE-TEX Short Gloves",
    "col": "White/Black",
-   "url": "https://www.dakine.com/products/impreza-gore-tex-short-gloves-white-black"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289005-dakine-impreza-gore-tex-short-gloves"
   },
   "sib": ""
  },
@@ -3357,9 +3572,10 @@
  "D.101.4202.101": {
   "color": "WHITE/BLACK",
   "crf": {
-   "mdl": "Impreza Gore-Tex Short Gloves",
+   "mdl": "Impreza GORE-TEX Short Gloves",
    "col": "White/Black",
-   "url": "https://www.dakine.com/products/impreza-gore-tex-short-gloves-white-black"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289005-dakine-impreza-gore-tex-short-gloves"
   },
   "sib": ""
  },
@@ -3416,18 +3632,20 @@
  "D.101.6595.036": {
   "color": "BLACK/SILVER REFLECTIVE",
   "crf": {
-   "mdl": "365 Backpack 21L",
+   "mdl": "101 Backpack",
    "col": "Black",
-   "url": "https://www.dakine.com/products/365-pack-21l-black"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/44872-dakine-101-backpack"
   },
   "sib": ""
  },
  "D.101.6595.101": {
   "color": "WHITE/BLACK",
   "crf": {
-   "mdl": "Impreza Gore-Tex Short Gloves",
+   "mdl": "Impreza GORE-TEX Short Gloves",
    "col": "White/Black",
-   "url": "https://www.dakine.com/products/impreza-gore-tex-short-gloves-white-black"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289005-dakine-impreza-gore-tex-short-gloves"
   },
   "sib": ""
  },
@@ -3439,18 +3657,20 @@
  "D.101.6596.036": {
   "color": "BLACK/SILVER REFLECTIVE",
   "crf": {
-   "mdl": "365 Backpack 21L",
+   "mdl": "101 Backpack",
    "col": "Black",
-   "url": "https://www.dakine.com/products/365-pack-21l-black"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/44872-dakine-101-backpack"
   },
   "sib": ""
  },
  "D.101.6596.101": {
   "color": "WHITE/BLACK",
   "crf": {
-   "mdl": "Impreza Gore-Tex Short Gloves",
+   "mdl": "Impreza GORE-TEX Short Gloves",
    "col": "White/Black",
-   "url": "https://www.dakine.com/products/impreza-gore-tex-short-gloves-white-black"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289005-dakine-impreza-gore-tex-short-gloves"
   },
   "sib": ""
  },
@@ -3492,29 +3712,25 @@
  "D.101.1659.101": {
   "color": "WHITE/BLACK",
   "crf": {
-   "mdl": "Impreza Gore-Tex Short Gloves",
+   "mdl": "Impreza GORE-TEX Short Gloves",
    "col": "White/Black",
-   "url": "https://www.dakine.com/products/impreza-gore-tex-short-gloves-white-black"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289005-dakine-impreza-gore-tex-short-gloves"
   },
   "sib": ""
  },
  "D.101.1659.810": {
   "color": "NEON CORAL/SNOW PEAR",
-  "crf": null,
+  "crf": {
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
+  },
   "sib": ""
  },
  "D.101.3097.511": {
   "color": "PASTEL LILAC/SILVER REFLECTIVE",
-  "crf": null,
-  "sib": ""
- },
- "D.100.5473.001": {
-  "color": "BLACK/",
-  "crf": null,
-  "sib": ""
- },
- "D.100.5640.001": {
-  "color": "BLACK/",
   "crf": null,
   "sib": ""
  },
@@ -3541,9 +3757,10 @@
  "D.101.7646.002": {
   "color": "BLACK/BLACK",
   "crf": {
-   "mdl": "Detention Mini Backpack 8L",
+   "mdl": "Detention Mini 8L Backpack",
    "col": "Black/Black",
-   "url": "https://www.dakine.com/products/detention-mini-backpack-8l-black-black"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/288974-dakine-detention-mini-8l-backpack"
   },
   "sib": ""
  },
@@ -3554,15 +3771,21 @@
  },
  "D.101.7646.812": {
   "color": "NEON CORAL/BLACK",
-  "crf": null,
+  "crf": {
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
+  },
   "sib": ""
  },
  "D.101.7647.002": {
   "color": "BLACK/BLACK",
   "crf": {
-   "mdl": "Detention Mini Backpack 8L",
+   "mdl": "Detention Mini 8L Backpack",
    "col": "Black/Black",
-   "url": "https://www.dakine.com/products/detention-mini-backpack-8l-black-black"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/288974-dakine-detention-mini-8l-backpack"
   },
   "sib": ""
  },
@@ -3573,18 +3796,18 @@
  },
  "D.101.7647.812": {
   "color": "NEON CORAL/BLACK",
-  "crf": null,
-  "sib": ""
- },
- "D.101.2879.001": {
-  "color": "BLACK/",
-  "crf": null,
+  "crf": {
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
+  },
   "sib": ""
  },
  "D.101.2879.632": {
   "color": "PINK DUST/MUSHROOM",
   "crf": null,
-  "sib": ""
+  "sib": "D.101.2879.001"
  },
  "D.101.2881.001": {
   "color": "BLACK/",
@@ -3636,21 +3859,13 @@
   "crf": null,
   "sib": "D.101.2890.001"
  },
- "D.100.4776.053": {
-  "color": "CASTLEROCK/BLACK",
-  "crf": {
-   "mdl": "Atlas Backpack 2.0 28L",
-   "col": "Castlerock",
-   "url": "https://www.dakine.com/products/atlas-backpack-2-0-28l-castlerock"
-  },
-  "sib": ""
- },
  "D.101.1088.101": {
   "color": "WHITE/BLACK",
   "crf": {
-   "mdl": "Impreza Gore-Tex Short Gloves",
+   "mdl": "Impreza GORE-TEX Short Gloves",
    "col": "White/Black",
-   "url": "https://www.dakine.com/products/impreza-gore-tex-short-gloves-white-black"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289005-dakine-impreza-gore-tex-short-gloves"
   },
   "sib": ""
  },
@@ -3671,15 +3886,21 @@
  },
  "D.101.1088.810": {
   "color": "NEON CORAL/SNOW PEAR",
-  "crf": null,
+  "crf": {
+   "mdl": "Kainui Plus 6' Leash",
+   "col": "Neon Coral",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289433-dakine-kainui-plus-6-leash"
+  },
   "sib": "D.101.1088.002"
  },
  "D.101.3016.101": {
   "color": "WHITE/BLACK",
   "crf": {
-   "mdl": "Impreza Gore-Tex Short Gloves",
+   "mdl": "Impreza GORE-TEX Short Gloves",
    "col": "White/Black",
-   "url": "https://www.dakine.com/products/impreza-gore-tex-short-gloves-white-black"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289005-dakine-impreza-gore-tex-short-gloves"
   },
   "sib": ""
  },
@@ -3688,21 +3909,13 @@
   "crf": null,
   "sib": "D.101.3016.071"
  },
- "D.101.2450.053": {
-  "color": "CASTLEROCK/BLACK",
-  "crf": {
-   "mdl": "Atlas Backpack 2.0 28L",
-   "col": "Castlerock",
-   "url": "https://www.dakine.com/products/atlas-backpack-2-0-28l-castlerock"
-  },
-  "sib": ""
- },
  "D.101.2450.101": {
   "color": "WHITE/BLACK",
   "crf": {
-   "mdl": "Impreza Gore-Tex Short Gloves",
+   "mdl": "Impreza GORE-TEX Short Gloves",
    "col": "White/Black",
-   "url": "https://www.dakine.com/products/impreza-gore-tex-short-gloves-white-black"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/289005-dakine-impreza-gore-tex-short-gloves"
   },
   "sib": ""
  },
@@ -3766,49 +3979,43 @@
   "crf": null,
   "sib": ""
  },
- "D.100.5383.900": {
-  "color": "ASSORTED/",
-  "crf": null,
-  "sib": ""
- },
  "D.101.3777.053": {
   "color": "CASTLEROCK/BLACK",
   "crf": {
-   "mdl": "Atlas Backpack 2.0 28L",
-   "col": "Castlerock",
-   "url": "https://www.dakine.com/products/atlas-backpack-2-0-28l-castlerock"
+   "mdl": "Atlas 2.0 28L Backpack",
+   "col": "Castlerock/Black",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/288952-dakine-atlas-2-0-28l-backpack"
   },
-  "sib": ""
- },
- "D.100.5196.062": {
-  "color": "BLACK/CLEAR/",
-  "crf": null,
   "sib": ""
  },
  "D.101.3776.053": {
   "color": "CASTLEROCK/BLACK",
   "crf": {
-   "mdl": "Atlas Backpack 2.0 28L",
-   "col": "Castlerock",
-   "url": "https://www.dakine.com/products/atlas-backpack-2-0-28l-castlerock"
+   "mdl": "Atlas 2.0 28L Backpack",
+   "col": "Castlerock/Black",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/288952-dakine-atlas-2-0-28l-backpack"
   },
   "sib": ""
  },
  "D.101.2504.053": {
   "color": "CASTLEROCK/BLACK",
   "crf": {
-   "mdl": "Atlas Backpack 2.0 28L",
-   "col": "Castlerock",
-   "url": "https://www.dakine.com/products/atlas-backpack-2-0-28l-castlerock"
+   "mdl": "Atlas 2.0 28L Backpack",
+   "col": "Castlerock/Black",
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/288952-dakine-atlas-2-0-28l-backpack"
   },
   "sib": ""
  },
  "D.101.1011.102": {
   "color": "WHITE/WHITE",
   "crf": {
-   "mdl": "Womens Camaro Short Mitts",
+   "mdl": "Daylight Hybrid Surfboard Bag",
    "col": "White",
-   "url": "https://www.dakine.com/products/womens-camaro-short-mitts-white"
+   "src": "evo.com",
+   "url": "https://www.evo.com/products/176625-dakine-daylight-hybrid-surfboard-bag"
   },
   "sib": ""
  }
