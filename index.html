@@ -805,7 +805,7 @@ tfoot td{font-weight:700;background:var(--sunk)}
   window.claude={ use:async n=> n==='downloads'?downloads : n==='user'?user : n==='db'?(URL_?db:null) : null };
 })();
 </script>
-<script src="data.js?v=20261210h"></script>
+<script src="data.js?v=20261210i"></script>
 <script src="imgs.js?v=20261210h"></script>
 <script src="pc.js?v=20261208e"></script>
 <script src="rp.js?v=20261208e"></script>
@@ -932,7 +932,7 @@ function picHTML(it){
   const ph=it.photos||[];
   const h = it.doll||ph[0];
   const src = h && IMG[h];
-  const sw = `<div class="sw">${it.doll?'<button data-pic="doll">商品圖</button>':''}<button data-pic="photo"${ph.length?'':' disabled title="實體圖待更新"'}${(it.rpBorrow||it.rpNote||it.crfCap)?` title="${esc(it.rpBorrow||it.rpNote||it.crfCap)}"`:''}>${it.galOnly?'細節圖 '+it.galN+(it.crf?'＋色':''):(it.crfOnly?'顏色示意':(it.rpBorrowOnly?'同款實體圖':'實體圖'))}${(!it.galOnly&&ph.length>1)?' '+ph.length:''}</button></div>`;
+  const sw = `<div class="sw">${it.doll?'<button data-pic="doll">商品圖</button>':''}<button data-pic="photo"${ph.length?'':' disabled title="實體圖待更新"'}${(it.rpBorrow||it.rpNote||it.crfCap)?` title="${esc(it.rpBorrow||it.rpNote||it.crfCap)}"`:''}>${it.galOnly?'細節圖 '+(it.galN+(it.crf?1:0)):(it.crfOnly?'顏色示意':(it.rpBorrowOnly?'同款實體圖':'實體圖'))}${(!it.galOnly&&ph.length>1)?' '+ph.length:''}</button></div>`;
   if(!h&&!src) return `<span class="none">圖片待補</span>`;
   const pc=(PC[it.id]&&h&&h===it.doll)?` data-pc="${esc(it.id)}"`:'';
   const fb=src?` onerror="this.onerror=null;this.src='${src}'"`:'';

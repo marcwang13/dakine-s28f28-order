@@ -9,7 +9,7 @@ E = [
   "// 細節圖（2026-12-10）：官網／evo 商品頁的多角度、細節、規格圖，一個款色多張；顏色示意接在最後\n"
   "ITEMS.forEach(i=>{ if((i.photos||[]).length) return; const g=i.gal||[], n=g.length; if(n){ i.photos=[...g]; i.phcap=g.map((_,k)=>`${i.galCap}｜${k+1}/${n}`); i.galOnly=true; i.galN=n; } if(i.crf){ i.photos=[...(i.photos||[]),i.crf]; i.phcap=[...(i.phcap||[]),i.crfCap]; if(!n) i.crfOnly=true; } });"),
  ("${it.crfOnly?'顏色示意':(it.rpBorrowOnly?'同款實體圖':'實體圖')}${ph.length>1?' '+ph.length:''}</button>",
-  "${it.galOnly?'細節圖 '+it.galN+(it.crf?'＋色':''):(it.crfOnly?'顏色示意':(it.rpBorrowOnly?'同款實體圖':'實體圖'))}${(!it.galOnly&&ph.length>1)?' '+ph.length:''}</button>"),
+  "${it.galOnly?'細節圖 '+(it.galN+(it.crf?1:0)):(it.crfOnly?'顏色示意':(it.rpBorrowOnly?'同款實體圖':'實體圖'))}${(!it.galOnly&&ph.length>1)?' '+ph.length:''}</button>"),
  ("<button data-lbk=\"photo\" aria-pressed=\"${isP}\">${it.crfOnly?'顏色示意':'實體圖'}</button>",
   "<button data-lbk=\"photo\" aria-pressed=\"${isP}\">${it.galOnly?'細節圖':(it.crfOnly?'顏色示意':'實體圖')}</button>"),
  ("const hasImg = h=>!!(h&&(IMG[h]||RP[h]));", "const GALSET=new Set(ITEMS.flatMap(i=>i.gal||[]));   // 細節圖沒有縮圖，Excel 直接抓 big/\nconst hasImg = h=>!!(h&&(IMG[h]||RP[h]||GALSET.has(h)));"),
