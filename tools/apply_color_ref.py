@@ -71,7 +71,9 @@ for i in D:
     if w:
         i['crf'] = save(w['img'])
         i['crfCap'] = f"顏色示意：{w['src']}「{w['mdl']}」{w['col']} 色（不是本款，只看顏色）"
-    if sib and near:
+    same = [x for x in sib if x['doll'] == i['doll']]   # 原示意圖其實就是本款他色的那張真圖（例：Charger 白色借黑色圖）
+    if same: sib = same
+    if sib and (near or same):
         x = sib[0]; i['refOrig'] = [i['doll'], i['ref'], i.get('imgSrc', '')]
         i['doll'] = x['doll']; i['refTag'] = '本款他色'
         i['ref'] = f"款式圖是本款「{x['color']}」色，看款式用；" + ('顏色請看「顏色示意」' if w else '這個顏色官網還沒有圖，色別以實品為準')
