@@ -1,0 +1,3815 @@
+{
+ "D.101.6864.411": {
+  "color": "DARK BLUE/GLACIER GRAY",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2772.631": {
+  "color": "GERANIUM/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2772.912": {
+  "color": "MUSHROOM HAZE/SNOWY PEAKS",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2773.321": {
+  "color": "NEON GREEN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2773.760": {
+  "color": "DIJON/BEACH BALL/BLACK/ZINFANDEL/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2773.924": {
+  "color": "WILDWOOD/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6860.907": {
+  "color": "WHITE BLACK GRID/PUREED PUMPKIN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6861.911": {
+  "color": "DENIM/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6862.907": {
+  "color": "WHITE BLACK GRID/PUREED PUMPKIN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2775.331": {
+  "color": "FROSTY SPRUCE/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2775.631": {
+  "color": "GERANIUM/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2751.321": {
+  "color": "NEON GREEN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6863.911": {
+  "color": "DENIM/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2782.321": {
+  "color": "NEON GREEN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2782.331": {
+  "color": "FROSTY SPRUCE/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2782.431": {
+  "color": "DARK BLUE/NEON GREEN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2782.907": {
+  "color": "WHITE BLACK GRID/PUREED PUMPKIN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2782.924": {
+  "color": "WILDWOOD/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2782.951": {
+  "color": "LANI CORAL/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2783.463": {
+  "color": "DARK BLUE/BLACK/POST IT GREEN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2783.631": {
+  "color": "GERANIUM/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2783.907": {
+  "color": "WHITE BLACK GRID/PUREED PUMPKIN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2785.321": {
+  "color": "NEON GREEN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2785.924": {
+  "color": "WILDWOOD/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6865.911": {
+  "color": "DENIM/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2717.321": {
+  "color": "NEON GREEN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2717.924": {
+  "color": "WILDWOOD/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6787.041": {
+  "color": "CARBON HEATHER/WHITE",
+  "crf": {
+   "mdl": "365 Carry On Roller Bag LT 40L",
+   "col": "Carbon Heather",
+   "url": "https://www.dakine.com/products/365-carry-on-roller-bag-lt-40l-carbon-heather"
+  },
+  "sib": ""
+ },
+ "D.101.2718.321": {
+  "color": "NEON GREEN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6788.041": {
+  "color": "CARBON HEATHER/WHITE",
+  "crf": {
+   "mdl": "365 Carry On Roller Bag LT 40L",
+   "col": "Carbon Heather",
+   "url": "https://www.dakine.com/products/365-carry-on-roller-bag-lt-40l-carbon-heather"
+  },
+  "sib": ""
+ },
+ "D.101.6844.910": {
+  "color": "DENIM/NIGHT SKY",
+  "crf": null,
+  "sib": "D.101.6786.041"
+ },
+ "D.101.2721.270": {
+  "color": "STONE/WHITE",
+  "crf": {
+   "mdl": "Trekker Buttondown Button Down Shirt",
+   "col": "Stone",
+   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
+  },
+  "sib": ""
+ },
+ "D.101.2721.321": {
+  "color": "NEON GREEN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2721.331": {
+  "color": "FROSTY SPRUCE/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2721.631": {
+  "color": "GERANIUM/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2721.907": {
+  "color": "WHITE BLACK GRID/PUREED PUMPKIN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2721.912": {
+  "color": "MUSHROOM HAZE/SNOWY PEAKS",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2721.937": {
+  "color": "WILDWOOD/SNOWY PEAKS",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2721.951": {
+  "color": "LANI CORAL/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6848.411": {
+  "color": "DARK BLUE/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6849.911": {
+  "color": "DENIM/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2719.270": {
+  "color": "STONE/WHITE",
+  "crf": {
+   "mdl": "Trekker Buttondown Button Down Shirt",
+   "col": "Stone",
+   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
+  },
+  "sib": ""
+ },
+ "D.101.2719.321": {
+  "color": "NEON GREEN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2719.331": {
+  "color": "FROSTY SPRUCE/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2719.631": {
+  "color": "GERANIUM/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2719.907": {
+  "color": "WHITE BLACK GRID/PUREED PUMPKIN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2719.912": {
+  "color": "MUSHROOM HAZE/SNOWY PEAKS",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2719.924": {
+  "color": "WILDWOOD/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2719.951": {
+  "color": "LANI CORAL/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6846.411": {
+  "color": "DARK BLUE/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6847.911": {
+  "color": "DENIM/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6295.038": {
+  "color": "BLACK/CASTLEROCK",
+  "crf": {
+   "mdl": "365 Backpack 21L",
+   "col": "Black",
+   "url": "https://www.dakine.com/products/365-pack-21l-black"
+  },
+  "sib": ""
+ },
+ "D.101.6295.336": {
+  "color": "NEON GREEN/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6295.620": {
+  "color": "GERANIUM/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6295.910": {
+  "color": "DENIM/NIGHT SKY",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2723.089": {
+  "color": "BLACK RIPSTOP/WHITE",
+  "crf": {
+   "mdl": "Method Backpack DLX 28L",
+   "col": "Black Ripstop",
+   "url": "https://www.dakine.com/products/method-backpack-dlx-28l-black-ripstop"
+  },
+  "sib": ""
+ },
+ "D.101.2723.270": {
+  "color": "STONE/WHITE",
+  "crf": {
+   "mdl": "Trekker Buttondown Button Down Shirt",
+   "col": "Stone",
+   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
+  },
+  "sib": ""
+ },
+ "D.101.6855.911": {
+  "color": "DENIM/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2742.631": {
+  "color": "GERANIUM/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2742.951": {
+  "color": "LANI CORAL/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3978.810": {
+  "color": "NEON CORAL/SNOW PEAR",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3978.951": {
+  "color": "LANI CORAL/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3978.979": {
+  "color": "WHITE BLACK GRID/PUREED PUMPKIN/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3517.810": {
+  "color": "NEON CORAL/SNOW PEAR",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3517.951": {
+  "color": "LANI CORAL/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3517.979": {
+  "color": "WHITE BLACK GRID/PUREED PUMPKIN/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.5941.016": {
+  "color": "BLACK/GLACIER GRAY",
+  "crf": {
+   "mdl": "Toddler Brat Mitts",
+   "col": "Black/Glacier Gray",
+   "url": "https://www.dakine.com/products/toddler-brat-mitts-black-glacier-gray"
+  },
+  "sib": ""
+ },
+ "D.101.5941.168": {
+  "color": "WHITE/BLACK/PUREED PUMPKIN/GLACIER GRAY/BLACK",
+  "crf": {
+   "mdl": "Womens Camaro Short Mitts",
+   "col": "White",
+   "url": "https://www.dakine.com/products/womens-camaro-short-mitts-white"
+  },
+  "sib": ""
+ },
+ "D.101.5941.220": {
+  "color": "STONE/BLACK/SNOW PEAR/BLACK",
+  "crf": {
+   "mdl": "Trekker Buttondown Button Down Shirt",
+   "col": "Stone",
+   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
+  },
+  "sib": ""
+ },
+ "D.101.5941.460": {
+  "color": "DARK BLUE/NAVY/POST IT GREEN/BLACK/GLACIER GRAY",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.5941.706": {
+  "color": "DIJON/BEACH BALL/BLACK/ZINFANDEL/PUREED PUMPKIN",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.5941.868": {
+  "color": "NEON CORAL/GERANIUM/PLACID BLUE/SNOW PEAR",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.5942.016": {
+  "color": "BLACK/GLACIER GRAY",
+  "crf": {
+   "mdl": "Toddler Brat Mitts",
+   "col": "Black/Glacier Gray",
+   "url": "https://www.dakine.com/products/toddler-brat-mitts-black-glacier-gray"
+  },
+  "sib": ""
+ },
+ "D.101.5942.168": {
+  "color": "WHITE/BLACK/PUREED PUMPKIN/GLACIER GRAY/BLACK",
+  "crf": {
+   "mdl": "Womens Camaro Short Mitts",
+   "col": "White",
+   "url": "https://www.dakine.com/products/womens-camaro-short-mitts-white"
+  },
+  "sib": ""
+ },
+ "D.101.5942.220": {
+  "color": "STONE/BLACK/SNOW PEAR/BLACK",
+  "crf": {
+   "mdl": "Trekker Buttondown Button Down Shirt",
+   "col": "Stone",
+   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
+  },
+  "sib": ""
+ },
+ "D.101.5942.436": {
+  "color": "DARK BLUE/NAVY/BLACK/POST IT GREEN/GLACIER GRAY",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.5942.706": {
+  "color": "DIJON/BEACH BALL/BLACK/ZINFANDEL/PUREED PUMPKIN",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.5942.864": {
+  "color": "NEON CORAL/BLACK/GERANIUM/PLACID BLUE/SNOW PEAR",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.5946.023": {
+  "color": "BLACK/GLACIER GRAY",
+  "crf": {
+   "mdl": "Toddler Brat Mitts",
+   "col": "Black/Glacier Gray",
+   "url": "https://www.dakine.com/products/toddler-brat-mitts-black-glacier-gray"
+  },
+  "sib": ""
+ },
+ "D.101.5946.148": {
+  "color": "WHITE/BLACK/PUREED PUMPKIN/BLACK",
+  "crf": {
+   "mdl": "Womens Camaro Short Mitts",
+   "col": "White",
+   "url": "https://www.dakine.com/products/womens-camaro-short-mitts-white"
+  },
+  "sib": ""
+ },
+ "D.101.5946.220": {
+  "color": "STONE/BLACK/SNOW PEAR/BLACK",
+  "crf": {
+   "mdl": "Trekker Buttondown Button Down Shirt",
+   "col": "Stone",
+   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
+  },
+  "sib": ""
+ },
+ "D.101.5946.460": {
+  "color": "DARK BLUE/NAVY/POST IT GREEN/BLACK/GLACIER GRAY",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.5946.706": {
+  "color": "DIJON/BEACH BALL/BLACK/ZINFANDEL/PUREED PUMPKIN",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.5946.863": {
+  "color": "NEON CORAL/BLACK/PLACID BLUE/SNOW PEAR",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6857.010": {
+  "color": "BLACK/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6858.907": {
+  "color": "WHITE BLACK GRID/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6859.911": {
+  "color": "DENIM/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3176.631": {
+  "color": "GERANIUM/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3176.912": {
+  "color": "MUSHROOM HAZE/SNOWY PEAKS",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3176.951": {
+  "color": "LANI CORAL/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6856.010": {
+  "color": "BLACK/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2329.951": {
+  "color": "LANI CORAL/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.5193.041": {
+  "color": "CARBON HEATHER/WHITE",
+  "crf": {
+   "mdl": "365 Carry On Roller Bag LT 40L",
+   "col": "Carbon Heather",
+   "url": "https://www.dakine.com/products/365-carry-on-roller-bag-lt-40l-carbon-heather"
+  },
+  "sib": ""
+ },
+ "D.101.6851.911": {
+  "color": "DENIM/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2752.631": {
+  "color": "GERANIUM/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2752.912": {
+  "color": "MUSHROOM HAZE/SNOWY PEAKS",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6850.911": {
+  "color": "DENIM/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2753.912": {
+  "color": "MUSHROOM HAZE/SNOWY PEAKS",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2756.308": {
+  "color": "ARTICHOKE GREEN/PLACID BLUE/BLUE ASTER/PUREED PUMPKIN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2756.981": {
+  "color": "WHITE BLACK GRID/PUREED PUMPKIN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.8472.860": {
+  "color": "NEON CORAL/ZINFANDEL/BLACK/PLACID BLUE/SNOW PEAR",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6404.040": {
+  "color": "BLACK/CHIMERA/DIJON/CASTLEROCK/GLACIER GRAY",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6404.860": {
+  "color": "NEON CORAL/ZINFANDEL/BLACK/PLACID BLUE/SNOW PEAR",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.5045.335": {
+  "color": "ROSIN/WHITE",
+  "crf": {
+   "mdl": "365 Backpack 21L",
+   "col": "Rosin",
+   "url": "https://www.dakine.com/products/365-backpack-21l-rosin"
+  },
+  "sib": ""
+ },
+ "D.101.5045.907": {
+  "color": "WHITE BLACK GRID/PUREED PUMPKIN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.5046.335": {
+  "color": "ROSIN/WHITE",
+  "crf": {
+   "mdl": "365 Backpack 21L",
+   "col": "Rosin",
+   "url": "https://www.dakine.com/products/365-backpack-21l-rosin"
+  },
+  "sib": ""
+ },
+ "D.101.5046.907": {
+  "color": "WHITE BLACK GRID/PUREED PUMPKIN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6842.866": {
+  "color": "NEON CORAL/BLACK/ZINFANDEL/SNOW PEAR",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.5936.979": {
+  "color": "WHITE BLACK GRID/PUREED PUMPKIN/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6840.866": {
+  "color": "NEON CORAL/BLACK/ZINFANDEL/SNOW PEAR",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.5939.979": {
+  "color": "WHITE BLACK GRID/PUREED PUMPKIN/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.8135.860": {
+  "color": "NEON CORAL/ZINFANDEL/BLACK/PLACID BLUE/SNOW PEAR",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3516.047": {
+  "color": "CASTLEROCK/BLACK",
+  "crf": {
+   "mdl": "Atlas Backpack 2.0 28L",
+   "col": "Castlerock",
+   "url": "https://www.dakine.com/products/atlas-backpack-2-0-28l-castlerock"
+  },
+  "sib": ""
+ },
+ "D.101.3516.329": {
+  "color": "FROSTY SPRUCE/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3516.433": {
+  "color": "DARK BLUE/NAVY/POST IT GREEN/GLACIER GRAY",
+  "crf": null,
+  "sib": "D.101.3516.016"
+ },
+ "D.101.3516.918": {
+  "color": "WHITE BLACK GRID/PUREED PUMPKIN",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3515.329": {
+  "color": "FROSTY SPRUCE/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3515.433": {
+  "color": "DARK BLUE/NAVY/POST IT GREEN/GLACIER GRAY",
+  "crf": null,
+  "sib": "D.101.3515.016"
+ },
+ "D.101.3515.918": {
+  "color": "WHITE BLACK GRID/PUREED PUMPKIN",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6825.210": {
+  "color": "CHICORY COFFEE/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.7837.027": {
+  "color": "BLACK COATED/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.7837.810": {
+  "color": "NEON CORAL/SNOW PEAR",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6839.866": {
+  "color": "NEON CORAL/BLACK/ZINFANDEL/SNOW PEAR",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.5938.979": {
+  "color": "WHITE BLACK GRID/PUREED PUMPKIN/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.8137.304": {
+  "color": "ARTICHOKE GREEN/PLACID BLUE/BLUE ASTER/PUREED PUMPKIN/POST IT GREEN",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.5049.030": {
+  "color": "BLACK/CHIMERA/DIJON/CASTLEROCK/GLACIER GRAY",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.8068.863": {
+  "color": "NEON CORAL/BLACK/ZINFANDEL/PLACID BLUE/SNOW PEAR",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.1966.010": {
+  "color": "BLACK/WHITE",
+  "crf": {
+   "mdl": "Tour Unstructured Ballcap",
+   "col": "Black/White",
+   "url": "https://www.dakine.com/products/tour-unstructured-ballcap-black-white"
+  },
+  "sib": ""
+ },
+ "D.101.0885.002": {
+  "color": "BLACK/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6793.041": {
+  "color": "CARBON HEATHER/WHITE",
+  "crf": {
+   "mdl": "365 Carry On Roller Bag LT 40L",
+   "col": "Carbon Heather",
+   "url": "https://www.dakine.com/products/365-carry-on-roller-bag-lt-40l-carbon-heather"
+  },
+  "sib": ""
+ },
+ "D.101.3989.220": {
+  "color": "STONE/BLACK/SNOW PEAR/BLACK",
+  "crf": {
+   "mdl": "Trekker Buttondown Button Down Shirt",
+   "col": "Stone",
+   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
+  },
+  "sib": ""
+ },
+ "D.101.3989.979": {
+  "color": "WHITE BLACK GRID/PUREED PUMPKIN/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3990.220": {
+  "color": "STONE/BLACK/SNOW PEAR/BLACK",
+  "crf": {
+   "mdl": "Trekker Buttondown Button Down Shirt",
+   "col": "Stone",
+   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
+  },
+  "sib": ""
+ },
+ "D.101.3990.979": {
+  "color": "WHITE BLACK GRID/PUREED PUMPKIN/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6817.810": {
+  "color": "NEON CORAL/SNOW PEAR",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3191.002": {
+  "color": "BLACK/BLACK",
+  "crf": {
+   "mdl": "Detention Mini Backpack 8L",
+   "col": "Black/Black",
+   "url": "https://www.dakine.com/products/detention-mini-backpack-8l-black-black"
+  },
+  "sib": ""
+ },
+ "D.101.3191.205": {
+  "color": "STONE/BLACK/SNOW PEAR/BLACK",
+  "crf": {
+   "mdl": "Trekker Buttondown Button Down Shirt",
+   "col": "Stone",
+   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
+  },
+  "sib": ""
+ },
+ "D.101.2917.002": {
+  "color": "BLACK/BLACK",
+  "crf": {
+   "mdl": "Detention Mini Backpack 8L",
+   "col": "Black/Black",
+   "url": "https://www.dakine.com/products/detention-mini-backpack-8l-black-black"
+  },
+  "sib": "D.101.6805.009"
+ },
+ "D.101.2917.220": {
+  "color": "STONE/BLACK/SNOW PEAR/BLACK",
+  "crf": {
+   "mdl": "Trekker Buttondown Button Down Shirt",
+   "col": "Stone",
+   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
+  },
+  "sib": "D.101.6805.009"
+ },
+ "D.101.7835.810": {
+  "color": "NEON CORAL/SNOW PEAR",
+  "crf": null,
+  "sib": "D.101.7835.027"
+ },
+ "D.101.2923.907": {
+  "color": "WHITE BLACK GRID/PUREED PUMPKIN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3993.979": {
+  "color": "WHITE BLACK GRID/PUREED PUMPKIN/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.0887.220": {
+  "color": "STONE/BLACK/SNOW PEAR/BLACK",
+  "crf": {
+   "mdl": "Trekker Buttondown Button Down Shirt",
+   "col": "Stone",
+   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
+  },
+  "sib": ""
+ },
+ "D.101.3994.220": {
+  "color": "STONE/BLACK/SNOW PEAR/BLACK",
+  "crf": {
+   "mdl": "Trekker Buttondown Button Down Shirt",
+   "col": "Stone",
+   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
+  },
+  "sib": ""
+ },
+ "D.101.3994.979": {
+  "color": "WHITE BLACK GRID/PUREED PUMPKIN/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3996.220": {
+  "color": "STONE/BLACK/SNOW PEAR/BLACK",
+  "crf": {
+   "mdl": "Trekker Buttondown Button Down Shirt",
+   "col": "Stone",
+   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
+  },
+  "sib": ""
+ },
+ "D.101.3996.334": {
+  "color": "ROSIN/BLACK",
+  "crf": {
+   "mdl": "365 Backpack 21L",
+   "col": "Rosin",
+   "url": "https://www.dakine.com/products/365-backpack-21l-rosin"
+  },
+  "sib": ""
+ },
+ "D.101.3996.979": {
+  "color": "WHITE BLACK GRID/PUREED PUMPKIN/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3995.220": {
+  "color": "STONE/BLACK/SNOW PEAR/BLACK",
+  "crf": {
+   "mdl": "Trekker Buttondown Button Down Shirt",
+   "col": "Stone",
+   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
+  },
+  "sib": ""
+ },
+ "D.101.3995.979": {
+  "color": "WHITE BLACK GRID/PUREED PUMPKIN/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6820.027": {
+  "color": "BLACK COATED/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6820.810": {
+  "color": "NEON CORAL/SNOW PEAR",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.1671.101": {
+  "color": "WHITE/BLACK",
+  "crf": {
+   "mdl": "Impreza Gore-Tex Short Gloves",
+   "col": "White/Black",
+   "url": "https://www.dakine.com/products/impreza-gore-tex-short-gloves-white-black"
+  },
+  "sib": ""
+ },
+ "D.100.5157.928": {
+  "color": "WILDWOOD/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.9989.020": {
+  "color": "GLACIER GRAY/GLACIER GRAY",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.9982.028": {
+  "color": "BLACK/BEACH BALL",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.9982.054": {
+  "color": "BLACK/TURTLEDOVE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6808.059": {
+  "color": "BLACK/DARK OLIVE/TOMATO",
+  "crf": {
+   "mdl": "365 Backpack 21L",
+   "col": "Black",
+   "url": "https://www.dakine.com/products/365-pack-21l-black"
+  },
+  "sib": ""
+ },
+ "D.101.6808.741": {
+  "color": "DIJON/BEACH BALL/BLACK/TOMATO",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.8393.046": {
+  "color": "BLACK/GREY",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.8393.115": {
+  "color": "TURTLEDOVE/TURTLEDOVE",
+  "crf": {
+   "mdl": "Andy Merino Beanie",
+   "col": "Turtledove",
+   "url": "https://www.dakine.com/products/andy-merino-beanie-turtledove"
+  },
+  "sib": ""
+ },
+ "D.100.8393.411": {
+  "color": "DARK BLUE/GLACIER GRAY",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.8393.951": {
+  "color": "LANI CORAL/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.8394.046": {
+  "color": "BLACK/GREY",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.8394.115": {
+  "color": "TURTLEDOVE/TURTLEDOVE",
+  "crf": {
+   "mdl": "Andy Merino Beanie",
+   "col": "Turtledove",
+   "url": "https://www.dakine.com/products/andy-merino-beanie-turtledove"
+  },
+  "sib": ""
+ },
+ "D.100.8394.411": {
+  "color": "DARK BLUE/GLACIER GRAY",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.8394.951": {
+  "color": "LANI CORAL/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.8339.046": {
+  "color": "BLACK/GREY",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.8339.115": {
+  "color": "TURTLEDOVE/TURTLEDOVE",
+  "crf": {
+   "mdl": "Andy Merino Beanie",
+   "col": "Turtledove",
+   "url": "https://www.dakine.com/products/andy-merino-beanie-turtledove"
+  },
+  "sib": ""
+ },
+ "D.100.8339.411": {
+  "color": "DARK BLUE/GLACIER GRAY",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2192.115": {
+  "color": "TURTLEDOVE/TURTLEDOVE",
+  "crf": {
+   "mdl": "Andy Merino Beanie",
+   "col": "Turtledove",
+   "url": "https://www.dakine.com/products/andy-merino-beanie-turtledove"
+  },
+  "sib": ""
+ },
+ "D.101.2192.411": {
+  "color": "DARK BLUE/GLACIER GRAY",
+  "crf": null,
+  "sib": "D.101.2192.001"
+ },
+ "D.101.6829.210": {
+  "color": "CHICORY COFFEE/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.4301.951": {
+  "color": "LANI CORAL/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.4302.951": {
+  "color": "LANI CORAL/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.4303.951": {
+  "color": "LANI CORAL/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.5419.001": {
+  "color": "BLACK/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3504.043": {
+  "color": "CASTLEROCK/STONE",
+  "crf": {
+   "mdl": "Daylight DLX Surfboard Bag Hybrid",
+   "col": "Castlerock/Stone",
+   "url": "https://www.dakine.com/products/daylight-dlx-surfboard-bag-hybrid-castlerock-stone"
+  },
+  "sib": ""
+ },
+ "D.101.1686.019": {
+  "color": "ODYSSEY GREY/BLACK/WHITE",
+  "crf": {
+   "mdl": "Jackson Dorian Pro Surf Traction Pad",
+   "col": "Odyssey Grey",
+   "url": "https://www.dakine.com/products/jackson-dorian-pro-surf-traction-pad-odyssey-grey"
+  },
+  "sib": ""
+ },
+ "D.101.1686.344": {
+  "color": "ARTICHOKE GREEN/DARK BLUE/NAVY PEONY/BLUE ASTER/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.1687.041": {
+  "color": "GLACIER GRAY/BLUE ASTER/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.1687.061": {
+  "color": "MOONLESS NIGHT/SALSA/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.1687.640": {
+  "color": "GERANIUM/MOONLESS NIGHT/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.6860.430": {
+  "color": "DARK BLUE/POST IT GREEN",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2165.038": {
+  "color": "BLACK/CASTLEROCK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2165.215": {
+  "color": "CHICORY COFFEE/SILVER LINING",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.1696.106": {
+  "color": "WHITE/BLACK/WHITE",
+  "crf": {
+   "mdl": "Womens Camaro Short Mitts",
+   "col": "White",
+   "url": "https://www.dakine.com/products/womens-camaro-short-mitts-white"
+  },
+  "sib": ""
+ },
+ "D.101.1688.003": {
+  "color": "BLACK/ASPHALT",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.1688.050": {
+  "color": "NIGHT SKY/DEEP LAVENDER",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.1688.336": {
+  "color": "NEON GREEN/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.1688.606": {
+  "color": "SALSA/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.6859.430": {
+  "color": "DARK BLUE/POST IT GREEN",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2154.215": {
+  "color": "CHICORY COFFEE/SILVER LINING",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.8315.430": {
+  "color": "DARK BLUE/POST IT GREEN",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.8316.430": {
+  "color": "DARK BLUE/POST IT GREEN",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.5029.441": {
+  "color": "DARK BLUE/NAVY PEONY/POST IT GREEN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.5029.770": {
+  "color": "DIJON/BEACH BALL/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.5583.451": {
+  "color": "DARK BLUE/NAVY PEONY/POST IT GREEN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.5583.770": {
+  "color": "DIJON/BEACH BALL/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.5584.451": {
+  "color": "DARK BLUE/NAVY PEONY/POST IT GREEN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.5584.770": {
+  "color": "DIJON/BEACH BALL/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.1698.432": {
+  "color": "NAVY PEONY/NEON GREEN/WHITE",
+  "crf": null,
+  "sib": "D.101.1698.038"
+ },
+ "D.101.1698.865": {
+  "color": "NEON CORAL/DEEP LAVENDER/BLACK/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.6803.451": {
+  "color": "DARK BLUE/NAVY PEONY/POST IT GREEN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.6804.451": {
+  "color": "DARK BLUE/NAVY PEONY/POST IT GREEN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.6805.451": {
+  "color": "DARK BLUE/NAVY PEONY/POST IT GREEN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.6806.451": {
+  "color": "DARK BLUE/NAVY PEONY/POST IT GREEN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.8426.441": {
+  "color": "DARK BLUE/NAVY PEONY/POST IT GREEN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.5192.451": {
+  "color": "DARK BLUE/NAVY PEONY/POST IT GREEN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.1689.471": {
+  "color": "NAVY PEONY/DARK BLUE/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.1693.443": {
+  "color": "DARK BLUE/NAVY PEONY/NEON GREEN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.1693.772": {
+  "color": "DIJON/BEACH BALL/BLACK/PUREED PUMPKIN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.0593.778": {
+  "color": "DIJON/BEACH BALL/PUREED PUMPKIN/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.0593.865": {
+  "color": "NEON CORAL/DEEP LAVENDER/BLACK/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6835.033": {
+  "color": "SILVER LINING/MULLED BASIL/MULLED BASIL",
+  "crf": {
+   "mdl": "365 Backpack 21L",
+   "col": "Silver Lining",
+   "url": "https://www.dakine.com/products/365-backpack-21l-silver-lining"
+  },
+  "sib": ""
+ },
+ "D.101.1697.110": {
+  "color": "WHITE/BLACK/BLACK",
+  "crf": {
+   "mdl": "Womens Camaro Short Mitts",
+   "col": "White",
+   "url": "https://www.dakine.com/products/womens-camaro-short-mitts-white"
+  },
+  "sib": ""
+ },
+ "D.101.1697.820": {
+  "color": "NEON CORAL/BLACK/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6836.230": {
+  "color": "CHICORY COFFEE/MULLED BASIL/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.4754.001": {
+  "color": "BLACK/YELLOW",
+  "crf": {
+   "mdl": "365 Backpack 21L",
+   "col": "Black",
+   "url": "https://www.dakine.com/products/365-pack-21l-black"
+  },
+  "sib": ""
+ },
+ "D.101.2696.333": {
+  "color": "FROSTY SPRUCE/PASTEL GREEN",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2696.473": {
+  "color": "DARK BLUE/BLACK/POST IT GREEN/GLACIER GRAY",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2696.866": {
+  "color": "NEON CORAL/BLACK/ZINFANDEL/SNOW PEAR",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2696.918": {
+  "color": "WHITE BLACK GRID/PUREED PUMPKIN",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2697.001": {
+  "color": "BLACK/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2697.331": {
+  "color": "FROSTY SPRUCE/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2697.473": {
+  "color": "DARK BLUE/BLACK/POST IT GREEN/GLACIER GRAY",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2697.981": {
+  "color": "WHITE BLACK GRID/PUREED PUMPKIN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2698.473": {
+  "color": "DARK BLUE/BLACK/POST IT GREEN/GLACIER GRAY",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2698.861": {
+  "color": "NEON CORAL/BLACK/SNOW PEAR/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2698.951": {
+  "color": "LANI CORAL/WHITE",
+  "crf": null,
+  "sib": "D.101.2698.001"
+ },
+ "D.101.2699.331": {
+  "color": "FROSTY SPRUCE/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2699.473": {
+  "color": "DARK BLUE/BLACK/POST IT GREEN/GLACIER GRAY",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2699.951": {
+  "color": "LANI CORAL/WHITE",
+  "crf": null,
+  "sib": "D.101.2699.001"
+ },
+ "D.101.2699.981": {
+  "color": "WHITE BLACK GRID/PUREED PUMPKIN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2708.331": {
+  "color": "FROSTY SPRUCE/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2709.981": {
+  "color": "WHITE BLACK GRID/PUREED PUMPKIN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6824.904": {
+  "color": "AGGY BLACK NOISE/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.4777.430": {
+  "color": "DARK BLUE/BLACK/POST IT GREEN",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.4777.918": {
+  "color": "WHITE BLACK GRID/PUREED PUMPKIN",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.4777.001": {
+  "color": "BLACK/GREY",
+  "crf": {
+   "mdl": "Crossfire Short Gloves",
+   "col": "Black/Grey",
+   "url": "https://www.dakine.com/products/crossfire-short-gloves-black-grey"
+  },
+  "sib": ""
+ },
+ "D.100.9846.333": {
+  "color": "FROSTY SPRUCE/PASTEL GREEN",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.9846.453": {
+  "color": "DARK BLUE/NAVY PEONY/POST IT GREEN",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.6802.333": {
+  "color": "FROSTY SPRUCE/PASTEL GREEN",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.6802.918": {
+  "color": "WHITE BLACK GRID/PUREED PUMPKIN",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.9845.004": {
+  "color": "BLACK/BLACK/GRIFFIN",
+  "crf": {
+   "mdl": "365 Backpack 21L",
+   "col": "Black",
+   "url": "https://www.dakine.com/products/365-pack-21l-black"
+  },
+  "sib": ""
+ },
+ "D.100.9845.333": {
+  "color": "FROSTY SPRUCE/PASTEL GREEN",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.9845.430": {
+  "color": "DARK BLUE/BLACK/POST IT GREEN",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.5469.001": {
+  "color": "BLACK/GREY",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.5469.951": {
+  "color": "LANI CORAL/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.6817.918": {
+  "color": "WHITE BLACK GRID/PUREED PUMPKIN",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.0007.810": {
+  "color": "NEON CORAL/SNOW PEAR",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.0007.906": {
+  "color": "BLACK/BLACK/GRIFFIN",
+  "crf": {
+   "mdl": "365 Backpack 21L",
+   "col": "Black",
+   "url": "https://www.dakine.com/products/365-pack-21l-black"
+  },
+  "sib": ""
+ },
+ "D.101.0007.918": {
+  "color": "WHITE BLACK GRID/PUREED PUMPKIN",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2693.001": {
+  "color": "BLACK/GREY",
+  "crf": {
+   "mdl": "Crossfire Short Gloves",
+   "col": "Black/Grey",
+   "url": "https://www.dakine.com/products/crossfire-short-gloves-black-grey"
+  },
+  "sib": ""
+ },
+ "D.101.2452.233": {
+  "color": "COFFEE/TURTLEDOVE",
+  "crf": null,
+  "sib": "D.101.2452.016"
+ },
+ "D.101.2452.415": {
+  "color": "LUMINOUS BLUE/BRIGHT WHITE",
+  "crf": null,
+  "sib": "D.101.2452.016"
+ },
+ "D.101.2452.632": {
+  "color": "PINK DUST/MUSHROOM",
+  "crf": null,
+  "sib": "D.101.2452.016"
+ },
+ "D.101.2452.709": {
+  "color": "ACID YELLOW/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3071.667": {
+  "color": "ZINFANDEL/PINK DUST",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.7421.018": {
+  "color": "TURTLEDOVE/WHITE",
+  "crf": {
+   "mdl": "Andy Merino Beanie",
+   "col": "Turtledove",
+   "url": "https://www.dakine.com/products/andy-merino-beanie-turtledove"
+  },
+  "sib": ""
+ },
+ "D.100.7421.234": {
+  "color": "COFFEE/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6620.010": {
+  "color": "BLACK/WHITE",
+  "crf": {
+   "mdl": "Tour Unstructured Ballcap",
+   "col": "Black/White",
+   "url": "https://www.dakine.com/products/tour-unstructured-ballcap-black-white"
+  },
+  "sib": ""
+ },
+ "D.101.6620.119": {
+  "color": "TURTLEDOVE/CASTLEROCK",
+  "crf": {
+   "mdl": "Andy Merino Beanie",
+   "col": "Turtledove",
+   "url": "https://www.dakine.com/products/andy-merino-beanie-turtledove"
+  },
+  "sib": ""
+ },
+ "D.101.6620.810": {
+  "color": "NEON CORAL/SNOW PEAR",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6619.010": {
+  "color": "BLACK/WHITE",
+  "crf": {
+   "mdl": "Tour Unstructured Ballcap",
+   "col": "Black/White",
+   "url": "https://www.dakine.com/products/tour-unstructured-ballcap-black-white"
+  },
+  "sib": ""
+ },
+ "D.101.6619.119": {
+  "color": "TURTLEDOVE/CASTLEROCK",
+  "crf": {
+   "mdl": "Andy Merino Beanie",
+   "col": "Turtledove",
+   "url": "https://www.dakine.com/products/andy-merino-beanie-turtledove"
+  },
+  "sib": ""
+ },
+ "D.101.6619.810": {
+  "color": "NEON CORAL/SNOW PEAR",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6602.010": {
+  "color": "BLACK/WHITE",
+  "crf": {
+   "mdl": "Tour Unstructured Ballcap",
+   "col": "Black/White",
+   "url": "https://www.dakine.com/products/tour-unstructured-ballcap-black-white"
+  },
+  "sib": ""
+ },
+ "D.101.6602.643": {
+  "color": "PINK DUST/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6602.969": {
+  "color": "ZEPHYR GREEN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.0987.234": {
+  "color": "COFFEE/WHITE",
+  "crf": null,
+  "sib": "D.101.0987.012"
+ },
+ "D.101.6599.010": {
+  "color": "BLACK/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6599.018": {
+  "color": "TURTLEDOVE/WHITE",
+  "crf": {
+   "mdl": "Andy Merino Beanie",
+   "col": "Turtledove",
+   "url": "https://www.dakine.com/products/andy-merino-beanie-turtledove"
+  },
+  "sib": ""
+ },
+ "D.101.6599.234": {
+  "color": "COFFEE/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6599.239": {
+  "color": "CASTLEROCK HEATHER/WHITE",
+  "crf": {
+   "mdl": "Tall Boy Beanie",
+   "col": "Castlerock Heather",
+   "url": "https://www.dakine.com/products/tall-boy-beanie-castlerock-heather"
+  },
+  "sib": ""
+ },
+ "D.101.6599.643": {
+  "color": "PINK DUST/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6599.715": {
+  "color": "ACID YELLOW/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6599.811": {
+  "color": "NEON CORAL/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6600.002": {
+  "color": "BLACK/BLACK",
+  "crf": {
+   "mdl": "Detention Mini Backpack 8L",
+   "col": "Black/Black",
+   "url": "https://www.dakine.com/products/detention-mini-backpack-8l-black-black"
+  },
+  "sib": ""
+ },
+ "D.101.6600.115": {
+  "color": "TURTLEDOVE/TURTLEDOVE",
+  "crf": {
+   "mdl": "Andy Merino Beanie",
+   "col": "Turtledove",
+   "url": "https://www.dakine.com/products/andy-merino-beanie-turtledove"
+  },
+  "sib": ""
+ },
+ "D.101.6600.228": {
+  "color": "COFFEE/COFFEE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.8802.042": {
+  "color": "BLACK/ACID YELLOW/WHITE",
+  "crf": {
+   "mdl": "365 Backpack 21L",
+   "col": "Black",
+   "url": "https://www.dakine.com/products/365-pack-21l-black"
+  },
+  "sib": ""
+ },
+ "D.101.8802.769": {
+  "color": "ACID YELLOW/BLACK/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.8803.052": {
+  "color": "BLACK/LUMINOUS BLUE/WHITE",
+  "crf": {
+   "mdl": "365 Backpack 21L",
+   "col": "Black",
+   "url": "https://www.dakine.com/products/365-pack-21l-black"
+  },
+  "sib": ""
+ },
+ "D.101.8803.261": {
+  "color": "COFFEE/TOMATO/TURTLEDOVE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.0989.119": {
+  "color": "TURTLEDOVE/CASTLEROCK",
+  "crf": {
+   "mdl": "Andy Merino Beanie",
+   "col": "Turtledove",
+   "url": "https://www.dakine.com/products/andy-merino-beanie-turtledove"
+  },
+  "sib": ""
+ },
+ "D.101.0989.229": {
+  "color": "COFFEE/CASTLEROCK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.7422.001": {
+  "color": "BLACK/",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.5043.222": {
+  "color": "COFFEE/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.8796.065": {
+  "color": "BLACK/TOMATO/TURTLEDOVE/WHITE",
+  "crf": {
+   "mdl": "365 Backpack 21L",
+   "col": "Black",
+   "url": "https://www.dakine.com/products/365-pack-21l-black"
+  },
+  "sib": ""
+ },
+ "D.101.8796.423": {
+  "color": "LUMINOUS BLUE/WHITE/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6622.010": {
+  "color": "BLACK/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6622.044": {
+  "color": "CASTLEROCK/WHITE",
+  "crf": {
+   "mdl": "Atlas Backpack 2.0 28L",
+   "col": "Castlerock",
+   "url": "https://www.dakine.com/products/atlas-backpack-2-0-28l-castlerock"
+  },
+  "sib": ""
+ },
+ "D.101.6622.643": {
+  "color": "PINK DUST/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6622.715": {
+  "color": "ACID YELLOW/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6622.966": {
+  "color": "ZEPHYR GREEN COATED/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.5403.001": {
+  "color": "BLACK/",
+  "crf": {
+   "mdl": "365 Backpack 21L",
+   "col": "Black",
+   "url": "https://www.dakine.com/products/365-pack-21l-black"
+  },
+  "sib": ""
+ },
+ "D.100.5403.018": {
+  "color": "TURTLEDOVE/WHITE",
+  "crf": {
+   "mdl": "Andy Merino Beanie",
+   "col": "Turtledove",
+   "url": "https://www.dakine.com/products/andy-merino-beanie-turtledove"
+  },
+  "sib": ""
+ },
+ "D.100.5403.438": {
+  "color": "LUMINOUS BLUE/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.5403.715": {
+  "color": "ACID YELLOW/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.5403.824": {
+  "color": "NEON CORAL/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.7407.239": {
+  "color": "CASTLEROCK HEATHER/WHITE",
+  "crf": {
+   "mdl": "Tall Boy Beanie",
+   "col": "Castlerock Heather",
+   "url": "https://www.dakine.com/products/tall-boy-beanie-castlerock-heather"
+  },
+  "sib": ""
+ },
+ "D.101.6601.010": {
+  "color": "BLACK/WHITE",
+  "crf": {
+   "mdl": "Tour Unstructured Ballcap",
+   "col": "Black/White",
+   "url": "https://www.dakine.com/products/tour-unstructured-ballcap-black-white"
+  },
+  "sib": ""
+ },
+ "D.101.6601.438": {
+  "color": "LUMINOUS BLUE/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6601.643": {
+  "color": "PINK DUST/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6601.715": {
+  "color": "ACID YELLOW/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.5428.001": {
+  "color": "BLACK/",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.5501.001": {
+  "color": "BLACK/",
+  "crf": {
+   "mdl": "365 Backpack 21L",
+   "col": "Black",
+   "url": "https://www.dakine.com/products/365-pack-21l-black"
+  },
+  "sib": ""
+ },
+ "D.100.4778.001": {
+  "color": "BLACK/",
+  "crf": {
+   "mdl": "365 Backpack 21L",
+   "col": "Black",
+   "url": "https://www.dakine.com/products/365-pack-21l-black"
+  },
+  "sib": ""
+ },
+ "D.100.5346.001": {
+  "color": "BLACK/",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.5367.001": {
+  "color": "BLACK/",
+  "crf": {
+   "mdl": "365 Backpack 21L",
+   "col": "Black",
+   "url": "https://www.dakine.com/products/365-pack-21l-black"
+  },
+  "sib": ""
+ },
+ "D.101.7648.010": {
+  "color": "BLACK/WHITE",
+  "crf": {
+   "mdl": "Tour Unstructured Ballcap",
+   "col": "Black/White",
+   "url": "https://www.dakine.com/products/tour-unstructured-ballcap-black-white"
+  },
+  "sib": ""
+ },
+ "D.101.7648.234": {
+  "color": "COFFEE/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.7648.715": {
+  "color": "ACID YELLOW/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.7649.010": {
+  "color": "BLACK/WHITE",
+  "crf": {
+   "mdl": "Tour Unstructured Ballcap",
+   "col": "Black/White",
+   "url": "https://www.dakine.com/products/tour-unstructured-ballcap-black-white"
+  },
+  "sib": ""
+ },
+ "D.101.7649.222": {
+  "color": "COFFEE/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.7649.715": {
+  "color": "ACID YELLOW/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.4210.101": {
+  "color": "WHITE/BLACK",
+  "crf": {
+   "mdl": "Impreza Gore-Tex Short Gloves",
+   "col": "White/Black",
+   "url": "https://www.dakine.com/products/impreza-gore-tex-short-gloves-white-black"
+  },
+  "sib": ""
+ },
+ "D.101.4210.233": {
+  "color": "COFFEE/TURTLEDOVE",
+  "crf": null,
+  "sib": "D.101.4210.020"
+ },
+ "D.101.4210.415": {
+  "color": "LUMINOUS BLUE/BRIGHT WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.4211.101": {
+  "color": "WHITE/BLACK",
+  "crf": {
+   "mdl": "Impreza Gore-Tex Short Gloves",
+   "col": "White/Black",
+   "url": "https://www.dakine.com/products/impreza-gore-tex-short-gloves-white-black"
+  },
+  "sib": ""
+ },
+ "D.101.4211.233": {
+  "color": "COFFEE/TURTLEDOVE",
+  "crf": null,
+  "sib": "D.101.4211.038"
+ },
+ "D.101.4211.415": {
+  "color": "LUMINOUS BLUE/BRIGHT WHITE",
+  "crf": null,
+  "sib": "D.101.4211.038"
+ },
+ "D.101.4213.233": {
+  "color": "COFFEE/TURTLEDOVE",
+  "crf": null,
+  "sib": "D.101.4213.038"
+ },
+ "D.101.4214.233": {
+  "color": "COFFEE/TURTLEDOVE",
+  "crf": null,
+  "sib": "D.101.4214.020"
+ },
+ "D.101.7650.010": {
+  "color": "BLACK/WHITE",
+  "crf": {
+   "mdl": "Tour Unstructured Ballcap",
+   "col": "Black/White",
+   "url": "https://www.dakine.com/products/tour-unstructured-ballcap-black-white"
+  },
+  "sib": ""
+ },
+ "D.101.7650.234": {
+  "color": "COFFEE/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.7650.811": {
+  "color": "NEON CORAL/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.7651.010": {
+  "color": "BLACK/WHITE",
+  "crf": {
+   "mdl": "Tour Unstructured Ballcap",
+   "col": "Black/White",
+   "url": "https://www.dakine.com/products/tour-unstructured-ballcap-black-white"
+  },
+  "sib": ""
+ },
+ "D.101.7651.234": {
+  "color": "COFFEE/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.7651.811": {
+  "color": "NEON CORAL/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.4206.101": {
+  "color": "WHITE/BLACK",
+  "crf": {
+   "mdl": "Impreza Gore-Tex Short Gloves",
+   "col": "White/Black",
+   "url": "https://www.dakine.com/products/impreza-gore-tex-short-gloves-white-black"
+  },
+  "sib": ""
+ },
+ "D.101.4206.233": {
+  "color": "COFFEE/TURTLEDOVE",
+  "crf": null,
+  "sib": "D.101.4206.045"
+ },
+ "D.101.4206.632": {
+  "color": "PINK DUST/MUSHROOM",
+  "crf": null,
+  "sib": "D.101.4206.045"
+ },
+ "D.101.4207.101": {
+  "color": "WHITE/BLACK",
+  "crf": {
+   "mdl": "Impreza Gore-Tex Short Gloves",
+   "col": "White/Black",
+   "url": "https://www.dakine.com/products/impreza-gore-tex-short-gloves-white-black"
+  },
+  "sib": ""
+ },
+ "D.101.4207.233": {
+  "color": "COFFEE/TURTLEDOVE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.4207.632": {
+  "color": "PINK DUST/MUSHROOM",
+  "crf": null,
+  "sib": "D.101.4207.045"
+ },
+ "D.101.4208.233": {
+  "color": "COFFEE/TURTLEDOVE",
+  "crf": null,
+  "sib": "D.101.4208.045"
+ },
+ "D.101.4208.632": {
+  "color": "PINK DUST/MUSHROOM",
+  "crf": null,
+  "sib": "D.101.4208.045"
+ },
+ "D.101.4209.233": {
+  "color": "COFFEE/TURTLEDOVE",
+  "crf": null,
+  "sib": "D.101.4209.010"
+ },
+ "D.101.4209.632": {
+  "color": "PINK DUST/MUSHROOM",
+  "crf": null,
+  "sib": "D.101.4209.010"
+ },
+ "D.101.8662.667": {
+  "color": "ZINFANDEL/PINK DUST",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.5988.667": {
+  "color": "ZINFANDEL/PINK DUST",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.4186.233": {
+  "color": "COFFEE/TURTLEDOVE",
+  "crf": null,
+  "sib": "D.101.4186.016"
+ },
+ "D.101.4186.415": {
+  "color": "LUMINOUS BLUE/BRIGHT WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.4186.709": {
+  "color": "ACID YELLOW/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2801.213": {
+  "color": "STONE/TURTLEDOVE",
+  "crf": {
+   "mdl": "Trekker Buttondown Button Down Shirt",
+   "col": "Stone",
+   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
+  },
+  "sib": ""
+ },
+ "D.101.2801.233": {
+  "color": "COFFEE/TURTLEDOVE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2801.415": {
+  "color": "LUMINOUS BLUE/BRIGHT WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2801.709": {
+  "color": "ACID YELLOW/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2801.939": {
+  "color": "CERULEAN BLUE/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.5986.810": {
+  "color": "NEON CORAL/SNOW PEAR",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.5986.963": {
+  "color": "WHITE X GRID/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.8651.511": {
+  "color": "PASTEL LILAC/SILVER REFLECTIVE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.4193.233": {
+  "color": "COFFEE/TURTLEDOVE",
+  "crf": null,
+  "sib": "D.101.4193.010"
+ },
+ "D.101.4193.415": {
+  "color": "LUMINOUS BLUE/BRIGHT WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.4193.632": {
+  "color": "PINK DUST/MUSHROOM",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.4193.709": {
+  "color": "ACID YELLOW/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.8659.963": {
+  "color": "WHITE X GRID/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.4190.233": {
+  "color": "COFFEE/TURTLEDOVE",
+  "crf": null,
+  "sib": "D.101.4190.010"
+ },
+ "D.101.4190.415": {
+  "color": "LUMINOUS BLUE/BRIGHT WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.4190.709": {
+  "color": "ACID YELLOW/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.5991.810": {
+  "color": "NEON CORAL/SNOW PEAR",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.5991.963": {
+  "color": "WHITE X GRID/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.5991.965": {
+  "color": "ZEPHYR GREEN COATED/TURTLEDOVE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.4188.233": {
+  "color": "COFFEE/TURTLEDOVE",
+  "crf": null,
+  "sib": "D.101.4188.010"
+ },
+ "D.101.4188.415": {
+  "color": "LUMINOUS BLUE/BRIGHT WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.5954.066": {
+  "color": "BLACK/ADRENALINE RUSH/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.4191.632": {
+  "color": "PINK DUST/MUSHROOM",
+  "crf": null,
+  "sib": "D.101.4191.010"
+ },
+ "D.101.8658.963": {
+  "color": "WHITE X GRID/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.8779.958": {
+  "color": "PASTEL CURRENT/SILVER REFLECTIVE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.4189.632": {
+  "color": "PINK DUST/MUSHROOM",
+  "crf": null,
+  "sib": "D.101.4189.010"
+ },
+ "D.101.8657.963": {
+  "color": "WHITE X GRID/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6624.036": {
+  "color": "BLACK/SILVER REFLECTIVE",
+  "crf": {
+   "mdl": "365 Backpack 21L",
+   "col": "Black",
+   "url": "https://www.dakine.com/products/365-pack-21l-black"
+  },
+  "sib": ""
+ },
+ "D.101.8708.036": {
+  "color": "BLACK/SILVER REFLECTIVE",
+  "crf": {
+   "mdl": "365 Backpack 21L",
+   "col": "Black",
+   "url": "https://www.dakine.com/products/365-pack-21l-black"
+  },
+  "sib": ""
+ },
+ "D.101.4192.709": {
+  "color": "ACID YELLOW/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.4184.233": {
+  "color": "COFFEE/TURTLEDOVE",
+  "crf": null,
+  "sib": "D.101.4184.016"
+ },
+ "D.101.4184.415": {
+  "color": "LUMINOUS BLUE/BRIGHT WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.4184.709": {
+  "color": "ACID YELLOW/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.4187.009": {
+  "color": "CARBON HEATHER/BLACK",
+  "crf": {
+   "mdl": "365 Carry On Roller Bag LT 40L",
+   "col": "Carbon Heather",
+   "url": "https://www.dakine.com/products/365-carry-on-roller-bag-lt-40l-carbon-heather"
+  },
+  "sib": ""
+ },
+ "D.101.4187.233": {
+  "color": "COFFEE/TURTLEDOVE",
+  "crf": null,
+  "sib": "D.101.4187.016"
+ },
+ "D.101.4187.415": {
+  "color": "LUMINOUS BLUE/BRIGHT WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.4187.709": {
+  "color": "ACID YELLOW/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6630.071": {
+  "color": "BLACK/BRIGHT WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6629.071": {
+  "color": "BLACK/BRIGHT WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6628.071": {
+  "color": "BLACK/BRIGHT WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6625.036": {
+  "color": "BLACK/SILVER REFLECTIVE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.8706.036": {
+  "color": "BLACK/SILVER REFLECTIVE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6627.036": {
+  "color": "BLACK/SILVER REFLECTIVE",
+  "crf": {
+   "mdl": "365 Backpack 21L",
+   "col": "Black",
+   "url": "https://www.dakine.com/products/365-pack-21l-black"
+  },
+  "sib": ""
+ },
+ "D.101.8707.036": {
+  "color": "BLACK/SILVER REFLECTIVE",
+  "crf": {
+   "mdl": "365 Backpack 21L",
+   "col": "Black",
+   "url": "https://www.dakine.com/products/365-pack-21l-black"
+  },
+  "sib": ""
+ },
+ "D.101.4185.016": {
+  "color": "BLACK/GRIFFIN",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.4185.233": {
+  "color": "COFFEE/TURTLEDOVE",
+  "crf": null,
+  "sib": "D.101.4185.003"
+ },
+ "D.101.4185.415": {
+  "color": "LUMINOUS BLUE/BRIGHT WHITE",
+  "crf": null,
+  "sib": "D.101.4185.003"
+ },
+ "D.101.4185.709": {
+  "color": "ACID YELLOW/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.5955.919": {
+  "color": "NAVY PEONY/BRIGHT WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.8652.083": {
+  "color": "BLACK/ACID YELLOW/BRIGHT WHITE",
+  "crf": {
+   "mdl": "365 Backpack 21L",
+   "col": "Black",
+   "url": "https://www.dakine.com/products/365-pack-21l-black"
+  },
+  "sib": ""
+ },
+ "D.101.4183.233": {
+  "color": "COFFEE/TURTLEDOVE",
+  "crf": null,
+  "sib": "D.101.4183.016"
+ },
+ "D.101.4183.415": {
+  "color": "LUMINOUS BLUE/BRIGHT WHITE",
+  "crf": null,
+  "sib": "D.101.4183.016"
+ },
+ "D.101.6009.963": {
+  "color": "WHITE X GRID/BLACK・157CM～165CM",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6009.963~1": {
+  "color": "WHITE X GRID/BLACK・175CM",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.4182.233": {
+  "color": "COFFEE/TURTLEDOVE",
+  "crf": null,
+  "sib": "D.101.4182.016"
+ },
+ "D.101.4182.415": {
+  "color": "LUMINOUS BLUE/BRIGHT WHITE",
+  "crf": null,
+  "sib": "D.101.4182.016"
+ },
+ "D.101.8644.963": {
+  "color": "WHITE X GRID/BLACK・165CM～175CM",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.8644.963~1": {
+  "color": "WHITE X GRID/BLACK・190CM",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.1010.002": {
+  "color": "BLACK/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.1010.102": {
+  "color": "WHITE/WHITE",
+  "crf": {
+   "mdl": "Womens Camaro Short Mitts",
+   "col": "White",
+   "url": "https://www.dakine.com/products/womens-camaro-short-mitts-white"
+  },
+  "sib": ""
+ },
+ "D.101.1019.002": {
+  "color": "BLACK/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.1019.102": {
+  "color": "WHITE/WHITE",
+  "crf": {
+   "mdl": "Womens Camaro Short Mitts",
+   "col": "White",
+   "url": "https://www.dakine.com/products/womens-camaro-short-mitts-white"
+  },
+  "sib": ""
+ },
+ "D.101.1015.959": {
+  "color": "CLEAR/WHITE",
+  "crf": {
+   "mdl": "Peak To Peak Stomp",
+   "col": "Clear White",
+   "url": "https://www.dakine.com/products/peak-to-peak-stomp-clear-white"
+  },
+  "sib": ""
+ },
+ "D.101.3090.282": {
+  "color": "COFFEE/BLACK/PLUS STORM YELLOW/TURTLEDOVE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3090.955": {
+  "color": "WHITE BLACK GRID/SILVER MIRROR/PLUS STORM YELLOW/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3090.960": {
+  "color": "NEON CORAL/ROSE MIRROR/PLUS STORM ROSE/SNOW PEAR",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.4967.050": {
+  "color": "BLACK/RED MIRROR PHOTOCHROMIC/PLUS STORM YELLOW/BLACK",
+  "crf": {
+   "mdl": "365 Backpack 21L",
+   "col": "Black",
+   "url": "https://www.dakine.com/products/365-pack-21l-black"
+  },
+  "sib": ""
+ },
+ "D.101.3714.002": {
+  "color": "BLACK/",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3714.039": {
+  "color": "SILVER MIRROR/",
+  "crf": {
+   "mdl": "Domain Snow Goggle Replacement Lens",
+   "col": "Silver Mirror",
+   "url": "https://www.dakine.com/products/domain-snow-goggle-replacement-lens-silver-mirror"
+  },
+  "sib": ""
+ },
+ "D.101.3714.311": {
+  "color": "GREEN MIRROR/",
+  "crf": {
+   "mdl": "Domain Snow Goggle Replacement Lens",
+   "col": "Green Mirror",
+   "url": "https://www.dakine.com/products/domain-snow-goggle-replacement-lens-green-mirror"
+  },
+  "sib": ""
+ },
+ "D.101.3714.410": {
+  "color": "BLUE MIRROR/",
+  "crf": {
+   "mdl": "Domain Snow Goggle Replacement Lens",
+   "col": "Blue Mirror",
+   "url": "https://www.dakine.com/products/domain-snow-goggle-replacement-lens-blue-mirror"
+  },
+  "sib": ""
+ },
+ "D.101.3714.681": {
+  "color": "ROSE MIRROR/",
+  "crf": {
+   "mdl": "Domain Snow Goggle Replacement Lens",
+   "col": "Rose Mirror",
+   "url": "https://www.dakine.com/products/domain-snow-goggle-replacement-lens-rose-mirror"
+  },
+  "sib": ""
+ },
+ "D.101.4099.684": {
+  "color": "STORM ROSE/",
+  "crf": {
+   "mdl": "Domain Snow Goggle Replacement Lens",
+   "col": "Storm Rose",
+   "url": "https://www.dakine.com/products/domain-snow-goggle-replacement-lens-storm-rose"
+  },
+  "sib": ""
+ },
+ "D.101.4099.762": {
+  "color": "STORM YELLOW/",
+  "crf": {
+   "mdl": "Domain Snow Goggle Replacement Lens",
+   "col": "Storm Yellow",
+   "url": "https://www.dakine.com/products/domain-snow-goggle-replacement-lens-storm-yellow"
+  },
+  "sib": ""
+ },
+ "D.101.4970.685": {
+  "color": "RED MIRROR PHOTOCHROMIC/",
+  "crf": {
+   "mdl": "Domain Snow Goggle Replacement Lens",
+   "col": "Red Mirror Photochromic",
+   "url": "https://www.dakine.com/products/domain-snow-goggle-replacement-lens-red-mirror-photochromic"
+  },
+  "sib": ""
+ },
+ "D.101.4977.902": {
+  "color": "CLEAR/",
+  "crf": {
+   "mdl": "Circle Spike Mat",
+   "col": "Clear",
+   "url": "https://www.dakine.com/products/circle-spike-mat-clear"
+  },
+  "sib": ""
+ },
+ "D.101.5989.943": {
+  "color": "CHEETAH PINK DUST/AMBER/BRIGHT WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.5989.945": {
+  "color": "CHEETAH MULTI/AMBER/ROSEWATER",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.5989.949": {
+  "color": "PEPE/AMBER/TOMATO",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.8668.976": {
+  "color": "HECK YETI/BLUE MIRROR/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.8669.410": {
+  "color": "BLUE MIRROR/",
+  "crf": {
+   "mdl": "Domain Snow Goggle Replacement Lens",
+   "col": "Blue Mirror",
+   "url": "https://www.dakine.com/products/domain-snow-goggle-replacement-lens-blue-mirror"
+  },
+  "sib": "D.101.5997.853"
+ },
+ "D.101.3088.060": {
+  "color": "BLACK/BLACK/BLACK/NIGHT SKY",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3088.284": {
+  "color": "COFFEE/BLACK/TURTLEDOVE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3088.947": {
+  "color": "WHITE BLACK GRID/SILVER MIRROR/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.4968.717": {
+  "color": "ACID YELLOW/ROSE MIRROR/PLUS STORM YELLOW/CASTLEROCK",
+  "crf": null,
+  "sib": "D.101.4968.049"
+ },
+ "D.101.4968.974": {
+  "color": "ZEPHYR LUMINOUS BLUE/BLUE MIRROR/PLUS STORM ROSE/BRIGHT WHITE",
+  "crf": null,
+  "sib": "D.101.4968.049"
+ },
+ "D.101.4969.051": {
+  "color": "BLACK/RED MIRROR PHOTOCHROMIC/PLUS STORM YELLOW/NIGHT SKY",
+  "crf": {
+   "mdl": "365 Backpack 21L",
+   "col": "Black",
+   "url": "https://www.dakine.com/products/365-pack-21l-black"
+  },
+  "sib": ""
+ },
+ "D.101.5968.917": {
+  "color": "PASTEL LILAC/SILVER MIRROR/PLUS STORM ROSE/SILVER REFLECTIVE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.8663.067": {
+  "color": "BLACK/ADRENALINE RUSH/PLUS STORM YELLOW/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3715.002": {
+  "color": "BLACK/",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3715.039": {
+  "color": "SILVER MIRROR/",
+  "crf": {
+   "mdl": "Domain Snow Goggle Replacement Lens",
+   "col": "Silver Mirror",
+   "url": "https://www.dakine.com/products/domain-snow-goggle-replacement-lens-silver-mirror"
+  },
+  "sib": ""
+ },
+ "D.101.3715.311": {
+  "color": "GREEN MIRROR/",
+  "crf": {
+   "mdl": "Domain Snow Goggle Replacement Lens",
+   "col": "Green Mirror",
+   "url": "https://www.dakine.com/products/domain-snow-goggle-replacement-lens-green-mirror"
+  },
+  "sib": ""
+ },
+ "D.101.3715.410": {
+  "color": "BLUE MIRROR/",
+  "crf": {
+   "mdl": "Domain Snow Goggle Replacement Lens",
+   "col": "Blue Mirror",
+   "url": "https://www.dakine.com/products/domain-snow-goggle-replacement-lens-blue-mirror"
+  },
+  "sib": ""
+ },
+ "D.101.3715.681": {
+  "color": "ROSE MIRROR/",
+  "crf": {
+   "mdl": "Domain Snow Goggle Replacement Lens",
+   "col": "Rose Mirror",
+   "url": "https://www.dakine.com/products/domain-snow-goggle-replacement-lens-rose-mirror"
+  },
+  "sib": ""
+ },
+ "D.101.3632.684": {
+  "color": "STORM ROSE/",
+  "crf": {
+   "mdl": "Domain Snow Goggle Replacement Lens",
+   "col": "Storm Rose",
+   "url": "https://www.dakine.com/products/domain-snow-goggle-replacement-lens-storm-rose"
+  },
+  "sib": ""
+ },
+ "D.101.3632.762": {
+  "color": "STORM YELLOW/",
+  "crf": {
+   "mdl": "Domain Snow Goggle Replacement Lens",
+   "col": "Storm Yellow",
+   "url": "https://www.dakine.com/products/domain-snow-goggle-replacement-lens-storm-yellow"
+  },
+  "sib": ""
+ },
+ "D.101.4978.685": {
+  "color": "RED MIRROR PHOTOCHROMIC/",
+  "crf": {
+   "mdl": "Domain Snow Goggle Replacement Lens",
+   "col": "Red Mirror Photochromic",
+   "url": "https://www.dakine.com/products/domain-snow-goggle-replacement-lens-red-mirror-photochromic"
+  },
+  "sib": ""
+ },
+ "D.101.4979.902": {
+  "color": "CLEAR/",
+  "crf": {
+   "mdl": "Circle Spike Mat",
+   "col": "Clear",
+   "url": "https://www.dakine.com/products/circle-spike-mat-clear"
+  },
+  "sib": ""
+ },
+ "D.101.3089.086": {
+  "color": "CASTLEROCK/AMBER/BLACK",
+  "crf": {
+   "mdl": "Atlas Backpack 2.0 28L",
+   "col": "Castlerock",
+   "url": "https://www.dakine.com/products/atlas-backpack-2-0-28l-castlerock"
+  },
+  "sib": ""
+ },
+ "D.101.3089.156": {
+  "color": "WHITE/AMBER/CASTLEROCK",
+  "crf": {
+   "mdl": "Womens Camaro Short Mitts",
+   "col": "White",
+   "url": "https://www.dakine.com/products/womens-camaro-short-mitts-white"
+  },
+  "sib": ""
+ },
+ "D.101.3089.286": {
+  "color": "COFFEE/AMBER/TURTLEDOVE",
+  "crf": null,
+  "sib": "D.101.3089.038"
+ },
+ "D.101.4980.088": {
+  "color": "CASTLEROCK/SILVER MIRROR/PLUS STORM YELLOW/BLACK",
+  "crf": {
+   "mdl": "Atlas Backpack 2.0 28L",
+   "col": "Castlerock",
+   "url": "https://www.dakine.com/products/atlas-backpack-2-0-28l-castlerock"
+  },
+  "sib": "D.101.4980.048"
+ },
+ "D.101.4980.936": {
+  "color": "LANI CORAL/BLACK/PLUS STORM ROSE/BRIGHT WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.4980.987": {
+  "color": "CHEETAH PINK DUST/ROSE MIRROR/PLUS STORM ROSE/PINK DUST",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3713.701": {
+  "color": "YELLOW/",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2789.213": {
+  "color": "STONE/TURTLEDOVE",
+  "crf": {
+   "mdl": "Trekker Buttondown Button Down Shirt",
+   "col": "Stone",
+   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
+  },
+  "sib": "D.101.2789.001"
+ },
+ "D.101.2789.233": {
+  "color": "COFFEE/TURTLEDOVE",
+  "crf": null,
+  "sib": "D.101.2789.001"
+ },
+ "D.101.2789.415": {
+  "color": "LUMINOUS BLUE/BRIGHT WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2789.709": {
+  "color": "ACID YELLOW/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2790.810": {
+  "color": "NEON CORAL/SNOW PEAR",
+  "crf": null,
+  "sib": "D.101.2789.001"
+ },
+ "D.101.2790.963": {
+  "color": "WHITE X GRID/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2790.965": {
+  "color": "ZEPHYR GREEN COATED/TURTLEDOVE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2791.001": {
+  "color": "BLACK/",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2791.233": {
+  "color": "COFFEE/TURTLEDOVE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2792.092": {
+  "color": "BLACK COATED/",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2786.233": {
+  "color": "COFFEE/TURTLEDOVE",
+  "crf": null,
+  "sib": "D.101.2786.001"
+ },
+ "D.101.2786.415": {
+  "color": "LUMINOUS BLUE/BRIGHT WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2786.632": {
+  "color": "PINK DUST/MUSHROOM",
+  "crf": null,
+  "sib": "D.101.2786.001"
+ },
+ "D.101.2786.709": {
+  "color": "ACID YELLOW/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2787.233": {
+  "color": "COFFEE/TURTLEDOVE",
+  "crf": null,
+  "sib": "D.101.2787.001"
+ },
+ "D.101.2787.415": {
+  "color": "LUMINOUS BLUE/BRIGHT WHITE",
+  "crf": null,
+  "sib": "D.101.2787.001"
+ },
+ "D.101.2787.709": {
+  "color": "ACID YELLOW/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6008.963": {
+  "color": "WHITE X GRID/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.8650.511": {
+  "color": "PASTEL LILAC/SILVER REFLECTIVE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2788.001": {
+  "color": "BLACK/",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2788.233": {
+  "color": "COFFEE/TURTLEDOVE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.8649.963": {
+  "color": "WHITE X GRID/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2453.071": {
+  "color": "BLACK/BRIGHT WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2453.233": {
+  "color": "COFFEE/TURTLEDOVE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3476.064": {
+  "color": "BLACK COATED/BRIGHT WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2454.009": {
+  "color": "CARBON HEATHER/BLACK",
+  "crf": {
+   "mdl": "365 Carry On Roller Bag LT 40L",
+   "col": "Carbon Heather",
+   "url": "https://www.dakine.com/products/365-carry-on-roller-bag-lt-40l-carbon-heather"
+  },
+  "sib": ""
+ },
+ "D.101.2454.213": {
+  "color": "STONE/TURTLEDOVE・175CM",
+  "crf": {
+   "mdl": "Trekker Buttondown Button Down Shirt",
+   "col": "Stone",
+   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
+  },
+  "sib": "D.101.2454.071"
+ },
+ "D.101.2454.213~1": {
+  "color": "STONE/TURTLEDOVE・190CM",
+  "crf": {
+   "mdl": "Trekker Buttondown Button Down Shirt",
+   "col": "Stone",
+   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
+  },
+  "sib": "D.101.2454.071"
+ },
+ "D.101.2454.233": {
+  "color": "COFFEE/TURTLEDOVE",
+  "crf": null,
+  "sib": "D.101.2454.071"
+ },
+ "D.101.2454.415": {
+  "color": "LUMINOUS BLUE/BRIGHT WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2454.709": {
+  "color": "ACID YELLOW/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3477.810": {
+  "color": "NEON CORAL/SNOW PEAR・175CM",
+  "crf": null,
+  "sib": "D.101.2454.071"
+ },
+ "D.101.3477.810~1": {
+  "color": "NEON CORAL/SNOW PEAR・190CM",
+  "crf": null,
+  "sib": "D.101.2454.071"
+ },
+ "D.101.3477.963": {
+  "color": "WHITE X GRID/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3477.965": {
+  "color": "ZEPHYR GREEN COATED/TURTLEDOVE",
+  "crf": null,
+  "sib": "D.101.2454.071"
+ },
+ "D.101.2455.233": {
+  "color": "COFFEE/TURTLEDOVE・165CM",
+  "crf": null,
+  "sib": "D.101.2455.071"
+ },
+ "D.101.2455.233~1": {
+  "color": "COFFEE/TURTLEDOVE・175CM",
+  "crf": null,
+  "sib": "D.101.2455.071"
+ },
+ "D.101.8645.064": {
+  "color": "BLACK COATED/BRIGHT WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.8646.066": {
+  "color": "BLACK/ADRENALINE RUSH/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2456.213": {
+  "color": "STONE/TURTLEDOVE",
+  "crf": {
+   "mdl": "Trekker Buttondown Button Down Shirt",
+   "col": "Stone",
+   "url": "https://www.dakine.com/products/trekker-buttondown-button-down-shirt-stone"
+  },
+  "sib": "D.101.2456.071"
+ },
+ "D.101.2456.233": {
+  "color": "COFFEE/TURTLEDOVE",
+  "crf": null,
+  "sib": "D.101.2456.071"
+ },
+ "D.101.2456.415": {
+  "color": "LUMINOUS BLUE/BRIGHT WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2456.709": {
+  "color": "ACID YELLOW/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3478.064": {
+  "color": "BLACK COATED/BRIGHT WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3478.810": {
+  "color": "NEON CORAL/SNOW PEAR・157CM～165CM",
+  "crf": null,
+  "sib": "D.101.2456.071"
+ },
+ "D.101.3478.810~1": {
+  "color": "NEON CORAL/SNOW PEAR・175CM",
+  "crf": null,
+  "sib": "D.101.2456.071"
+ },
+ "D.101.3478.921": {
+  "color": "WHITE BLACK GRID/BLACK・157CM～165CM",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3478.921~1": {
+  "color": "WHITE BLACK GRID/BLACK・175CM",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3478.965": {
+  "color": "ZEPHYR GREEN COATED/TURTLEDOVE",
+  "crf": null,
+  "sib": "D.101.2456.071"
+ },
+ "D.101.8647.511": {
+  "color": "PASTEL LILAC/SILVER REFLECTIVE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.8648.667": {
+  "color": "ZINFANDEL/PINK DUST",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.8643.919": {
+  "color": "NAVY PEONY/BRIGHT WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3056.667": {
+  "color": "ZINFANDEL/PINK DUST",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.4673.059": {
+  "color": "STEEL/",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.5197.001": {
+  "color": "BLACK/",
+  "crf": {
+   "mdl": "365 Backpack 21L",
+   "col": "Black",
+   "url": "https://www.dakine.com/products/365-pack-21l-black"
+  },
+  "sib": ""
+ },
+ "D.100.5197.063": {
+  "color": "CHROME/",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6618.002": {
+  "color": "BLACK/BLACK",
+  "crf": {
+   "mdl": "Detention Mini Backpack 8L",
+   "col": "Black/Black",
+   "url": "https://www.dakine.com/products/detention-mini-backpack-8l-black-black"
+  },
+  "sib": ""
+ },
+ "D.101.6618.638": {
+  "color": "PINK DUST/PINK DUST",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6618.708": {
+  "color": "ACID YELLOW/ACID YELLOW",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6617.002": {
+  "color": "BLACK/BLACK",
+  "crf": {
+   "mdl": "Detention Mini Backpack 8L",
+   "col": "Black/Black",
+   "url": "https://www.dakine.com/products/detention-mini-backpack-8l-black-black"
+  },
+  "sib": ""
+ },
+ "D.101.6617.638": {
+  "color": "PINK DUST/PINK DUST",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6617.708": {
+  "color": "ACID YELLOW/ACID YELLOW",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6623.038": {
+  "color": "BLACK/CASTLEROCK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6623.119": {
+  "color": "TURTLEDOVE/CASTLEROCK",
+  "crf": {
+   "mdl": "Andy Merino Beanie",
+   "col": "Turtledove",
+   "url": "https://www.dakine.com/products/andy-merino-beanie-turtledove"
+  },
+  "sib": ""
+ },
+ "D.101.7535.038": {
+  "color": "BLACK/CASTLEROCK",
+  "crf": {
+   "mdl": "365 Backpack 21L",
+   "col": "Black",
+   "url": "https://www.dakine.com/products/365-pack-21l-black"
+  },
+  "sib": ""
+ },
+ "D.101.7535.119": {
+  "color": "TURTLEDOVE/CASTLEROCK",
+  "crf": {
+   "mdl": "Andy Merino Beanie",
+   "col": "Turtledove",
+   "url": "https://www.dakine.com/products/andy-merino-beanie-turtledove"
+  },
+  "sib": ""
+ },
+ "D.101.6621.010": {
+  "color": "BLACK/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6621.044": {
+  "color": "CASTLEROCK/WHITE",
+  "crf": {
+   "mdl": "Atlas Backpack 2.0 28L",
+   "col": "Castlerock",
+   "url": "https://www.dakine.com/products/atlas-backpack-2-0-28l-castlerock"
+  },
+  "sib": ""
+ },
+ "D.101.6621.643": {
+  "color": "PINK DUST/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6621.715": {
+  "color": "ACID YELLOW/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6621.811": {
+  "color": "NEON CORAL/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6621.969": {
+  "color": "ZEPHYR GREEN/WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.0995.233": {
+  "color": "COFFEE/TURTLEDOVE",
+  "crf": null,
+  "sib": "D.101.0995.025"
+ },
+ "D.100.7185.025": {
+  "color": "BLACK/SOFT SILT/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.7185.233": {
+  "color": "COFFEE/TURTLEDOVE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6589.002": {
+  "color": "BLACK/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6589.070": {
+  "color": "CARBON HEATHER/TURTLEDOVE",
+  "crf": {
+   "mdl": "365 Carry On Roller Bag LT 40L",
+   "col": "Carbon Heather",
+   "url": "https://www.dakine.com/products/365-carry-on-roller-bag-lt-40l-carbon-heather"
+  },
+  "sib": ""
+ },
+ "D.101.6590.002": {
+  "color": "BLACK/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6590.070": {
+  "color": "CARBON HEATHER/TURTLEDOVE",
+  "crf": {
+   "mdl": "365 Carry On Roller Bag LT 40L",
+   "col": "Carbon Heather",
+   "url": "https://www.dakine.com/products/365-carry-on-roller-bag-lt-40l-carbon-heather"
+  },
+  "sib": ""
+ },
+ "D.101.2447.708": {
+  "color": "ACID YELLOW/ACID YELLOW",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2477.708": {
+  "color": "ACID YELLOW/ACID YELLOW",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2478.708": {
+  "color": "ACID YELLOW/ACID YELLOW",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2842.030": {
+  "color": "BLACK/GREY/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2842.434": {
+  "color": "LUMINOUS BLUE/NEON GREEN",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2842.810": {
+  "color": "NEON CORAL/SNOW PEAR",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2842.913": {
+  "color": "WHITE BLACK GRID/TOMATO",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.1647.001": {
+  "color": "BLACK/GREY",
+  "crf": {
+   "mdl": "Crossfire Short Gloves",
+   "col": "Black/Grey",
+   "url": "https://www.dakine.com/products/crossfire-short-gloves-black-grey"
+  },
+  "sib": ""
+ },
+ "D.101.1647.434": {
+  "color": "LUMINOUS BLUE/NEON GREEN",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.1647.810": {
+  "color": "NEON CORAL/SNOW PEAR",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.1647.913": {
+  "color": "WHITE BLACK GRID/TOMATO",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.8881.963": {
+  "color": "WHITE X GRID/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.8661.066": {
+  "color": "BLACK/ADRENALINE RUSH/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.8882.963": {
+  "color": "WHITE X GRID/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2666.001": {
+  "color": "BLACK/",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2666.713": {
+  "color": "ACID YELLOW/BRIGHT WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6591.002": {
+  "color": "BLACK/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6591.740": {
+  "color": "WHEAT/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.8660.082": {
+  "color": "BLACK/ACID YELLOW/BLACK",
+  "crf": {
+   "mdl": "365 Backpack 21L",
+   "col": "Black",
+   "url": "https://www.dakine.com/products/365-pack-21l-black"
+  },
+  "sib": ""
+ },
+ "D.101.6592.002": {
+  "color": "BLACK/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6592.740": {
+  "color": "WHEAT/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.7644.002": {
+  "color": "BLACK/BLACK",
+  "crf": {
+   "mdl": "Detention Mini Backpack 8L",
+   "col": "Black/Black",
+   "url": "https://www.dakine.com/products/detention-mini-backpack-8l-black-black"
+  },
+  "sib": ""
+ },
+ "D.101.7644.222": {
+  "color": "COFFEE/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.7644.413": {
+  "color": "LUMINOUS BLUE/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.7645.002": {
+  "color": "BLACK/BLACK",
+  "crf": {
+   "mdl": "Detention Mini Backpack 8L",
+   "col": "Black/Black",
+   "url": "https://www.dakine.com/products/detention-mini-backpack-8l-black-black"
+  },
+  "sib": ""
+ },
+ "D.101.7645.222": {
+  "color": "COFFEE/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.7645.413": {
+  "color": "LUMINOUS BLUE/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2668.222": {
+  "color": "COFFEE/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2668.413": {
+  "color": "LUMINOUS BLUE/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.7663.002": {
+  "color": "BLACK/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.7663.222": {
+  "color": "COFFEE/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.7663.413": {
+  "color": "LUMINOUS BLUE/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2858.001": {
+  "color": "BLACK/",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2858.714": {
+  "color": "ACID YELLOW/TURTLEDOVE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.4201.101": {
+  "color": "WHITE/BLACK",
+  "crf": {
+   "mdl": "Impreza Gore-Tex Short Gloves",
+   "col": "White/Black",
+   "url": "https://www.dakine.com/products/impreza-gore-tex-short-gloves-white-black"
+  },
+  "sib": ""
+ },
+ "D.101.4201.233": {
+  "color": "COFFEE/TURTLEDOVE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.4201.709": {
+  "color": "ACID YELLOW/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.4202.101": {
+  "color": "WHITE/BLACK",
+  "crf": {
+   "mdl": "Impreza Gore-Tex Short Gloves",
+   "col": "White/Black",
+   "url": "https://www.dakine.com/products/impreza-gore-tex-short-gloves-white-black"
+  },
+  "sib": ""
+ },
+ "D.101.4202.233": {
+  "color": "COFFEE/TURTLEDOVE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.4202.709": {
+  "color": "ACID YELLOW/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2860.001": {
+  "color": "BLACK/",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2860.714": {
+  "color": "ACID YELLOW/TURTLEDOVE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2864.927": {
+  "color": "BLACK/WHITE/STARS/WATERMELON",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2864.941": {
+  "color": "CHEETAH PINK DUST/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2864.944": {
+  "color": "CHEETAH MULTI/NEON CORAL",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2866.952": {
+  "color": "HECK YETI/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2866.954": {
+  "color": "HOOTIE/BRIGHT WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2866.962": {
+  "color": "PEPE/BRIGHT WHITE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6595.036": {
+  "color": "BLACK/SILVER REFLECTIVE",
+  "crf": {
+   "mdl": "365 Backpack 21L",
+   "col": "Black",
+   "url": "https://www.dakine.com/products/365-pack-21l-black"
+  },
+  "sib": ""
+ },
+ "D.101.6595.101": {
+  "color": "WHITE/BLACK",
+  "crf": {
+   "mdl": "Impreza Gore-Tex Short Gloves",
+   "col": "White/Black",
+   "url": "https://www.dakine.com/products/impreza-gore-tex-short-gloves-white-black"
+  },
+  "sib": ""
+ },
+ "D.101.6595.233": {
+  "color": "COFFEE/TURTLEDOVE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.6596.036": {
+  "color": "BLACK/SILVER REFLECTIVE",
+  "crf": {
+   "mdl": "365 Backpack 21L",
+   "col": "Black",
+   "url": "https://www.dakine.com/products/365-pack-21l-black"
+  },
+  "sib": ""
+ },
+ "D.101.6596.101": {
+  "color": "WHITE/BLACK",
+  "crf": {
+   "mdl": "Impreza Gore-Tex Short Gloves",
+   "col": "White/Black",
+   "url": "https://www.dakine.com/products/impreza-gore-tex-short-gloves-white-black"
+  },
+  "sib": ""
+ },
+ "D.101.6596.233": {
+  "color": "COFFEE/TURTLEDOVE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2481.632": {
+  "color": "PINK DUST/MUSHROOM",
+  "crf": null,
+  "sib": "D.101.2481.016"
+ },
+ "D.101.2480.632": {
+  "color": "PINK DUST/MUSHROOM",
+  "crf": null,
+  "sib": "D.101.2480.010"
+ },
+ "D.101.4197.632": {
+  "color": "PINK DUST/MUSHROOM",
+  "crf": null,
+  "sib": "D.101.4197.045"
+ },
+ "D.101.4197.709": {
+  "color": "ACID YELLOW/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.4198.632": {
+  "color": "PINK DUST/MUSHROOM",
+  "crf": null,
+  "sib": "D.101.4198.045"
+ },
+ "D.101.4198.709": {
+  "color": "ACID YELLOW/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.1659.101": {
+  "color": "WHITE/BLACK",
+  "crf": {
+   "mdl": "Impreza Gore-Tex Short Gloves",
+   "col": "White/Black",
+   "url": "https://www.dakine.com/products/impreza-gore-tex-short-gloves-white-black"
+  },
+  "sib": ""
+ },
+ "D.101.1659.810": {
+  "color": "NEON CORAL/SNOW PEAR",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3097.511": {
+  "color": "PASTEL LILAC/SILVER REFLECTIVE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.5473.001": {
+  "color": "BLACK/",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.5640.001": {
+  "color": "BLACK/",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.8883.963": {
+  "color": "WHITE X GRID/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.8884.963": {
+  "color": "WHITE X GRID/BLACK・S～L",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.8884.963~1": {
+  "color": "WHITE X GRID/BLACK・XS",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3098.511": {
+  "color": "PASTEL LILAC/SILVER REFLECTIVE",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.7646.002": {
+  "color": "BLACK/BLACK",
+  "crf": {
+   "mdl": "Detention Mini Backpack 8L",
+   "col": "Black/Black",
+   "url": "https://www.dakine.com/products/detention-mini-backpack-8l-black-black"
+  },
+  "sib": ""
+ },
+ "D.101.7646.222": {
+  "color": "COFFEE/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.7646.812": {
+  "color": "NEON CORAL/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.7647.002": {
+  "color": "BLACK/BLACK",
+  "crf": {
+   "mdl": "Detention Mini Backpack 8L",
+   "col": "Black/Black",
+   "url": "https://www.dakine.com/products/detention-mini-backpack-8l-black-black"
+  },
+  "sib": ""
+ },
+ "D.101.7647.222": {
+  "color": "COFFEE/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.7647.812": {
+  "color": "NEON CORAL/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2879.001": {
+  "color": "BLACK/",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2879.632": {
+  "color": "PINK DUST/MUSHROOM",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2881.001": {
+  "color": "BLACK/",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.2881.632": {
+  "color": "PINK DUST/MUSHROOM",
+  "crf": null,
+  "sib": "D.101.2881.004"
+ },
+ "D.101.7664.632": {
+  "color": "PINK DUST/MUSHROOM",
+  "crf": null,
+  "sib": "D.101.7664.002"
+ },
+ "D.101.7665.632": {
+  "color": "PINK DUST/MUSHROOM",
+  "crf": null,
+  "sib": "D.101.7665.002"
+ },
+ "D.101.2680.942": {
+  "color": "CHEETAH PINK DUST/MUSHROOM",
+  "crf": null,
+  "sib": "D.101.2680.001"
+ },
+ "D.101.2680.970": {
+  "color": "ZEPHYR GREEN/TURTLEDOVE",
+  "crf": null,
+  "sib": "D.101.2680.001"
+ },
+ "D.101.2887.942": {
+  "color": "CHEETAH PINK DUST/MUSHROOM",
+  "crf": null,
+  "sib": "D.101.2887.001"
+ },
+ "D.101.2887.970": {
+  "color": "ZEPHYR GREEN/TURTLEDOVE",
+  "crf": null,
+  "sib": "D.101.2887.001"
+ },
+ "D.101.2889.938": {
+  "color": "BIG CAT MULTI/NEON GREEN",
+  "crf": null,
+  "sib": "D.101.2889.001"
+ },
+ "D.101.2890.938": {
+  "color": "BIG CAT MULTI/NEON GREEN",
+  "crf": null,
+  "sib": "D.101.2890.001"
+ },
+ "D.100.4776.053": {
+  "color": "CASTLEROCK/BLACK",
+  "crf": {
+   "mdl": "Atlas Backpack 2.0 28L",
+   "col": "Castlerock",
+   "url": "https://www.dakine.com/products/atlas-backpack-2-0-28l-castlerock"
+  },
+  "sib": ""
+ },
+ "D.101.1088.101": {
+  "color": "WHITE/BLACK",
+  "crf": {
+   "mdl": "Impreza Gore-Tex Short Gloves",
+   "col": "White/Black",
+   "url": "https://www.dakine.com/products/impreza-gore-tex-short-gloves-white-black"
+  },
+  "sib": ""
+ },
+ "D.101.1088.233": {
+  "color": "COFFEE/TURTLEDOVE",
+  "crf": null,
+  "sib": "D.101.1088.002"
+ },
+ "D.101.1088.632": {
+  "color": "PINK DUST/MUSHROOM",
+  "crf": null,
+  "sib": "D.101.1088.002"
+ },
+ "D.101.1088.709": {
+  "color": "ACID YELLOW/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.1088.810": {
+  "color": "NEON CORAL/SNOW PEAR",
+  "crf": null,
+  "sib": "D.101.1088.002"
+ },
+ "D.101.3016.101": {
+  "color": "WHITE/BLACK",
+  "crf": {
+   "mdl": "Impreza Gore-Tex Short Gloves",
+   "col": "White/Black",
+   "url": "https://www.dakine.com/products/impreza-gore-tex-short-gloves-white-black"
+  },
+  "sib": ""
+ },
+ "D.101.3016.233": {
+  "color": "COFFEE/TURTLEDOVE",
+  "crf": null,
+  "sib": "D.101.3016.071"
+ },
+ "D.101.2450.053": {
+  "color": "CASTLEROCK/BLACK",
+  "crf": {
+   "mdl": "Atlas Backpack 2.0 28L",
+   "col": "Castlerock",
+   "url": "https://www.dakine.com/products/atlas-backpack-2-0-28l-castlerock"
+  },
+  "sib": ""
+ },
+ "D.101.2450.101": {
+  "color": "WHITE/BLACK",
+  "crf": {
+   "mdl": "Impreza Gore-Tex Short Gloves",
+   "col": "White/Black",
+   "url": "https://www.dakine.com/products/impreza-gore-tex-short-gloves-white-black"
+  },
+  "sib": ""
+ },
+ "D.101.2450.233": {
+  "color": "COFFEE/TURTLEDOVE",
+  "crf": null,
+  "sib": "D.101.2450.002"
+ },
+ "D.101.2450.632": {
+  "color": "PINK DUST/MUSHROOM",
+  "crf": null,
+  "sib": "D.101.2450.002"
+ },
+ "D.101.2450.709": {
+  "color": "ACID YELLOW/BLACK",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.4945.900": {
+  "color": "ASSORTED/",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.4972.900": {
+  "color": "ASSORTED/",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.4973.900": {
+  "color": "ASSORTED/",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.4975.900": {
+  "color": "ASSORTED/",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.4977.900": {
+  "color": "ASSORTED/",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.5128.900": {
+  "color": "ASSORTED/",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.5130.900": {
+  "color": "ASSORTED/",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.5132.900": {
+  "color": "ASSORTED/",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.5198.900": {
+  "color": "ASSORTED/",
+  "crf": null,
+  "sib": ""
+ },
+ "D.100.5383.900": {
+  "color": "ASSORTED/",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3777.053": {
+  "color": "CASTLEROCK/BLACK",
+  "crf": {
+   "mdl": "Atlas Backpack 2.0 28L",
+   "col": "Castlerock",
+   "url": "https://www.dakine.com/products/atlas-backpack-2-0-28l-castlerock"
+  },
+  "sib": ""
+ },
+ "D.100.5196.062": {
+  "color": "BLACK/CLEAR/",
+  "crf": null,
+  "sib": ""
+ },
+ "D.101.3776.053": {
+  "color": "CASTLEROCK/BLACK",
+  "crf": {
+   "mdl": "Atlas Backpack 2.0 28L",
+   "col": "Castlerock",
+   "url": "https://www.dakine.com/products/atlas-backpack-2-0-28l-castlerock"
+  },
+  "sib": ""
+ },
+ "D.101.2504.053": {
+  "color": "CASTLEROCK/BLACK",
+  "crf": {
+   "mdl": "Atlas Backpack 2.0 28L",
+   "col": "Castlerock",
+   "url": "https://www.dakine.com/products/atlas-backpack-2-0-28l-castlerock"
+  },
+  "sib": ""
+ },
+ "D.101.1011.102": {
+  "color": "WHITE/WHITE",
+  "crf": {
+   "mdl": "Womens Camaro Short Mitts",
+   "col": "White",
+   "url": "https://www.dakine.com/products/womens-camaro-short-mitts-white"
+  },
+  "sib": ""
+ }
+}

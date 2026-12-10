@@ -805,8 +805,8 @@ tfoot td{font-weight:700;background:var(--sunk)}
   window.claude={ use:async n=> n==='downloads'?downloads : n==='user'?user : n==='db'?(URL_?db:null) : null };
 })();
 </script>
-<script src="data.js?v=20261210a"></script>
-<script src="imgs.js?v=20261210a"></script>
+<script src="data.js?v=20261210b"></script>
+<script src="imgs.js?v=20261210b"></script>
 <script src="pc.js?v=20261208e"></script>
 <script src="rp.js?v=20261208e"></script>
 <script src="story.js?v=20261208e"></script>
@@ -828,6 +828,8 @@ ITEMS.forEach(i=>{ if(i.hasRP&&RPN[i.id]) i.rpNote=RPN[i.id]; const s=RPS[i.styl
   else { i.photos=[...i.photos,...s.p.map(x=>x[0])]; i.phcap=[...i.phcap,...s.p.map(x=>x[1])]; i.rpBorrow+='\n另附同款樣品照：'+note; } });
 const hasImg = h=>!!(h&&(IMG[h]||RP[h]));
 const BY = Object.fromEntries(ITEMS.map(i=>[i.id,i]));
+// 顏色示意（2026-12-10）：沒有實體圖的款色，放官網其他商品的同色圖，只看顏色
+ITEMS.forEach(i=>{ if(i.crf&&!(i.photos||[]).length){ i.photos=[i.crf]; i.phcap=[i.crfCap]; i.crfOnly=true; } });
 // 單色款式圖：有裁切框的款色，款式圖（卡片、放大、Excel）只顯示該色。it.photos 只放實體圖（配色照），沒有就顯示「實體圖待更新」
 const PC = window.DK_PC || {};
 const big = h=>`big/${h}.jpg`;
@@ -928,11 +930,11 @@ function picHTML(it){
   const ph=it.photos||[];
   const h = it.doll||ph[0];
   const src = h && IMG[h];
-  const sw = `<div class="sw">${it.doll?'<button data-pic="doll">商品圖</button>':''}<button data-pic="photo"${ph.length?'':' disabled title="實體圖待更新"'}${(it.rpBorrow||it.rpNote)?` title="${esc(it.rpBorrow||it.rpNote)}"`:''}>${it.rpBorrowOnly?'同款實體圖':'實體圖'}${ph.length>1?' '+ph.length:''}</button></div>`;
+  const sw = `<div class="sw">${it.doll?'<button data-pic="doll">商品圖</button>':''}<button data-pic="photo"${ph.length?'':' disabled title="實體圖待更新"'}${(it.rpBorrow||it.rpNote||it.crfCap)?` title="${esc(it.rpBorrow||it.rpNote||it.crfCap)}"`:''}>${it.crfOnly?'顏色示意':(it.rpBorrowOnly?'同款實體圖':'實體圖')}${ph.length>1?' '+ph.length:''}</button></div>`;
   if(!h&&!src) return `<span class="none">圖片待補</span>`;
   const pc=(PC[it.id]&&h&&h===it.doll)?` data-pc="${esc(it.id)}"`:'';
   const fb=src?` onerror="this.onerror=null;this.src='${src}'"`:'';
-  const rb=(it.ref&&h===it.doll)?`<span class="refb" title="${esc(it.ref)}">示意圖</span>`:'';
+  const rb=(it.ref&&h===it.doll)?`<span class="refb" title="${esc(it.ref)}">${esc(it.refTag||'示意圖')}</span>`:'';
   return `<img src="${h?big(h):src}" alt="${esc(it.en+' '+it.color)}" data-zoom loading="lazy" decoding="async"${fb}${pc}>${rb}${sw}`;
 }
 let LB=null;
@@ -972,12 +974,12 @@ window.addEventListener('resize',()=>fitPhoto());
 function renderLB(anim){
   const it=BY[LB.id]; const ph=it.photos||[]; const isP=LB.kind==='photo';
   const h=isP?ph[LB.i]:it.doll;
-  const rbz=(!isP&&it.ref)?`<span class="refb">示意圖</span>`:'';
+  const rbz=(!isP&&it.ref)?`<span class="refb">${esc(it.refTag||'示意圖')}</span>`:'';
   const img=h?rbz+`<img src="${big(h)}" alt="${esc(it.en+' '+it.color)}"${(!isP&&PC[it.id])?` data-pc="${esc(it.id)}"`:''}${IMG[h]?` onerror="this.onerror=null;this.src='${IMG[h]}'"`:''}>`:'<span class="none">尚無圖片</span>';
   const cap=(isP&&it.phcap&&it.phcap[LB.i])?`<span class="zm-cap">${esc(it.phcap[LB.i])}</span>`:'';
 
   const arrows=(isP&&ph.length>1)?`<button class="zm-arrow l" data-lb="-1" aria-label="上一張">‹</button><button class="zm-arrow r" data-lb="1" aria-label="下一張">›</button>`:'';
-  const tabs=(it.doll&&ph.length)?`<div class="zm-tabs"><button data-lbk="doll" aria-pressed="${!isP}">款式圖</button><button data-lbk="photo" aria-pressed="${isP}">實體圖</button></div>`:'';
+  const tabs=(it.doll&&ph.length)?`<div class="zm-tabs"><button data-lbk="doll" aria-pressed="${!isP}">款式圖</button><button data-lbk="photo" aria-pressed="${isP}">${it.crfOnly?'顏色示意':'實體圖'}</button></div>`:'';
   const cnt=(isP&&ph.length>1)?`<span class="zm-count">${LB.i+1}/${ph.length}</span>`:'';
   const style=(anim&&LB.ox!=null)?` style="transform-origin:${LB.ox}px ${LB.oy}px"`:'';
   const existing=document.querySelector('#overlay .zm');
@@ -1469,7 +1471,7 @@ VIEWS.forEach(v=>$('#v-'+v).addEventListener('click',()=>setView(v)));
 // 季節商品資訊圖文：sx＝系列圖（series/），pick＝'分頁|系列' 自動抓該系列有圖的商品（同款只取一張，每系列最多 2 款）
 function storyPicks(key){
   const [sh,th]=key.split('|'); const seen=new Set(), out=[];
-  for(const it of ITEMS){ if(it.sheet!==sh||(th&&it.theme!==th&&it.cat!==th)||seen.has(it.grp)) continue; const h=(it.photos&&it.photos[0])||it.doll; if(!h||!hasImg(h)) continue; seen.add(it.grp); out.push({h,cap:th||it.cat,nm:it.zh,id:it.id}); if(out.length>=(th?2:3)) break; }
+  for(const it of ITEMS){ if(it.sheet!==sh||(th&&it.theme!==th&&it.cat!==th)||seen.has(it.grp)) continue; const h=(it.photos&&!it.crfOnly&&it.photos[0])||it.doll; if(!h||!hasImg(h)) continue; seen.add(it.grp); out.push({h,cap:th||it.cat,nm:it.zh,id:it.id}); if(out.length>=(th?2:3)) break; }
   return out;
 }
 function storyGal(c){
@@ -1490,7 +1492,7 @@ function storyHTML(){
 }
 function openStory(){ $('#overlay').innerHTML=`<div class="scrim"><div class="panel" role="dialog" aria-label="季節商品資訊"><div class="phead"><h2>${esc((window.DK_STORY&&window.DK_STORY.season.title)||'季節商品資訊')}</h2><button class="btn sm x" data-close>關閉</button></div>${storyHTML()}</div></div>`; }
 $('#v-story').addEventListener('click',openStory);
-$('#v-tree').addEventListener('click',()=>window.open('tree/?v=20261210a','_blank'));
+$('#v-tree').addEventListener('click',()=>window.open('tree/?v=20261210b','_blank'));
 
 // my orders
 let mineUnsub=null, mineDocs=[];
@@ -1761,7 +1763,7 @@ async function buildBook(qty, meta){
     for(const it of its){
       const row=ws.getRow(r); const q=qty[it.id]||{};
       pos[it.id]={sh,row:r,cols:Object.fromEntries(sizes.map((z,j)=>[z,colL(cS0+j)]).filter(([z])=>it.sizes.includes(z)))};
-      const vals=[it.id,it.no||'',null,null,it.theme||'',it.drop||'',it.cat||'',it.gen||'',it.style||'',it.zh||'',it.en,it.color,it.cc||'',it.sku||'',it.icon||'',it.fab||'',it.series||'',it.ov||'',it.dt||'',it.tech||'',[it.note,it.rpBorrow?'【同款實體圖】'+it.rpBorrow:'',it.rpNote?'【實體圖】'+it.rpNote:''].filter(Boolean).join('\n'),it.price||null,it.moq||null];
+      const vals=[it.id,it.no||'',null,null,it.theme||'',it.drop||'',it.cat||'',it.gen||'',it.style||'',it.zh||'',it.en,it.color,it.cc||'',it.sku||'',it.icon||'',it.fab||'',it.series||'',it.ov||'',it.dt||'',it.tech||'',[it.note,it.rpBorrow?'【同款實體圖】'+it.rpBorrow:'',it.rpNote?'【實體圖】'+it.rpNote:'',it.crfOnly?'【顏色示意】實體圖欄放的是'+it.crfCap.replace(/^顏色示意：/,''):'',it.refTag?'【款式圖】'+it.ref:''].filter(Boolean).join('\n'),it.price||null,it.moq||null];
       vals.forEach((v,k)=>{ const c=row.getCell(k+1); c.value=v; c.font=F; c.border=border; c.alignment={vertical:k>=15&&k<=20?'top':'middle',wrapText:k>=4}; });
       row.getCell(cPrice).numFmt='#,##0';
       sizes.forEach((z,j)=>{ const c=row.getCell(cS0+j); c.border=border; c.alignment={horizontal:'center',vertical:'middle'}; c.font={...F,bold:true};
