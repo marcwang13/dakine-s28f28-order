@@ -805,11 +805,11 @@ tfoot td{font-weight:700;background:var(--sunk)}
   window.claude={ use:async n=> n==='downloads'?downloads : n==='user'?user : n==='db'?(URL_?db:null) : null };
 })();
 </script>
-<script src="data.js?v=20261214a"></script>
-<script src="imgs.js?v=20261214a"></script>
+<script src="data.js?v=20261214c"></script>
+<script src="imgs.js?v=20261214c"></script>
 <script src="pc.js?v=20261208e"></script>
 <script src="rp.js?v=20261208e"></script>
-<script src="story.js?v=20261214a"></script>
+<script src="story.js?v=20261214c"></script>
 <script>
 (function(){
 const ITEMS = window.SDR_ITEMS || [];
@@ -1113,12 +1113,12 @@ const SHEET_INTRO={
  "帽款":{t:"生活帽款，分高帽冠、低帽冠、中帽冠三種版型，以網帽（Trucker）為主。",k:"Vacation Trucker、Peak to Peak Trucker、Rail Tech Ballcap"},
  "衝浪":{t:"Performance Surf 系列：止滑墊、腳繩、板袋、車架護墊、衝浪帽與乾濕分離包。另有與澳洲衝浪板品牌 Mayhem 的聯名系列。",k:"Kainui／Kaimana 腳繩、職業選手簽名止滑墊、Daylight 板袋、Mayhem 聯名"},
  "單車":{t:"Performance Bike 系列：越野單車用的水袋背包、腰包、手套、護具、安全帽與護目鏡，以及載車、托運用品。",k:"Hot Laps 2.0 腰包、Drafter／Syncline 水袋背包、Slayer 安全帽與護具"},
- "雪地":{t:"滑雪與單板商品：手套與連指手套、野雪與滑雪背包、雪板袋與雪鞋袋、雪鏡與鏡片、安全帽與護具、毛帽與保暖配件，以及雪板蠟、保養工具和止滑貼。",k:"Titan／Sequoia GORE-TEX 手套、Heli 2.0／Poacher 背包、Low Roller 雪板袋、Sector 雪鏡"}
+ "雪地":{t:"雪地商品全部依原廠 W28（2028 冬季）目錄整理。Dakine 把手套、背包、雪具袋分成三級：PEAK 頂級（頂級機能、技術精準、職業級耐用）、ALL MOUNTAIN 全山（機能兼造型、用途廣）、DAYTRIPPER 入門（基本可靠、價格好入手）；另有頭頸保暖、雪鏡、安全帽與護具、雪具保養，以及 MAYHEM、B4BC 聯名與 Red Gerard、Kai Jones、Jamie Anderson 簽名系列。",k:"Kodiak 2.0／Titan 2.0 GORE-TEX 手套、Poacher 2.0 E2／Heli 2.0 Pro SBX 雪崩安全背包、Low Roller 雪板袋、Sector 雪鏡、Charger MIPS 安全帽"}
 };
 const THEME_KEY={};
-const SERIES_HERO={};
-const SERIES_IMG={"單車|BIKE BACKPACKS": [57], "單車|BIKE BACKPACKS WOMENS & YOUTH": [59], "單車|BIKE GLOVES": [55], "單車|BIKE GOGGLES": [52], "單車|BIKE HELMETS": [53], "單車|BIKE HIP PACKS": [58], "單車|BIKE PROTECTION": [54], "單車|BIKE TRAVEL": [60], "單車|BUILDER PACKS & ACCESSORIES": [61], "單車|WOMENS & YOUTH GLOVES": [56], "帽款|HIGH CROWN": [25], "帽款|LOW CROWN": [25], "帽款|MID CROWN": [26], "旅行箱袋|EQ DUFFLE": [17, 23], "旅行箱袋|NEO COATED TRAVEL": [18], "旅行箱袋|SPLIT FRANCHISE": [20, 21], "旅行箱袋|TRAVEL KITS": [24], "生活系列|365": [13], "生活系列|EDUCATED": [11], "生活系列|GROM | MISSION": [14], "生活系列|HELI DAYPACK LT": [3], "生活系列|HIP PACKS": [15], "生活系列|J-CONNECTION 2.0": [4, 5], "生活系列|METHOD": [10], "生活系列|RENOVATION 2.0": [6], "生活系列|SMALL ACCESSORIES": [16], "生活系列|TOTES": [7], "生活系列|VALUE CHANNEL": [28, 29], "衝浪|BIG WAVE LEASHES": [40], "衝浪|BODYBOARD": [42], "衝浪|LONGBOARD / SUP / FOIL / RIVER": [41], "衝浪|MAYHEM X DAKINE": [31, 32], "衝浪|SURF BAGS": [43], "衝浪|SURF LEASHES": [37, 38, 39], "衝浪|SURF TRACTION": [35, 36], "衝浪|SURF TRACTION SIGNATURE": [33, 34], "衝浪|SURFBOARD BAGS - DAY USE": [47], "衝浪|SURFBOARD BAGS - TRAVEL": [46], "衝浪|SURFBOARD SOCKS": [48], "衝浪|衝浪車架配件": [49], "雪地|BUILDER PACKS & ACCESSORIES": [61]};
-const SXV='20261208e';
+const SERIES_HERO={'雪地':'w004'};
+const SERIES_IMG={"單車|BIKE BACKPACKS": [57], "單車|BIKE BACKPACKS WOMENS & YOUTH": [59], "單車|BIKE GLOVES": [55], "單車|BIKE GOGGLES": [52], "單車|BIKE HELMETS": [53], "單車|BIKE HIP PACKS": [58], "單車|BIKE PROTECTION": [54], "單車|BIKE TRAVEL": [60], "單車|BUILDER PACKS & ACCESSORIES": [61], "單車|WOMENS & YOUTH GLOVES": [56], "帽款|HIGH CROWN": [25], "帽款|LOW CROWN": [25], "帽款|MID CROWN": [26], "旅行箱袋|EQ DUFFLE": [17, 23], "旅行箱袋|NEO COATED TRAVEL": ["w104", "w105"], "旅行箱袋|SPLIT FRANCHISE": [20, 21], "旅行箱袋|TRAVEL KITS": [24], "生活系列|365": [13], "生活系列|EDUCATED": [11], "生活系列|GROM | MISSION": [14], "生活系列|HELI DAYPACK LT": [3], "生活系列|HIP PACKS": [15], "生活系列|J-CONNECTION 2.0": [4, 5], "生活系列|METHOD": [10], "生活系列|RENOVATION 2.0": [6], "生活系列|SMALL ACCESSORIES": [16], "生活系列|TOTES": [7], "生活系列|VALUE CHANNEL": [28, 29], "衝浪|BIG WAVE LEASHES": [40], "衝浪|BODYBOARD": [42], "衝浪|LONGBOARD / SUP / FOIL / RIVER": [41], "衝浪|MAYHEM X DAKINE": [31, 32], "衝浪|SURF BAGS": [43], "衝浪|SURF LEASHES": [37, 38, 39], "衝浪|SURF TRACTION": [35, 36], "衝浪|SURF TRACTION SIGNATURE": [33, 34], "衝浪|SURFBOARD BAGS - DAY USE": [47], "衝浪|SURFBOARD BAGS - TRAVEL": [46], "衝浪|SURFBOARD SOCKS": [48], "衝浪|衝浪車架配件": [49], "雪地|手套｜PEAK 頂級系列": ["w007", "w008", "w032"], "雪地|手套｜ALL MOUNTAIN 全山系列": ["w007", "w032"], "雪地|手套｜DAYTRIPPER 入門系列": ["w007", "w032"], "雪地|手套｜內襯・兒童・其他": ["w006"], "雪地|背包｜PEAK・Poacher 2.0": ["w060", "w061", "w059"], "雪地|背包｜ALL MOUNTAIN・Heli 2.0": ["w068", "w069", "w059"], "雪地|背包｜DAYTRIPPER・Mission": ["w059"], "雪地|雪具袋｜PEAK・Boundary／High Roller": ["w080"], "雪地|雪具袋｜ALL MOUNTAIN": ["w080"], "雪地|雪具袋｜DAYTRIPPER": ["w080"], "雪地|雪鞋包": ["w079", "w105"], "雪地|頭頸保暖": ["w110"], "雪地|雪鏡與鏡片": ["w123"], "雪地|安全帽與護具": ["w123"], "雪地|雪具保養與配件": ["w149"], "雪地|聯名・MAYHEM／B4BC": ["w173", "w177"], "雪地|簽名系列・RED GERARD／KAI JONES／JAMIE ANDERSON": ["w184", "w186", "w189"]};
+const SXV='20261214b';
 const sxName=n=>'series/'+n+'.jpg?v='+SXV;
 function seriesIntro(){
   if(S.only) return '';
@@ -1129,9 +1129,10 @@ function seriesIntro(){
   const ents=[...th.entries()].filter(([k,o])=>o.n).map(([k,o])=>{
     let body=o.tech.replace(/^[^：]*：/,''), key=THEME_KEY[S.sheet+'|'+k]||'';
     const m=body.match(/主打：(.*)$/); if(m){ key=key||m[1]; body=body.slice(0,m.index).trim(); }
-    const imgs=(SERIES_IMG[S.sheet+'|'+k]||[]).map(n=>'s'+String(n).padStart(2,'0'));
+    const imgs=(SERIES_IMG[S.sheet+'|'+k]||[]).map(n=>typeof n==='string'?n:'s'+String(n).padStart(2,'0'));
     return {k,n:o.n,body,key,imgs};
   });
+  if(S.sheet==='雪地'){ const O=Object.keys(SERIES_IMG).filter(k=>k.startsWith('雪地|')).map(k=>k.slice(3)); ents.sort((a,b)=>(O.indexOf(a.k)+1||99)-(O.indexOf(b.k)+1||99)); }   // 雪地系列照 W28 目錄順序
   let si=SHEET_INTRO[S.sheet];
   const hero=SERIES_HERO[S.sheet];
   const tb=(n,cap,alt)=>`<button class="sthi" data-sx="${n}" data-cap="${esc(cap)}"><img src="${sxName(n)}" alt="${esc(alt)}" loading="lazy" decoding="async"></button>`;
@@ -1141,7 +1142,7 @@ function seriesIntro(){
   if(!si && ents.length===1){ const e=ents[0]; si={t:e.body,k:e.key}; extra=e.imgs.map((n,i)=>tb(n,S.sheet+'・'+e.k+' 型錄頁',e.k+' 型錄頁')); cards=[]; }
   const media=(hero?[tb(hero,S.sheet+' 系列形象圖',S.sheet+' 系列形象圖')]:[]).concat(extra);
   const mediaH=media.length?`<div class="sthm top">${media.join('')}</div>`:'';
-  const head=`<h2>${esc(S.sheet)}<span>系列介紹（依原廠 S28/F28 型錄整理）</span></h2>${si?`<p>${esc(si.t)}</p>${keyH(si.k)}`:''}${mediaH}`;
+  const head=`<h2>${esc(S.sheet)}<span>系列介紹（${S.sheet==='雪地'?'依原廠 W28 冬季目錄整理':'依原廠 S28/F28 型錄整理'}）</span></h2>${si?`<p>${esc(si.t)}</p>${keyH(si.k)}`:''}${mediaH}`;
   const grid=cards.length?`<div class="sthemes">${cards.map(e=>`<div class="sth"><h3>${esc(e.k)}<span>${e.n} 款色</span></h3><p>${esc(e.body)}</p>${keyH(e.key)}${thumbs(e)}</div>`).join('')}</div>`:'';
   return `<section class="sintro">${head}${grid}</section>`;
 }
@@ -1494,7 +1495,7 @@ function storyHTML(){
 }
 function openStory(){ $('#overlay').innerHTML=`<div class="scrim"><div class="panel" role="dialog" aria-label="季節商品資訊"><div class="phead"><h2>${esc((window.DK_STORY&&window.DK_STORY.season.title)||'季節商品資訊')}</h2><button class="btn sm x" data-close>關閉</button></div>${storyHTML()}</div></div>`; }
 $('#v-story').addEventListener('click',openStory);
-$('#v-tree').addEventListener('click',()=>window.open('tree/?v=20261214a','_blank'));
+$('#v-tree').addEventListener('click',()=>window.open('tree/?v=20261214c','_blank'));
 
 // my orders
 let mineUnsub=null, mineDocs=[];

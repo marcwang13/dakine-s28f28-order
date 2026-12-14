@@ -21,7 +21,8 @@ for pno in range(doc.page_count):
     for m in imgs:
         if m['bb'][0]<W*0.28: continue
         cy=(m['bb'][1]+m['bb'][3])/2
-        bi=min(range(len(heads)),key=lambda j:abs(codes[j]-cy))
+        above=[j for j in range(len(heads)) if codes[j]-45<=cy]   # 圖屬於上方最近的款（同款多列圖）
+        bi=above[-1] if above else 0
         lab=[l for l in lines if l['sz']<9 and l['y']>=m['bb'][3]-6 and l['y']<=m['bb'][3]+25 and l['x']<m['bb'][2] and l['x1']>m['bb'][0] and not re.match(r'^\d+$',l['t'])]
         if lab: blkimgs[bi].append(dict(color=' '.join(x['t'] for x in sorted(lab,key=lambda x:(x['y'],x['x']))),xref=m['xref'],w=m['bb'][2]-m['bb'][0],px=m.get('px',0)))
     for hi,k in enumerate(heads):

@@ -73,3 +73,6 @@ DSTC 有新功能時：把 DSTC `index.html` 複製成 `index.html.dstc_base` �
 - `tools/match/w28/`：目錄解析（parse.py）、規格條列英中對照（bullets.json＋tr1～3.py）、`w28_catalog.json`（246 款：頁碼、規格、各色商品圖）。
 - `tools/apply_w28.py`（apply_gallery.py 之後最後跑）：559 個 F28 款色換成目錄規格（中文）＋材質，514 個對到目錄同色圖（512 個換成主圖），其餘 42 個放目錄他色圖當款式參考。重跑前面步驟前先 `--undo`。
 - `tools/patch_w28.py`（patch_gallery.py 之後）：細節圖每張各自說明、商品細節加「原廠目錄 W28 p.N」、Excel 備註【原廠目錄】。
+- 12/14 下午：目錄解析修正（同款第二列圖片原本歸錯款），重抽圖 `tools/match/w28/extract.py`；目錄同色圖一律當主圖（551／559 款色）；止滑貼、聯名簽名款等用手動色名對照。
+- `tools/apply_w28_series.py`（apply_w28.py 之後）：雪地分頁系列改照 W28 目錄 PEAK／ALL MOUNTAIN／DAYTRIPPER 三級＋頭頸、雪鏡、安全帽、保養、聯名、簽名系列，系列介紹改寫；Neo Coated 介紹換目錄 p.104。原本分類存 theme0（樹狀圖用）。
+- `tools/patch_w28_series.py`：雪地系列介紹放目錄頁（series/wNNN.jpg）、照目錄順序排、標頭「依原廠 W28 冬季目錄整理」。story.js 季節商品資訊改以 W28 為主，S28 放最後。

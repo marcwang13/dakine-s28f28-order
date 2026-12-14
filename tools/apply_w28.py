@@ -33,7 +33,18 @@ def tok(c): return [x for x in re.sub(r'[^A-Z0-9 ]', ' ', c.upper().split('・')
 def strip(t):
     while len(t) > 1 and t[0] in PFX: t = t[1:]
     return t
+MAN = {'BLACK/BLACK': 'CLEAR BLACK', 'WHITE/WHITE': 'CLEAR WHITE', 'CLEAR/WHITE': 'CLEAR', 'WHITE BLACK GRID/BLACK': 'WHITE X GRID', 'YELLOW/': 'STORM YELLOW DK'}
+MAN_STYLE = {'D.101.1011': {'WHITE/WHITE': 'OFF WHITE'}}   # Plumeria Stomps
+NCOL = {}
 def match(it, im):
+    c0 = it['color'].split('・')[0]
+    want = MAN_STYLE.get(it['style'], {}).get(c0) or MAN.get(c0)
+    if want:
+        for x in im:
+            if x['color'] == want: return x
+    cols = {x['color'] for x in im}
+    if len(cols) == 1 and NCOL.get(it['style']) == 1 and (strip(tok(next(iter(cols)))) != tok(next(iter(cols))) or 'B4BC' in next(iter(cols))):
+        return max(im, key=lambda x: x['px'])   # 聯名／簽名款：目錄只有一色、訂單本也只有一色
     dn = tok(it['color'])
     for x in im:
         if tok(x['color']) == dn: return x
@@ -52,6 +63,7 @@ def thumb(h):
     im = Image.open(R + f'big/{h}.jpg'); im.thumbnail((200, 200), Image.LANCZOS)
     b = io.BytesIO(); im.convert('RGB').save(b, 'JPEG', quality=72)
     THUMB[h] = 'data:image/jpeg;base64,' + base64.b64encode(b.getvalue()).decode()
+for it in D: NCOL[it['style']] = NCOL.get(it['style'], 0) + 1
 st = dict(spec=0, same=0, main=0, other=0)
 for it in D:
     e = C.get(it['style'])
@@ -73,7 +85,7 @@ for it in D:
     if x:
         st['same'] += 1
         pre = [x['h']]; pc = [f'原廠目錄 W28 p.{x["page"]}｜{x["color"]}']
-        good = x['px'] >= 150000 or it.get('ref') or not it.get('doll')
+        good = True   # 2026-12-14 Marc：一律以 W28 目錄圖為準
         if good:
             st['main'] += 1
             if it.get('doll') and it['doll'] not in g0: g0.insert(0, it['doll']); caps0.insert(0, '原本主圖（' + (it.get('refTag') or ('示意圖' if it.get('ref') else '官網')) + '）')

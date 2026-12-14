@@ -2,7 +2,7 @@ import json,re,collections
 R='/home/claude/dakine-s28f28-order/'
 s=open(R+'data.js').read(); D=json.loads(s[s.index('['):s.rindex(']')+1])
 def ser(x):
-    sh,th,en=x['sheet'],x['theme'],x['en']
+    sh,th,en=x['sheet'],x.get('theme0') or x['theme'],x['en']
     if x['src']=='型錄' and not (sh=='雪地'):
         return th
     n=en.lower()
