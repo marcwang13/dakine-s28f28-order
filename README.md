@@ -68,3 +68,8 @@ DSTC 有新功能時：把 DSTC `index.html` 複製成 `index.html.dstc_base` �
 
 ## 開通收單時
 照 DSTC 建 `apps-script/Code.gs`＋試算表，網址填 `config.js`；WHL 內部站（`dakine-s28f28`）把試算表 ID 填進 `tools/preorder_counts.py`、`tools/preorders_sync.py`、`internal/preorder-view.js`，03 卡片／結構圖換回一般卡片。
+
+## 2026-12-14 W28 原廠目錄（DAK_W28_INTL.pdf）
+- `tools/match/w28/`：目錄解析（parse.py）、規格條列英中對照（bullets.json＋tr1～3.py）、`w28_catalog.json`（246 款：頁碼、規格、各色商品圖）。
+- `tools/apply_w28.py`（apply_gallery.py 之後最後跑）：559 個 F28 款色換成目錄規格（中文）＋材質，514 個對到目錄同色圖（512 個換成主圖），其餘 42 個放目錄他色圖當款式參考。重跑前面步驟前先 `--undo`。
+- `tools/patch_w28.py`（patch_gallery.py 之後）：細節圖每張各自說明、商品細節加「原廠目錄 W28 p.N」、Excel 備註【原廠目錄】。

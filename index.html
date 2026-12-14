@@ -805,8 +805,8 @@ tfoot td{font-weight:700;background:var(--sunk)}
   window.claude={ use:async n=> n==='downloads'?downloads : n==='user'?user : n==='db'?(URL_?db:null) : null };
 })();
 </script>
-<script src="data.js?v=20261210i"></script>
-<script src="imgs.js?v=20261210h"></script>
+<script src="data.js?v=20261214a"></script>
+<script src="imgs.js?v=20261214a"></script>
 <script src="pc.js?v=20261208e"></script>
 <script src="rp.js?v=20261208e"></script>
 <script src="story.js?v=20261208e"></script>
@@ -831,7 +831,7 @@ const hasImg = h=>!!(h&&(IMG[h]||RP[h]||GALSET.has(h)));
 const BY = Object.fromEntries(ITEMS.map(i=>[i.id,i]));
 // 顏色示意（2026-12-10）：沒有實體圖的款色，放官網其他商品的同色圖，只看顏色
 // 細節圖（2026-12-10）：官網／evo 商品頁的多角度、細節、規格圖，一個款色多張；顏色示意接在最後
-ITEMS.forEach(i=>{ if((i.photos||[]).length) return; const g=i.gal||[], n=g.length; if(n){ i.photos=[...g]; i.phcap=g.map((_,k)=>`${i.galCap}｜${k+1}/${n}`); i.galOnly=true; i.galN=n; } if(i.crf){ i.photos=[...(i.photos||[]),i.crf]; i.phcap=[...(i.phcap||[]),i.crfCap]; if(!n) i.crfOnly=true; } });
+ITEMS.forEach(i=>{ if((i.photos||[]).length) return; const g=i.gal||[], n=g.length; if(n){ i.photos=[...g]; i.phcap=g.map((_,k)=>`${(i.galCaps&&i.galCaps[k])||i.galCap}｜${k+1}/${n}`); i.galOnly=true; i.galN=n; } if(i.crf){ i.photos=[...(i.photos||[]),i.crf]; i.phcap=[...(i.phcap||[]),i.crfCap]; if(!n) i.crfOnly=true; } });
 // 單色款式圖：有裁切框的款色，款式圖（卡片、放大、Excel）只顯示該色。it.photos 只放實體圖（配色照），沒有就顯示「實體圖待更新」
 const PC = window.DK_PC || {};
 const big = h=>`big/${h}.jpg`;
@@ -1049,7 +1049,7 @@ function itemHTML(it){
       ${it.ov?`<p class="ov">${esc(it.ov)}</p>`:''}
       ${webNote(it)?`<div class="note">${esc(webNote(it))}</div>`:''}
       <div class="btnrow">${(it.dt||it.tech||it.fab)?`<button class="more${open?' on':''}" data-more>${open?'收合':'看商品細節與材質'}</button>`:''}</div>
-      ${open?`<div class="detail">${it.dt?`<div><h4>商品特色與機能</h4><p>${esc(it.dt)}</p></div>`:''}${it.fab?`<div><h4>材質</h4><p>${esc(it.fab)}</p></div>`:''}</div>`:''}
+      ${open?`<div class="detail">${it.w28?`<div><h4>原廠目錄</h4><p>W28 型錄 p.${it.w28.p}${it.w28.sec?'・'+esc(it.w28.sec):''}（規格依原廠目錄翻譯）</p></div>`:''}${it.dt?`<div><h4>商品特色與機能</h4><p>${esc(it.dt)}</p></div>`:''}${it.fab?`<div><h4>材質</h4><p>${esc(it.fab)}</p></div>`:''}</div>`:''}
     </div>
         <div class="order">
       <div class="ordtop"><div class="price">${priceHTML(it)}</div><div class="sub" data-sub>${subHTML(it)}</div></div>
@@ -1088,7 +1088,7 @@ function groupHTML(its){
       <div class="code">${esc(it.style||'')}${whenOf(it)?' ／ '+esc(whenOf(it)):''}${it.moq?'・MOQ '+esc(it.moq):''}</div>
       ${it.ov?`<p class="ov">${esc(it.ov)}</p>`:''}
       <div class="btnrow">${(it.dt||it.tech||it.fab)?`<button class="more${open?' on':''}" data-more>${open?'收合':'看商品細節與材質'}</button>`:''}</div>
-      ${open?`<div class="detail">${it.dt?`<div><h4>商品特色與機能</h4><p>${esc(it.dt)}</p></div>`:''}${it.fab?`<div><h4>材質</h4><p>${esc(it.fab)}</p></div>`:''}</div>`:''}
+      ${open?`<div class="detail">${it.w28?`<div><h4>原廠目錄</h4><p>W28 型錄 p.${it.w28.p}${it.w28.sec?'・'+esc(it.w28.sec):''}（規格依原廠目錄翻譯）</p></div>`:''}${it.dt?`<div><h4>商品特色與機能</h4><p>${esc(it.dt)}</p></div>`:''}${it.fab?`<div><h4>材質</h4><p>${esc(it.fab)}</p></div>`:''}</div>`:''}
           </div>
     ${its.map(rowHTML).join('')}
     <div class="sg-tot" data-gtot>${grpTotHTML(it)}</div>
@@ -1494,7 +1494,7 @@ function storyHTML(){
 }
 function openStory(){ $('#overlay').innerHTML=`<div class="scrim"><div class="panel" role="dialog" aria-label="季節商品資訊"><div class="phead"><h2>${esc((window.DK_STORY&&window.DK_STORY.season.title)||'季節商品資訊')}</h2><button class="btn sm x" data-close>關閉</button></div>${storyHTML()}</div></div>`; }
 $('#v-story').addEventListener('click',openStory);
-$('#v-tree').addEventListener('click',()=>window.open('tree/?v=20261210e','_blank'));
+$('#v-tree').addEventListener('click',()=>window.open('tree/?v=20261214a','_blank'));
 
 // my orders
 let mineUnsub=null, mineDocs=[];
@@ -1765,7 +1765,7 @@ async function buildBook(qty, meta){
     for(const it of its){
       const row=ws.getRow(r); const q=qty[it.id]||{};
       pos[it.id]={sh,row:r,cols:Object.fromEntries(sizes.map((z,j)=>[z,colL(cS0+j)]).filter(([z])=>it.sizes.includes(z)))};
-      const vals=[it.id,it.no||'',null,null,it.theme||'',it.drop||'',it.cat||'',it.gen||'',it.style||'',it.zh||'',it.en,it.color,it.cc||'',it.sku||'',it.icon||'',it.fab||'',it.series||'',it.ov||'',it.dt||'',it.tech||'',[it.note,it.rpBorrow?'【同款實體圖】'+it.rpBorrow:'',it.rpNote?'【實體圖】'+it.rpNote:'',it.crfOnly?'【顏色示意】實體圖欄放的是'+it.crfCap.replace(/^顏色示意：/,''):'',it.refTag?'【款式圖】'+it.ref:''].filter(Boolean).join('\n'),it.price||null,it.moq||null];
+      const vals=[it.id,it.no||'',null,null,it.theme||'',it.drop||'',it.cat||'',it.gen||'',it.style||'',it.zh||'',it.en,it.color,it.cc||'',it.sku||'',it.icon||'',it.fab||'',it.series||'',it.ov||'',it.dt||'',it.tech||'',[it.note,it.rpBorrow?'【同款實體圖】'+it.rpBorrow:'',it.rpNote?'【實體圖】'+it.rpNote:'',it.crfOnly?'【顏色示意】實體圖欄放的是'+it.crfCap.replace(/^顏色示意：/,''):'',it.refTag?'【款式圖】'+it.ref:'',it.w28?'【原廠目錄】W28 p.'+it.w28.p:''].filter(Boolean).join('\n'),it.price||null,it.moq||null];
       vals.forEach((v,k)=>{ const c=row.getCell(k+1); c.value=v; c.font=F; c.border=border; c.alignment={vertical:k>=15&&k<=20?'top':'middle',wrapText:k>=4}; });
       row.getCell(cPrice).numFmt='#,##0';
       sizes.forEach((z,j)=>{ const c=row.getCell(cS0+j); c.border=border; c.alignment={horizontal:'center',vertical:'middle'}; c.font={...F,bold:true};
