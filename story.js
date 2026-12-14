@@ -65,23 +65,59 @@ window.DK_STORY = {
         ]
       },
       {
-        h: '雪地（F28）',
+        h: '雪地（F28）・W28 原廠目錄',
+        note: '依原廠 DAKINE WINTER 2028 目錄（DAK_W28_INTL）整理翻譯；每款完整規格在卡片「看商品細節與材質」，目錄同色圖在「細節圖」。',
+        table: {
+          head: ['目錄章節', '頁碼', '內容'],
+          rows: [
+            ['SNOW GLOVES 手套', 'p.5–57', 'GORE-TEX、DK Dry 防水手套與連指手套，真皮 Leather DLX、短筒、內襯手套，女款、兒童、幼童'],
+            ['SNOW PACKS 雪地背包', 'p.58–78', 'Heli 2.0、Poacher 2.0（含 E2 雪崩安全氣囊相容款）、Mission 野雪背包，雪鏡袋'],
+            ['SNOW TRAVEL 雪具袋', 'p.79–102', 'Low／High Roller 雪板滾輪袋、Fall Line 雙板滾輪袋、Boot Backpack／Boot Locker 雪鞋包'],
+            ['ADVENTURE TRAVEL／LIFESTYLE', 'p.103–109', '冬季配色的 Split、EQ 旅行袋與 Atlas 後背包'],
+            ['SNOW HEADWEAR 頭頸', 'p.110–122', 'Cutter 2.0、Tallboy 毛帽，Ninja 2.0 頭套，Prowler 2.0、Bridger 2.0 頸套，Bergen 高毛絨'],
+            ['SNOW PROTECTION 護具', 'p.123–148', 'Sector、Domain、Venue 雪鏡與替換鏡片，Charger／Forecast MIPS 安全帽，護膝、護肘、護腕、護脊'],
+            ['SNOW ACCESSORIES 配件', 'p.149–171', '雪板保養工具組、打蠟熨斗、刮刀、全溫蠟、工具、止滑貼、雪板鎖'],
+            ['COLLABORATIONS 聯名', 'p.172–182', 'B4BC（乳癌防治公益）、Mayhem 聯名配色'],
+            ['SIGNATURE SERIES 簽名系列', 'p.183–194', 'Red Gerard、Jamie Anderson、Kai Jones 選手簽名款背包、手套、雪具袋']
+          ]
+        }
+      },
+      {
+        h: '雪地重點系列',
         cards: [
           { t: '手套', pick: ['雪地|手套'], b: [
-            'GORE-TEX 防水款 Titan 2.0、女款 Sequoia 2.0、Baron、Excursion；Leather DLX 真皮加厚版；短筒 Kodiak 2.0、Fillmore、Camaro。',
-            '女款、兒童與幼童另有尺寸；材質依官網資料列在卡片「看商品細節與材質」。'
+            '防水層分兩級：GORE-TEX（Titan 2.0、女款 Sequoia 2.0、Baron、Fillmore、Kodiak 2.0）與 DK Dry（Scout 2.0、Camino 2.0、Blazer 2.0）。',
+            '保暖用 PrimaLoft® Gold 或 Hi Loft 回收聚酯纖維，手套／連指手套克重不同；Leather DLX 是山羊皮加厚版，掌心多為山羊皮。',
+            '多數款有觸控指尖、腕帶、可拆內套（Titan、Sequoia 的三合一設計）；兒童 Avenger、Tracker、Yukon，幼童 Brat、Scrambler。'
           ]},
-          { t: '背包、板袋、雪鏡', pick: ['雪地|後背包', '雪地|雪板袋與雪鞋袋', '雪地|雪鏡與鏡片'], b: [
-            'Heli 2.0、Poacher 2.0 野雪背包可外掛雪板；Low Roller、High Roller 雪板滾輪袋依板長分 cm。',
-            'Sector、Domain、Venue 雪鏡都有替換鏡片；兒童 Playground 雪鏡。'
+          { t: '野雪背包', pick: ['雪地|後背包'], b: [
+            'Heli 2.0 Pro（18／20／26L，含 S 女版、XS）：背板開口直達主袋，可直揹雙板或單板，前方雪崩工具袋。',
+            'Poacher 2.0（14／22／32L）與 E2 款（35L、背心款 20L）：E2 相容 Alpride 電子雪崩氣囊，Package 是含氣囊套組。',
+            'Mission 25L／Mission Pro：日常滑雪的雪板外掛背包。'
           ]},
-          { t: '保暖配件與雪具保養', pick: ['雪地|帽款與保暖配件', '雪地|雪具保養與配件'], b: [
-            'Cutter 2.0 毛帽、Ninja 2.0 頭套、Prowler 2.0 頸套等保暖配件。',
-            '雪板蠟、保養工具組、止滑貼，適合櫃台加購。'
+          { t: '雪具袋與雪鞋包', pick: ['雪地|雪板袋與雪鞋袋'], b: [
+            'Low Roller、High Roller 單板滾輪袋與 Fall Line 雙板滾輪袋，依板長分 cm；Coated 為防潑水塗層版。',
+            'Boot Backpack 50L：背板開口、防水內裡的雪鞋隔層，大型軟墊安全帽與雪鏡袋；Boot Locker 69L／DLX 70L 是大容量雪鞋袋。',
+            'Pipe、Freestyle、Tour、Tram、Ski Sleeve 等不帶輪板袋。'
+          ]},
+          { t: '雪鏡與安全帽', pick: ['雪地|雪鏡與鏡片', '雪地|護具與安全帽'], b: [
+            'Sector、Domain、Venue 雪鏡：射出成型聚碳酸酯柱面雙層鏡片、植物基醋酸內鏡片 5 倍防霧，100% 阻隔 UVA／UVB；DK interLOCK 快換鏡片。',
+            'Plus 款附第二片 Storm 低光鏡片；Photochromic 為變色鏡片；Playground 為兒童小鏡框。',
+            'Charger MIPS：回收混合結構外殼、MIPS 腦部保護、Fidlock 磁吸扣、可拆耳墊（可裝耳機）；Forecast、Daytripper 為入門款。'
+          ]},
+          { t: '頭頸保暖與雪具保養', pick: ['雪地|帽款與保暖配件', '雪地|雪具保養與配件'], b: [
+            '毛帽、頭套、頸套多色搭配，Merino 美麗諾羊毛版另列。',
+            '保養工具組（Super／Deluxe Tuning Kit）、可調溫打蠟熨斗、刮刀、側刃修整工具；蠟品不含 PFC。',
+            '止滑貼用 100% 回收 EVA 或鋅合金，3M 背膠；Cool Lock、Micro Lock 雪板鎖。'
+          ]},
+          { t: '聯名與簽名系列', pick: ['雪地|雪板袋與雪鞋袋'], b: [
+            'B4BC：粉紫 Pastel Lilac 配色，背包、雪具袋、手套、雪鏡、雪鏡袋。',
+            'Mayhem：Black Blood 配色的 Heli 背包、High Roller、Fillmore 手套、Sector 雪鏡。',
+            'Red Gerard、Jamie Anderson、Kai Jones 簽名款，各有選手專屬配色。'
           ]}
         ]
       }
     ],
-    foot: '資料來源：原廠 SPRING 2028 + FALL 2028 Sales Sample Colors 型錄、Dakine 台灣訂單本、Dakine 官網商品資料（材質、尺寸重量）。'
+    foot: '資料來源：原廠 DAKINE WINTER 2028 目錄（雪地）、SPRING 2028 + FALL 2028 Sales Sample Colors 型錄、Dakine 台灣訂單本、Dakine 官網商品資料（材質、尺寸重量）。'
   }
 };
