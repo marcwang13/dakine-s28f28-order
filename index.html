@@ -133,6 +133,9 @@ button{cursor:pointer}
 .views button[aria-pressed="true"]{background:#fff;color:#1d1d1b;font-weight:600}
 .views button:not([aria-pressed="true"]){border-color:rgb(255 255 255 / .45)}
 .views button:not([aria-pressed="true"]):hover{border-color:#fff;color:#fff}
+.views a.navlink{border:1.5px solid rgb(255 255 255 / .45);padding:6px 14px;border-radius:999px;font-size:13px;color:color-mix(in srgb,var(--brand-ink) 75%,transparent);text-decoration:none;display:inline-flex;align-items:center}
+.views a.navlink:hover{border-color:#fff;color:#fff}
+@media (max-width:720px){ .views a.navlink{flex:1 1 auto;padding:0 6px;min-height:36px;font-size:12.5px;white-space:nowrap;justify-content:center} }
 
 /* dealer form */
 .dealer{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding-block:16px}
@@ -656,6 +659,7 @@ tfoot td{font-weight:700;background:var(--sunk)}
       <button id="v-admin" aria-pressed="false" hidden>訂單彙整</button>
       <button id="v-story" type="button">季節商品資訊</button>
       <button id="v-tree" type="button">系列樹狀圖</button>
+      <a id="v-cat" class="navlink" href="catalog/DAKINE_W28_catalog_zh.pdf?v=20261214" download="DAKINE_W28_目錄_中文版.pdf" target="_blank" rel="noopener">目錄中文版</a>
     </nav>
   </div>
 </header>
@@ -809,7 +813,7 @@ tfoot td{font-weight:700;background:var(--sunk)}
 <script src="imgs.js?v=20261214c"></script>
 <script src="pc.js?v=20261208e"></script>
 <script src="rp.js?v=20261208e"></script>
-<script src="story.js?v=20261214c"></script>
+<script src="story.js?v=20261214d"></script>
 <script>
 (function(){
 const ITEMS = window.SDR_ITEMS || [];

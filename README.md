@@ -76,3 +76,4 @@ DSTC 有新功能時：把 DSTC `index.html` 複製成 `index.html.dstc_base` �
 - 12/14 下午：目錄解析修正（同款第二列圖片原本歸錯款），重抽圖 `tools/match/w28/extract.py`；目錄同色圖一律當主圖（551／559 款色）；止滑貼、聯名簽名款等用手動色名對照。
 - `tools/apply_w28_series.py`（apply_w28.py 之後）：雪地分頁系列改照 W28 目錄 PEAK／ALL MOUNTAIN／DAYTRIPPER 三級＋頭頸、雪鏡、安全帽、保養、聯名、簽名系列，系列介紹改寫；Neo Coated 介紹換目錄 p.104。原本分類存 theme0（樹狀圖用）。
 - `tools/patch_w28_series.py`：雪地系列介紹放目錄頁（series/wNNN.jpg）、照目錄順序排、標頭「依原廠 W28 冬季目錄整理」。story.js 季節商品資訊改以 W28 為主，S28 放最後。
+- 12/14：W28 目錄中文版 PDF（catalog/DAKINE_W28_catalog_zh.pdf，194 頁，產生器 tools/match/w28/build.py＋hero_zh.py），頁首「目錄中文版」下載。

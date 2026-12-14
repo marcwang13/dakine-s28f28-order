@@ -1,0 +1,22 @@
+# 形象頁中文說明：頁碼 →（文字, 位置 x0,y0,x1,y1 比例）
+H={
+ 1:('DAKINE 2028 冬季（W28）商品目錄｜中文版\n規格條列由艾盟仕依原廠英文翻譯；款號、顏色以原廠標示為準，下單以 Dakine 台灣訂單本為準。',(0.52,0.80,0.97,0.95)),
+ 3:('目錄：雪地手套 p.5／雪地背包 p.58／雪具袋 p.79／旅行 p.103／生活 p.109／頭頸保暖 p.110／雪地護具 p.123／雪地配件 p.149／聯名 p.172／簽名系列 p.183',(0.08,0.80,0.92,0.93)),
+ 4:('三個系列等級\nPEAK 頂級：頂級機能、技術精準、職業級耐用\nALL MOUNTAIN 全山：機能與造型兼顧、用途廣\nDAYTRIPPER 入門：基本可靠、價格好入手',(0.02,0.56,0.36,0.80)),
+ 6:('雪地手套：新款與更新\n這季手套全面更新：頂級款、核心款改版、Daytripper 入門新款與新技術。不論程度、喜歡的款式、保暖等級、價位或顏色，都找得到適合的手套與連指手套。',(0.55,0.62,0.97,0.86)),
+ 7:('W28 男款手套總覽：依保暖等級（重量／中量／輕量）與 PEAK、ALL MOUNTAIN、DAYTRIPPER 三級排列，標示防水層（GORE-TEX、DK Dry、WINDSTOPPER）、保暖材質（PrimaLoft Gold、Hi Loft）與外層材質。',(0.55,0.88,0.98,0.99)),
+ 8:('KODIAK 2.0 GORE-TEX 手套\nDakine 保暖等級最高的頂級雪地手套：GORE-TEX ePE grip 防水層、PrimaLoft Gold 保暖，山羊皮外層與掌心，360g 羊毛混紡內裡，深冬也夠暖。外型更新，手風琴指節、可調彈性袖口，新增可拆大型腕繩。適合長時間酷寒與暴風雪，連坐纜車不太動的日子也撐得住。',(0.02,0.02,0.58,0.27)),
+ 32:('W28 女款手套總覽：依保暖等級與 PEAK（Galaxy、Excursion）、ALL MOUNTAIN（Sequoia DLX 2.0、Sequoia 2.0、Camaro、Fleetwood、Mirage、Electra）、DAYTRIPPER（Camino 2.0、Blazer 2.0、Tahoe、Prelude）排列。',(0.55,0.88,0.98,0.99)),
+ 59:('雪地背包總覽\nPEAK：Poacher 2.0 E2 35L、E2 背心 DLX（野雪、直升機）、Poacher 2.0 14／22／32L（野雪）\nALL MOUNTAIN：Heli 2.0 Pro SBX 22L（野雪、直升機、雪場）、Heli 2.0 Pro 26L／20L、Heli 2.0 12L\nDAYTRIPPER：Mission Pro 25L（多用途、雪場）、Mission 25L（雪場、街頭）',(0.57,0.80,0.99,0.995)),
+ 60:('POACHER 2.0 E2 背包與背心\n為雪崩安全打造，搭 Alpride E2 電子雪崩氣囊（輕量、超級電容技術）。100% UHMWPE DK CirrusWeave 面料與碳塗層結構，防積雪背板、可收式雙板／單板揹帶、工具收納袋，內建 RECCO 搜救技術。俐落現代，給雪場與野雪的進階防護。',(0.02,0.02,0.60,0.30)),
+ 61:('Alpride E2 電子氣囊（系統內含）／可收式單板直揹、雙板或分離板斜揹與 A 字揹／可拆安全帽網袋／雪崩工具與鏟子隔層／彈力繩雪杖固定與冰斧揹環／RECCO 讓專業搜救人員在雪崩或迷途時能偵測到你／防積雪模壓背板／大型刷毛雪鏡袋／38mm 人體工學腰帶附側袋與腿帶（背包）；內建 38mm 腰帶與腿帶（背心）／胸扣附求生哨／反光細節',(0.02,0.80,0.98,0.99)),
+ 68:('HELI 2.0 PRO SBX 背包 22L\n搭 Safeback 供氣系統：臨床證實被雪埋時可穩定血氧、延長存活 90 分鐘以上。耐用 X-Grid 防撕裂布與碳塗層，可收式雙板／單板揹帶、工具收納系統，內建 RECCO。輕巧、好收納、能救命，給認真的雪場與野雪地形。',(0.02,0.02,0.60,0.30)),
+ 69:('Safeback SBX 供氣系統，延緩雪崩或樹井掩埋時窒息（系統內含）／RECCO 搜救技術／可收式單板直揹附橫揹選項／雙板或分離板斜揹與 A 字揹／雪崩工具與鏟子隔層／肩帶可放無線電或保溫水管／腰部可拆安全帽網袋／背板與側面拉鍊開主袋／防積雪軟墊背板、人體工學肩帶附調整帶／大型刷毛雪鏡袋／外側快取袋、內網袋／38mm 腰帶與腿帶／胸扣附求生哨／反光細節／回收 600D 聚酯 X-Grid 防撕裂布與回收 600D 塗層聚酯',(0.02,0.78,0.98,0.99)),
+ 80:('雪具袋總覽\nPEAK：Boundary Roller（雙板）、High Roller（單板）— 搭機滾輪\nALL MOUNTAIN：Fall Line Roller、Tram、Padded Ski Sleeve（雙板），Low Roller、Tour（單板）— 搭機托運／滾輪\nDAYTRIPPER：Ski Sleeve（雙板）、Freestyle、Pipe（單板）— 當日使用',(0.55,0.72,0.98,0.99)),
+ 104:('NEO COATED 系列\nNeo Coated 系列延伸成全年商品！原本用在滑雪、單板雪具袋的防潑水塗層，現在也用在旅行與生活款，整個系列補齊滾輪袋、後背包、旅行袋。塗層防撕裂布與塗層拉鍊，每一件都有防潑水保護，把送裝備上山的耐用度帶進旅行、日常與雪場以外的生活。',(0.02,0.02,0.55,0.30)),
+ 173:('MAYHEM × DAKINE 聯名\nDakine 與 Mayhem 長期合作，兩個品牌都重視創新、突破與設計。這次雪地聯名用黑色鑽石紋塗層防撕裂布，加上血紅色 TPU 標誌，做出大膽的 Mayhem Black Blood 系列。\nA. Heli 2.0 Pro 26L　B. Fillmore GORE-TEX 短筒手套　C. Sector Plus 雪鏡　D. High Roller 雪板袋',(0.02,0.02,0.58,0.32)),
+ 177:('B4BC × DAKINE 聯名\n每一件都為山上打造，也為更重要的事：Pastel Lilac 粉紫色技術面料加反光標誌，在雪地很顯眼，同時支持以救命為使命的 Boarding For Breast Cancer。Dakine 長期支持 B4BC，每次滑雪都在為乳癌防治出一份力。\nA. Heli 2.0 Pro S 20L　B. 女款 Electra 短筒手套　C. 女款 Fleetwood GORE-TEX 連指手套　D. Sector Plus 雪鏡　E. Boot Locker 69L　F. Goggle Stash　G. Low Roller 雪板袋',(0.02,0.02,0.58,0.36)),
+ 184:('RED GERARD 簽名系列\nRed Gerard 持續站在坡面障礙與野雪自由式的最前線，屢登頒獎台。他的簽名系列用黑色技術底色加酸黃色撞色、標誌與滾邊，對比強烈。\nA. Team Poacher 2.0 22L　B. Kodiak 2.0 GORE-TEX 短筒手套',(0.02,0.02,0.55,0.28)),
+ 186:('KAI JONES 簽名系列\nKai Jones 是新一代大山自由式滑雪選手，年紀輕輕就展現超齡的自信與創意。簽名系列用塗層面料，加上閃電圖案與重金屬風格標誌。\nA. Team Heli 2.0 Pro 20L　B. Team Fall Line 雙板滾輪袋',(0.02,0.02,0.55,0.28)),
+ 189:('JAMIE ANDERSON 簽名系列\nJamie Anderson 是傳奇的坡面障礙與大跳台選手，擁有奧運金牌與 X-Games 冠軍。簽名系列用酒紅鑽石紋塗層防撕裂布、超大 DAKINE 字樣、玫瑰粉點綴與簽名布章。\nA. Team Boot Backpack 50L　B. 女款 Team Mission Pro 18L　C. 女款 Team Sequoia 2.0 Leather DLX 手套　D. 女款 Team Sequoia 2.0 Leather DLX 連指手套　E. Team Low Roller 雪板袋',(0.02,0.02,0.55,0.34)),
+}

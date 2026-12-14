@@ -23,6 +23,8 @@ assert INTRO in s, 'SHEET_INTRO 雪地 錨點找不到'
 E = [("const SERIES_HERO={};", "const SERIES_HERO={'雪地':'w004'};"),
      (".map(n=>'s'+String(n).padStart(2,'0'));", ".map(n=>typeof n==='string'?n:'s'+String(n).padStart(2,'0'));"),
      ("  let si=SHEET_INTRO[S.sheet];", "  if(S.sheet==='雪地'){ const O=Object.keys(SERIES_IMG).filter(k=>k.startsWith('雪地|')).map(k=>k.slice(3)); ents.sort((a,b)=>(O.indexOf(a.k)+1||99)-(O.indexOf(b.k)+1||99)); }   // 雪地系列照 W28 目錄順序\n  let si=SHEET_INTRO[S.sheet];"),
+     ('      <button id="v-tree" type="button">系列樹狀圖</button>', '      <button id="v-tree" type="button">系列樹狀圖</button>\n      <a id="v-cat" class="navlink" href="catalog/DAKINE_W28_catalog_zh.pdf?v=20261214" download="DAKINE_W28_目錄_中文版.pdf" target="_blank" rel="noopener">目錄中文版</a>'),
+     (".views button:not([aria-pressed=\"true\"]):hover{border-color:#fff;color:#fff}", ".views button:not([aria-pressed=\"true\"]):hover{border-color:#fff;color:#fff}\n.views a.navlink{border:1.5px solid rgb(255 255 255 / .45);padding:6px 14px;border-radius:999px;font-size:13px;color:color-mix(in srgb,var(--brand-ink) 75%,transparent);text-decoration:none;display:inline-flex;align-items:center}\n.views a.navlink:hover{border-color:#fff;color:#fff}\n@media (max-width:720px){ .views a.navlink{flex:1 1 auto;padding:0 6px;min-height:36px;font-size:12.5px;white-space:nowrap;justify-content:center} }"),
      ("<span>系列介紹（依原廠 S28/F28 型錄整理）</span>", "<span>系列介紹（${S.sheet==='雪地'?'依原廠 W28 冬季目錄整理':'依原廠 S28/F28 型錄整理'}）</span>")]
 for a, b in E:
     if b in s: continue
